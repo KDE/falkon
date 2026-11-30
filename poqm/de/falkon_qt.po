@@ -6,18 +6,19 @@
 # SPDX-FileCopyrightText: 2018-2021 Burkhard Lück <lueck@hube-lueck.de>
 # SPDX-FileCopyrightText: 2023-2024 Johannes Obermayr <johannesobermayr@gmx.de>
 # SPDX-FileCopyrightText: 2025-2026 Frank Steinmetzger <dev-kde@felsenfleischer.de>
+# SPDX-FileCopyrightText: 2026 Philipp Kiemle <l10n.daphipz@fastmail.de>
 msgid ""
 msgstr ""
 "Project-Id-Version: falkon_qt\n"
-"PO-Revision-Date: 2026-03-22 14:31+0100\n"
-"Last-Translator: Frank Steinmetzger <dev-kde@felsenfleischer.de>\n"
+"PO-Revision-Date: 2026-11-28 15:18+0100\n"
+"Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 26.08.3\n"
 "X-Qt-Contexts: true\n"
 
 #: lib/3rdparty/lineedit.cpp:102
@@ -68,7 +69,7 @@ msgstr "Kopieren"
 #: lib/adblock/adblockaddsubscriptiondialog.cpp:40
 msgctxt "AdBlockAddSubscriptionDialog|"
 msgid "Other..."
-msgstr "Andere ..."
+msgstr "Andere …"
 
 #: lib/adblock/adblockaddsubscriptiondialog.ui:14
 msgctxt "AdBlockAddSubscriptionDialog|"
@@ -118,7 +119,7 @@ msgstr "Abonnements aktualisieren"
 #: lib/adblock/adblockdialog.cpp:57
 msgctxt "AdBlockDialog|"
 msgid "Learn about writing rules..."
-msgstr "Hilfe zur Erstellung von Regeln ..."
+msgstr "Hilfe zur Erstellung von Regeln …"
 
 #: lib/adblock/adblockdialog.ui:14
 msgctxt "AdBlockDialog|"
@@ -133,7 +134,7 @@ msgstr "AdBlock aktivieren"
 #: lib/adblock/adblockdialog.ui:32
 msgctxt "AdBlockDialog|"
 msgid "Search..."
-msgstr "Suchen ..."
+msgstr "Suchen …"
 
 #: lib/adblock/adblockdialog.ui:77
 msgctxt "AdBlockDialog|"
@@ -226,7 +227,7 @@ msgstr "Benutzerdefinierte Regeln"
 #, qt-format
 msgctxt "AdBlockTreeModel|"
 msgid "%1 - %2"
-msgstr "%1 - %2"
+msgstr "%1 – %2"
 
 #: lib/adblock/adblocktreewidget.cpp:88
 msgctxt "AdBlockTreeWidget|"
@@ -272,7 +273,7 @@ msgstr "IP-Adresse der aktuellen Seite"
 #: lib/app/browserwindow.cpp:757
 msgctxt "BrowserWindow|"
 msgid " ["
-msgstr ""
+msgstr " ["
 
 #: lib/app/browserwindow.cpp:760
 msgctxt "BrowserWindow|"
@@ -283,7 +284,7 @@ msgstr " (Privater Modus)"
 #, qt-format
 msgctxt "BrowserWindow|"
 msgid "%1 - Falkon"
-msgstr "%1 - Falkon"
+msgstr "%1 — Falkon"
 
 #: lib/app/browserwindow.cpp:1082
 msgctxt "BrowserWindow|"
@@ -333,7 +334,7 @@ msgstr "Alle Dateien"
 #: lib/app/browserwindow.cpp:1194
 msgctxt "BrowserWindow|"
 msgid "Open file..."
-msgstr "Datei öffnen ..."
+msgstr "Datei öffnen …"
 
 #: lib/app/browserwindow.cpp:1531
 #, qt-format
@@ -454,17 +455,17 @@ msgstr "Sitzungsverwaltung"
 #: lib/app/mainmenu.cpp:512
 msgctxt "MainMenu|"
 msgid "&Save Page As..."
-msgstr "&Seite speichern unter ..."
+msgstr "Seite speichern &unter …"
 
 #: lib/app/mainmenu.cpp:513
 msgctxt "MainMenu|"
 msgid "Send Link..."
-msgstr "Verknüpfung senden ..."
+msgstr "Verknüpfung senden …"
 
 #: lib/app/mainmenu.cpp:514
 msgctxt "MainMenu|"
 msgid "&Print..."
-msgstr "&Drucken ..."
+msgstr "&Drucken …"
 
 #: lib/app/mainmenu.cpp:519
 msgctxt "MainMenu|"
@@ -769,7 +770,7 @@ msgstr "Einstellungen der verschlüsselten Datenbank"
 #: lib/autofill/passwordbackends/masterpassworddialog.ui:33
 msgctxt "MasterPasswordDialog|"
 msgid "Set/Change Master Password..."
-msgstr "Master-Passwort setzen/ändern ..."
+msgstr "Master-Passwort festlegen/ändern …"
 
 #: lib/autofill/passwordbackends/masterpassworddialog.ui:36
 msgctxt "MasterPasswordDialog|"
@@ -779,7 +780,7 @@ msgstr "Dieses Backend erfordert die Angabe eines Master-Passworts."
 #: lib/autofill/passwordbackends/masterpassworddialog.ui:43
 msgctxt "MasterPasswordDialog|"
 msgid "Clear Master Password..."
-msgstr "Master-Passwort löschen ..."
+msgstr "Master-Passwort löschen …"
 
 #: lib/autofill/passwordbackends/masterpassworddialog.ui:46
 msgctxt "MasterPasswordDialog|"
@@ -876,7 +877,7 @@ msgstr "Export-Optionen"
 #: lib/bookmarks/bookmarksexport/bookmarksexportdialog.ui:42
 msgctxt "BookmarksExportDialog|"
 msgid "Choose..."
-msgstr "Wählen ..."
+msgstr "Auswählen …"
 
 #: lib/bookmarks/bookmarksexport/bookmarksexportdialog.ui:73
 msgctxt "BookmarksExportDialog|"
@@ -901,7 +902,7 @@ msgstr "HTML-Lesezeichen"
 #: lib/bookmarks/bookmarksexport/htmlexporter.cpp:38
 msgctxt "BookmarksExporter|"
 msgid "Choose file..."
-msgstr "Datei wählen ..."
+msgstr "Datei auswählen …"
 
 #: lib/bookmarks/bookmarksexport/htmlexporter.cpp:47
 msgctxt "BookmarksExporter|"
@@ -974,7 +975,7 @@ msgstr "Bitte Browser auswählen, von dem Lesezeichen importiert werden sollen:"
 #: lib/bookmarks/bookmarksimport/bookmarksimportdialog.ui:125
 msgctxt "BookmarksImportDialog|"
 msgid "Choose..."
-msgstr "Wählen ..."
+msgstr "Auswählen …"
 
 #: lib/bookmarks/bookmarksimport/bookmarksimportdialog.ui:257
 msgctxt "BookmarksImportDialog|"
@@ -997,7 +998,7 @@ msgstr ""
 #: lib/bookmarks/bookmarksimport/operaimporter.cpp:48
 msgctxt "BookmarksImporter|"
 msgid "Choose file..."
-msgstr "Datei wählen ..."
+msgstr "Datei auswählen …"
 
 #: lib/bookmarks/bookmarksimport/chromeimporter.cpp:59
 #: lib/bookmarks/bookmarksimport/htmlimporter.cpp:53
@@ -1562,19 +1563,19 @@ msgstr "Verbleibende Zeit unbekannt"
 #, qt-format
 msgctxt "DownloadItem|"
 msgid "Done - %1 (%2)"
-msgstr "Erledigt - %1 (%2)"
+msgstr "Erledigt – %1 (%2)"
 
 #: lib/downloads/downloaditem.cpp:137
 #, qt-format
 msgctxt "DownloadItem|"
 msgid "Error - %1"
-msgstr "Fehler - %1"
+msgstr "Fehler – %1"
 
 #: lib/downloads/downloaditem.cpp:141 lib/downloads/downloaditem.cpp:284
 #, qt-format
 msgctxt "DownloadItem|"
 msgid "Cancelled - %1"
-msgstr "Abgebrochen - %1"
+msgstr "Abgebrochen – %1"
 
 #: lib/downloads/downloaditem.cpp:192 lib/downloads/downloaditem.cpp:328
 msgctxt "DownloadItem|"
@@ -1642,19 +1643,19 @@ msgstr "Dateigröße unbekannt"
 #, qt-format
 msgctxt "DownloadItem|"
 msgid "%2 - unknown size (%3)"
-msgstr "%2 - unbekannte Dateigröße (%3)"
+msgstr "%2 – unbekannte Dateigröße (%3)"
 
 #: lib/downloads/downloaditem.cpp:267
 #, qt-format
 msgctxt "DownloadItem|"
 msgid "Remaining %1 - %2 of %3 (%4)"
-msgstr "Verbleibend %1 - %2 von %3 (%4)"
+msgstr "Verbleibend %1 – %2 von %3 (%4)"
 
 #: lib/downloads/downloaditem.cpp:299
 #, qt-format
 msgctxt "DownloadItem|"
 msgid "Paused - %1"
-msgstr "Angehalten - %1"
+msgstr "Angehalten – %1"
 
 #: lib/downloads/downloaditem.cpp:312
 msgctxt "DownloadItem|"
@@ -1729,12 +1730,12 @@ msgstr "%1 % von %2 Dateien (%3) %4 verbleiben"
 #, qt-format
 msgctxt "DownloadManager|"
 msgid "%1% - Download Manager"
-msgstr "%1 % - Download-Verwaltung"
+msgstr "%1 % – Download-Verwaltung"
 
 #: lib/downloads/downloadmanager.cpp:269
 msgctxt "DownloadManager|"
 msgid "Save file as..."
-msgstr "Datei speichern als..."
+msgstr "Datei speichern unter …"
 
 #: lib/downloads/downloadmanager.cpp:279
 msgctxt "DownloadManager|"
@@ -1754,7 +1755,7 @@ msgstr "HTML-Seite, vollständig (*.html)"
 #: lib/downloads/downloadmanager.cpp:285
 msgctxt "DownloadManager|"
 msgid "Save page as..."
-msgstr "Seite speichern unter ..."
+msgstr "Seite speichern unter …"
 
 #: lib/downloads/downloadmanager.cpp:382
 msgctxt "DownloadManager|"
@@ -1803,7 +1804,7 @@ msgstr "Wie soll Falkon mit dieser Datei verfahren?"
 #: lib/downloads/downloadoptionsdialog.ui:47
 msgctxt "DownloadOptionsDialog|"
 msgid "Open..."
-msgstr "Öffnen ..."
+msgstr "Öffnen …"
 
 #: lib/downloads/downloadoptionsdialog.ui:54
 msgctxt "DownloadOptionsDialog|"
@@ -2238,7 +2239,7 @@ msgstr "Einfügen und &Suchen"
 #, qt-format
 msgctxt "WebSearchBar|"
 msgid "Add %1 ..."
-msgstr "%1 hinzufügen ..."
+msgstr "%1 hinzufügen …"
 
 #: lib/navigation/websearchbar.cpp:131
 msgctxt "WebSearchBar|"
@@ -2855,7 +2856,7 @@ msgstr "Name:"
 #: lib/opensearch/editsearchengine.ui:30
 msgctxt "EditSearchEngine|"
 msgid "URL:"
-msgstr ""
+msgstr "Adresse (URL):"
 
 #: lib/opensearch/editsearchengine.ui:44
 msgctxt "EditSearchEngine|"
@@ -2863,12 +2864,9 @@ msgid "Post Data:"
 msgstr "Post-Data:"
 
 #: lib/opensearch/editsearchengine.ui:54
-#, fuzzy
-#| msgctxt "WebSearchBar|"
-#| msgid "Show suggestions"
 msgctxt "EditSearchEngine|"
 msgid "Suggestions URL:"
-msgstr "Vorschläge anzeigen"
+msgstr "Adresse für Vorschläge:"
 
 #: lib/opensearch/editsearchengine.ui:64
 msgctxt "EditSearchEngine|"
@@ -2883,17 +2881,14 @@ msgstr "Symbol:"
 #: lib/opensearch/editsearchengine.ui:103
 msgctxt "EditSearchEngine|"
 msgid "Change..."
-msgstr "Ändern ..."
+msgstr "Ändern …"
 
 #: lib/opensearch/editsearchengine.ui:126
-#, fuzzy
-#| msgctxt "EditSearchEngine|"
-#| msgid "<b>Note: </b>%s in url or post data represent searched string"
 msgctxt "EditSearchEngine|"
 msgid "<b>Note: </b>%s in URLs and post data represent searched string"
 msgstr ""
-"<b>Hinweis: </b>%s in der URL oder Post-Data entspricht der gesuchten "
-"Zeichenfolge"
+"<b>Hinweis: </b>%s in Adressen (URLs) und Post-Daten entspricht der "
+"gesuchten Zeichenfolge"
 
 #: lib/opensearch/opensearchreader.cpp:105
 msgctxt "QObject|"
@@ -2934,7 +2929,7 @@ msgstr "Suchmaschinen verwalten"
 #: lib/opensearch/searchenginesdialog.ui:22
 msgctxt "SearchEnginesDialog|"
 msgid "Add..."
-msgstr "Hinzufügen ..."
+msgstr "Hinzufügen …"
 
 #: lib/opensearch/searchenginesdialog.ui:29
 msgctxt "SearchEnginesDialog|"
@@ -3035,12 +3030,12 @@ msgstr "Lesezeichen"
 #: lib/other/browsinglibrary.cpp:61
 msgctxt "BrowsingLibrary|"
 msgid "Import Bookmarks..."
-msgstr "Lesezeichen importieren ..."
+msgstr "Lesezeichen importieren …"
 
 #: lib/other/browsinglibrary.cpp:62
 msgctxt "BrowsingLibrary|"
 msgid "Export Bookmarks..."
-msgstr "Lesezeichen exportieren ..."
+msgstr "Lesezeichen exportieren …"
 
 #: lib/other/browsinglibrary.ui:14
 msgctxt "BrowsingLibrary|"
@@ -3055,7 +3050,7 @@ msgstr "Import und Export"
 #: lib/other/browsinglibrary.ui:84
 msgctxt "BrowsingLibrary|"
 msgid "Search..."
-msgstr "Suchen ..."
+msgstr "Suchen …"
 
 #: lib/other/clearprivatedata.cpp:155
 msgctxt "ClearPrivateData|"
@@ -3166,7 +3161,7 @@ msgstr "Bilddateien"
 #: lib/other/iconchooser.cpp:42 lib/other/iconchooser.ui:14
 msgctxt "IconChooser|"
 msgid "Choose icon..."
-msgstr "Symbol auswählen ..."
+msgstr "Symbol auswählen …"
 
 #: lib/other/iconchooser.ui:20
 msgctxt "IconChooser|"
@@ -3181,7 +3176,7 @@ msgstr "Bilddatei (.png, .jpg, .jpeg, .gif)"
 #: lib/other/iconchooser.ui:42
 msgctxt "IconChooser|"
 msgid "Choose file..."
-msgstr "Datei wählen ..."
+msgstr "Datei auswählen …"
 
 #: lib/other/iconchooser.ui:52
 msgctxt "IconChooser|"
@@ -3296,7 +3291,7 @@ msgstr "Diese Vorschau ist nicht verfügbar"
 #: lib/other/siteinfo.cpp:263
 msgctxt "SiteInfo|"
 msgid "Save image..."
-msgstr "Bild speichern ..."
+msgstr "Bild speichern …"
 
 #: lib/other/siteinfo.cpp:271
 msgctxt "SiteInfo|"
@@ -3306,7 +3301,7 @@ msgstr "Datei kann nicht gespeichert werden"
 #: lib/other/siteinfo.cpp:281
 msgctxt "SiteInfo|"
 msgid "Loading..."
-msgstr "Laden ..."
+msgstr "Wird geladen …"
 
 #: lib/other/siteinfo.cpp:294
 msgctxt "SiteInfo|"
@@ -3469,7 +3464,7 @@ msgstr "Registrieren"
 #: lib/other/siteinfowidget.ui:98
 msgctxt "SiteInfoWidget|"
 msgid "More..."
-msgstr "Mehr ..."
+msgstr "Mehr …"
 
 #: lib/other/sitesettingsmanager.cpp:324
 msgctxt "SiteSettingsManager|"
@@ -3640,12 +3635,12 @@ msgstr "Datei"
 #: lib/popupwindow/popupwindow.cpp:84
 msgctxt "PopupWindow|"
 msgid "Send Link..."
-msgstr "Verknüpfung senden ..."
+msgstr "Verknüpfung senden …"
 
 #: lib/popupwindow/popupwindow.cpp:85
 msgctxt "PopupWindow|"
 msgid "&Print..."
-msgstr "&Drucken ..."
+msgstr "&Drucken …"
 
 #: lib/popupwindow/popupwindow.cpp:87
 msgctxt "PopupWindow|"
@@ -3701,7 +3696,7 @@ msgstr "Seiten-&Quelltext"
 #, qt-format
 msgctxt "PopupWindow|"
 msgid "%1 - Falkon"
-msgstr "%1 - Falkon"
+msgstr "%1 — Falkon"
 
 #: lib/preferences/acceptlanguage.cpp:99 lib/preferences/acceptlanguage.cpp:164
 #, qt-format
@@ -3717,7 +3712,7 @@ msgstr "Bevorzugte Sprache"
 #: lib/preferences/acceptlanguage.ui:25
 msgctxt "AcceptLanguage|"
 msgid "Add..."
-msgstr "Hinzufügen ..."
+msgstr "Hinzufügen …"
 
 #: lib/preferences/acceptlanguage.ui:32
 msgctxt "AcceptLanguage|"
@@ -3752,12 +3747,12 @@ msgstr "Eigene Definition:"
 #: lib/preferences/autofillmanager.cpp:67
 msgctxt "AutoFillManager|"
 msgid "Import Passwords from File..."
-msgstr "Passwörter aus Datei importieren ..."
+msgstr "Passwörter aus Datei importieren …"
 
 #: lib/preferences/autofillmanager.cpp:68
 msgctxt "AutoFillManager|"
 msgid "Export Passwords to File..."
-msgstr "Passwörter in Datei exportieren ..."
+msgstr "Passwörter in Datei exportieren …"
 
 #: lib/preferences/autofillmanager.cpp:70
 msgctxt "AutoFillManager|"
@@ -3775,7 +3770,7 @@ msgstr "Passwörter im Klartext anzeigen"
 #: lib/preferences/autofillmanager.cpp:130
 msgctxt "AutoFillManager|"
 msgid "Change backend..."
-msgstr "Backend ändern ..."
+msgstr "Backend ändern …"
 
 #: lib/preferences/autofillmanager.cpp:130
 msgctxt "AutoFillManager|"
@@ -3817,7 +3812,7 @@ msgstr "Passwort ändern:"
 #: lib/preferences/autofillmanager.cpp:313
 msgctxt "AutoFillManager|"
 msgid "Choose file..."
-msgstr "Datei wählen ..."
+msgstr "Datei auswählen …"
 
 #: lib/preferences/autofillmanager.cpp:327
 msgctxt "AutoFillManager|"
@@ -4064,8 +4059,8 @@ msgctxt "PluginsList|"
 msgid ""
 "<a href=\"https://store.kde.org/browse/cat/571/\">Get more extensions...</a>"
 msgstr ""
-"<a href=\"https://store.kde.org/browse/cat/571/\">Erweiterungen "
-"herunterladen ...</a>"
+"<a href=\"https://store.kde.org/browse/cat/571/\">Weitere Erweiterungen "
+"herunterladen …</a>"
 
 #: lib/preferences/pluginsmanager.cpp:201
 msgctxt "PluginsManager|"
@@ -4122,7 +4117,7 @@ msgstr "%1 %"
 #: lib/preferences/preferences.cpp:628
 msgctxt "Preferences|"
 msgid "Choose executable location..."
-msgstr "Ausführbare Datei auswählen ..."
+msgstr "Ort der ausführbaren Datei auswählen …"
 
 #: lib/preferences/preferences.cpp:671
 msgctxt "Preferences|"
@@ -4137,12 +4132,12 @@ msgstr "Verschieben Sie es auf dem Bildschirm nach Belieben."
 #: lib/preferences/preferences.cpp:721
 msgctxt "Preferences|"
 msgid "Choose download location..."
-msgstr "Download-Verzeichnis auswählen ..."
+msgstr "Ort für Downloads auswählen …"
 
 #: lib/preferences/preferences.cpp:735
 msgctxt "Preferences|"
 msgid "Choose stylesheet location..."
-msgstr "Stilvorlagen-Verzeichnis wählen ..."
+msgstr "Ort für Stilvorlagen auswählen …"
 
 #: lib/preferences/preferences.cpp:746
 msgctxt "Preferences|"
@@ -4152,7 +4147,7 @@ msgstr "Gelöscht"
 #: lib/preferences/preferences.cpp:854
 msgctxt "Preferences|"
 msgid "Choose cache path..."
-msgstr "Zwischenspeicherordner auswählen ..."
+msgstr "Zwischenspeicherordner auswählen …"
 
 #: lib/preferences/preferences.cpp:885
 msgctxt "Preferences|"
@@ -4337,7 +4332,7 @@ msgstr "Leeres Unterfenster öffnen"
 #: lib/preferences/preferences.ui:397
 msgctxt "Preferences|"
 msgid "Open other page..."
-msgstr "Andere Seite öffnen ..."
+msgstr "Andere Seite öffnen …"
 
 #: lib/preferences/preferences.ui:405
 msgctxt "Preferences|"
@@ -4417,7 +4412,7 @@ msgstr "px"
 #: lib/preferences/preferences.ui:577
 msgctxt "Preferences|"
 msgid "Show Profile Name in Window Title"
-msgstr ""
+msgstr "Profilnamen im Fenstertitel anzeigen"
 
 #: lib/preferences/preferences.ui:586
 msgctxt "Preferences|"
@@ -4434,7 +4429,7 @@ msgstr ""
 #: lib/preferences/preferences.ui:2812
 msgctxt "Preferences|"
 msgid "..."
-msgstr "..."
+msgstr "…"
 
 #: lib/preferences/preferences.ui:618 lib/preferences/preferences.ui:632
 #: lib/preferences/preferences.ui:1141
@@ -4484,28 +4479,22 @@ msgstr ""
 #: lib/preferences/preferences.ui:738
 msgctxt "Preferences|"
 msgid "When closing the active tab, activate:"
-msgstr ""
+msgstr "Beim Schließen des aktiven Unterfensters aktivieren:"
 
 #: lib/preferences/preferences.ui:746
-#, fuzzy
-#| msgctxt "SearchToolbar|"
-#| msgid "&Previous"
 msgctxt "Preferences|"
 msgid "Previous tab"
-msgstr "&Zurück"
+msgstr "Vorheriges Unterfenster"
 
 #: lib/preferences/preferences.ui:751
-#, fuzzy
-#| msgctxt "TabWidget|"
-#| msgid "New tab"
 msgctxt "Preferences|"
 msgid "Next tab"
-msgstr "Neues Unterfenster"
+msgstr "Nächstes Unterfenster"
 
 #: lib/preferences/preferences.ui:756
 msgctxt "Preferences|"
 msgid "Previously active tab"
-msgstr ""
+msgstr "Zuletzt aktives Unterfenster"
 
 #: lib/preferences/preferences.ui:782
 msgctxt "Preferences|"
@@ -4520,7 +4509,7 @@ msgstr "Neue leere Unterfenster nach dem aktiven Unterfenster öffnen"
 #: lib/preferences/preferences.ui:796
 msgctxt "Preferences|"
 msgid "Reverse new tabs order"
-msgstr ""
+msgstr "Reihenfolge der neuen Unterfenster umkehren"
 
 #: lib/preferences/preferences.ui:803
 msgctxt "Preferences|"
@@ -4746,7 +4735,7 @@ msgstr "Native Bildlaufleiste verwenden"
 #: lib/preferences/preferences.ui:1256
 msgctxt "Preferences|"
 msgid "Disable automatic playing of videos"
-msgstr "Automatische Wiedergabe von Videos abschalten"
+msgstr "Automatische Video-Wiedergabe deaktivieren"
 
 #: lib/preferences/preferences.ui:1263
 msgctxt "Preferences|"
@@ -4784,12 +4773,9 @@ msgid "Allow image animation"
 msgstr "Animierte Bilder erlauben"
 
 #: lib/preferences/preferences.ui:1314
-#, fuzzy
-#| msgctxt "Preferences|"
-#| msgid "Preffer color scheme:"
 msgctxt "Preferences|"
 msgid "Preferred color scheme:"
-msgstr "Farbschema bevorzugen:"
+msgstr "Bevorzugtes Farbschema:"
 
 #: lib/preferences/preferences.ui:1349
 msgctxt "Preferences|"
@@ -5449,7 +5435,7 @@ msgid ""
 "<a href=\"https://store.kde.org/browse/cat/572/\">Get more themes...</a>"
 msgstr ""
 "<a href=\"https://store.kde.org/browse/cat/572/\">Weitere Designs "
-"herunterladen ...</a>"
+"herunterladen …</a>"
 
 #: lib/preferences/useragentdialog.cpp:99
 msgctxt "UserAgentDialog|"
@@ -5714,7 +5700,7 @@ msgstr "Löschen"
 #: lib/sidebar/bookmarkssidebar.ui:41
 msgctxt "BookmarksSideBar|"
 msgid "Search..."
-msgstr "Suchen ..."
+msgstr "Suchen …"
 
 #: lib/sidebar/historysidebar.cpp:96
 msgctxt "HistorySideBar|"
@@ -5739,7 +5725,7 @@ msgstr "Löschen"
 #: lib/sidebar/historysidebar.ui:32
 msgctxt "HistorySideBar|"
 msgid "Search..."
-msgstr "Suchen ..."
+msgstr "Suchen …"
 
 #: lib/sidebar/sidebar.cpp:66 lib/sidebar/sidebar.cpp:110
 msgctxt "SideBar|"
@@ -6175,12 +6161,12 @@ msgstr "Seite neu laden"
 #: lib/webengine/webpage.cpp:598
 msgctxt "WebPage|"
 msgid "Choose file..."
-msgstr "Datei auswählen ..."
+msgstr "Datei auswählen …"
 
 #: lib/webengine/webpage.cpp:602
 msgctxt "WebPage|"
 msgid "Choose files..."
-msgstr "Dateien wählen ..."
+msgstr "Dateien auswählen …"
 
 #: lib/webengine/webpage.cpp:738
 msgctxt "WebPage|"
@@ -6241,7 +6227,7 @@ msgstr "&Lesezeichen für diese Seite hinzufügen"
 #: lib/webengine/webview.cpp:790
 msgctxt "WebView|"
 msgid "&Save page as..."
-msgstr "Seite &speichern unter..."
+msgstr "Seite speichern &unter …"
 
 #: lib/webengine/webview.cpp:791
 msgctxt "WebView|"
@@ -6251,7 +6237,7 @@ msgstr "Verknüpfung zur Seite &kopieren"
 #: lib/webengine/webview.cpp:792
 msgctxt "WebView|"
 msgid "Send page link..."
-msgstr "Verknüpfung der Seite versenden ..."
+msgstr "Verknüpfung zur Seite versenden …"
 
 #: lib/webengine/webview.cpp:794
 msgctxt "WebView|"
@@ -6291,12 +6277,12 @@ msgstr "&Lesezeichen für diese Verknüpfung hinzufügen"
 #: lib/webengine/webview.cpp:823
 msgctxt "WebView|"
 msgid "&Save link as..."
-msgstr "&Ziel speichern unter..."
+msgstr "&Verknüpfung speichern unter …"
 
 #: lib/webengine/webview.cpp:824
 msgctxt "WebView|"
 msgid "Send link..."
-msgstr "Verknüpfung senden ..."
+msgstr "Verknüpfung senden …"
 
 #: lib/webengine/webview.cpp:825
 msgctxt "WebView|"
@@ -6321,17 +6307,17 @@ msgstr "Bilda&dresse kopieren"
 #: lib/webengine/webview.cpp:847
 msgctxt "WebView|"
 msgid "&Save image as..."
-msgstr "Bild &speichern unter ..."
+msgstr "Bild &speichern unter …"
 
 #: lib/webengine/webview.cpp:848
 msgctxt "WebView|"
 msgid "Send image..."
-msgstr "Bild versenden ..."
+msgstr "Bild senden …"
 
 #: lib/webengine/webview.cpp:867
 msgctxt "WebView|"
 msgid "Send text..."
-msgstr "Text senden ..."
+msgstr "Text senden …"
 
 #: lib/webengine/webview.cpp:879
 msgctxt "WebView|"
@@ -6347,7 +6333,7 @@ msgstr "Suchen nach \"%1 ..\" mit %2"
 #: lib/webengine/webview.cpp:899
 msgctxt "WebView|"
 msgid "Search with..."
-msgstr "Suchen mit ..."
+msgstr "Suchen mit …"
 
 #: lib/webengine/webview.cpp:921
 msgctxt "WebView|"
@@ -6362,7 +6348,7 @@ msgstr "&Pause"
 #: lib/webengine/webview.cpp:922
 msgctxt "WebView|"
 msgid "Un&mute"
-msgstr "&Ton einschalten"
+msgstr "Stummschaltung &aufheben"
 
 #: lib/webengine/webview.cpp:922
 msgctxt "WebView|"
@@ -6438,7 +6424,7 @@ msgstr "%1 von %2"
 #: lib/webtab/searchtoolbar.ui:48
 msgctxt "SearchToolbar|"
 msgid "Find..."
-msgstr "Suchen ..."
+msgstr "Suchen …"
 
 #: lib/webtab/searchtoolbar.ui:58
 msgctxt "SearchToolbar|"
@@ -6474,7 +6460,7 @@ msgstr "Element untersuchen"
 #, qt-format
 msgctxt "WebTab|"
 msgid "%1 - Falkon"
-msgstr "%1 - Falkon"
+msgstr "%1 — Falkon"
 
 #~ msgctxt "EditSearchEngine|"
 #~ msgid "Url:"
