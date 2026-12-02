@@ -1,12 +1,19 @@
+# Translation of falkon_qt.po into Serbian.
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the falkon package.
 # Mladen Pejaković <pejakm@autistici.org>, 2017
 # Mladen Pejaković <pejakm@autistici.org>, 2017
 # Mladen Pejaković <pejakm@autistici.org>, 2017
 # Mladen Pejaković <pejakm@autistici.org>, 2017
+# Chusslove Illich <caslav.ilic@gmx.net>, 2018, 2020.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
+"Project-Id-Version: falkon_qt\n"
+"PO-Revision-Date: 2026-12-01 11:28+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -152,30 +159,27 @@ msgstr "Адблок"
 #: lib/adblock/adblockicon.cpp:52
 msgctxt "AdBlockIcon|"
 msgid "AdBlock Icon"
-msgstr ""
+msgstr "Иконица Адблока"
 
 #: lib/adblock/adblockicon.cpp:86
 msgctxt "AdBlockIcon|"
 msgid "AdBlock is disabled"
-msgstr ""
+msgstr "Адблок је искључен"
 
 #: lib/adblock/adblockicon.cpp:92
 msgctxt "AdBlockIcon|"
 msgid "AdBlock is disabled on this site "
-msgstr ""
+msgstr "Адблок је искључен на овом сајту "
 
 #: lib/adblock/adblockicon.cpp:98
 msgctxt "AdBlockIcon|"
 msgid "AdBlock is active"
-msgstr ""
+msgstr "Адблок је активан"
 
 #: lib/adblock/adblockicon.cpp:146
-#, fuzzy
-#| msgctxt "AdBlockDialog|"
-#| msgid "Enable AdBlock"
 msgctxt "AdBlockIcon|"
 msgid "&Enable AdBlock"
-msgstr "Укључи Адблок"
+msgstr "&Укључи Адблок"
 
 #: lib/adblock/adblockicon.cpp:151
 msgctxt "AdBlockIcon|"
@@ -212,7 +216,7 @@ msgstr "EasyList"
 #: lib/adblock/adblockmanager.cpp:324
 msgctxt "AdBlockManager|"
 msgid "NoCoin List"
-msgstr ""
+msgstr "Списак NoCoin"
 
 #: lib/adblock/adblocksubscription.cpp:176
 msgctxt "AdBlockSubscription|"
@@ -228,7 +232,7 @@ msgstr "Посебни филтери"
 #, qt-format
 msgctxt "AdBlockTreeModel|"
 msgid "%1 - %2"
-msgstr ""
+msgstr "%1 - %2"
 
 #: lib/adblock/adblocktreewidget.cpp:88
 msgctxt "AdBlockTreeWidget|"
@@ -253,18 +257,18 @@ msgstr "Упишите ваш филтерски израз овде:"
 #: lib/adblock/adblockurlinterceptor.cpp:44
 msgctxt "AdBlockUrlInterceptor|"
 msgid "Blocked content"
-msgstr ""
+msgstr "Блокиран садржај"
 
 #: lib/adblock/adblockurlinterceptor.cpp:45
 #, qt-format
 msgctxt "AdBlockUrlInterceptor|"
 msgid "Blocked by <i>%1 (%2)</i>"
-msgstr ""
+msgstr "Блокирано правилом <i>%1 (%2)</i>"
 
 #: lib/app/browserwindow.cpp:205 lib/app/browserwindow.cpp:1014
 msgctxt "BrowserWindow|"
 msgid "Falkon"
-msgstr ""
+msgstr "Falkon"
 
 #: lib/app/browserwindow.cpp:400
 msgctxt "BrowserWindow|"
@@ -274,7 +278,7 @@ msgstr "ИП адреса текуће странице"
 #: lib/app/browserwindow.cpp:757
 msgctxt "BrowserWindow|"
 msgid " ["
-msgstr ""
+msgstr " ["
 
 #: lib/app/browserwindow.cpp:760
 msgctxt "BrowserWindow|"
@@ -285,7 +289,7 @@ msgstr " (приватно прегледање)"
 #, qt-format
 msgctxt "BrowserWindow|"
 msgid "%1 - Falkon"
-msgstr ""
+msgstr "%1 - Falkon"
 
 #: lib/app/browserwindow.cpp:1082
 msgctxt "BrowserWindow|"
@@ -338,14 +342,7 @@ msgid "Open file..."
 msgstr "Отвори фајл..."
 
 #: lib/app/browserwindow.cpp:1531
-#, fuzzy, qt-format
-#| msgctxt "BrowserWindow|"
-#| msgid ""
-#| "There are still %n open tabs and your session won't be stored. \n"
-#| "Are you sure you want to close this window?"
-#| msgid_plural ""
-#| "There are still %n open tabs and your session won't be stored. \n"
-#| "Are you sure you want to close this window?"
+#, qt-format
 msgctxt "BrowserWindow|"
 msgid ""
 "There are still %n open tabs and your session won't be stored.\n"
@@ -354,13 +351,13 @@ msgid_plural ""
 "There are still %n open tabs and your session won't be stored.\n"
 "Are you sure you want to close this window?"
 msgstr[0] ""
-"И даље имате %n отворен језичак а ваша сесија неће бити сачувана.\n"
+"И даље имате %n отворен језичак, а ваша сесија неће бити сачувана.\n"
 "Желите ли заиста да затворите овај прозор?"
 msgstr[1] ""
-"И даље имате %n отворена језичка а ваша сесија неће бити сачувана.\n"
+"И даље имате %n отворена језичка, а ваша сесија неће бити сачувана.\n"
 "Желите ли заиста да затворите овај прозор?"
 msgstr[2] ""
-"И даље имате %n отворених језичака а ваша сесија неће бити сачувана.\n"
+"И даље имате %n отворених језичака, а ваша сесија неће бити сачувана.\n"
 "Желите ли заиста да затворите овај прозор?"
 
 #: lib/app/browserwindow.cpp:1532
@@ -374,26 +371,18 @@ msgid "There are still open tabs"
 msgstr "И даље имате отворених језичака"
 
 #: lib/app/mainapplication.cpp:1203
-#, fuzzy
-#| msgctxt "MainApplication|"
-#| msgid ""
-#| "QupZilla is not currently your default browser. Would you like to make it "
-#| "your default browser?"
 msgctxt "MainApplication|"
 msgid ""
 "Falkon is not currently your default browser. Would you like to make it your "
 "default browser?"
 msgstr ""
-"Капзила тренутно није ваш подразумевани прегледач веба. Да ли желите да "
-"поставите за подразумеваног прегледача?"
+"Falkon тренутно није ваш подразумевани прегледач. Желите ли да га поставите "
+"за подразумевани прегледач?"
 
 #: lib/app/mainapplication.cpp:1204
-#, fuzzy
-#| msgctxt "MainApplication|"
-#| msgid "Always perform this check when starting QupZilla."
 msgctxt "MainApplication|"
 msgid "Always perform this check when starting Falkon."
-msgstr "Увек изврши ову проверу по покретању Капзиле."
+msgstr "Увек изврши ову проверу при покретању програма Falkon."
 
 #: lib/app/mainapplication.cpp:1206
 msgctxt "MainApplication|"
@@ -401,31 +390,25 @@ msgid "Default Browser"
 msgstr "Подразумевани прегледач"
 
 #: lib/app/mainapplication.cpp:1341
-#, fuzzy
-#| msgctxt "MainApplication|"
-#| msgid ""
-#| "QupZilla is a new, fast and secure open-source WWW browser. QupZilla is "
-#| "licensed under GPL version 3 or (at your option) any later version. It is "
-#| "based on WebKit core and Qt Framework."
 msgctxt "MainApplication|"
 msgid ""
 "Falkon is a new and very fast Qt web browser. Falkon is licensed under GPL "
 "version 3 or (at your option) any later version. It is based on QtWebEngine "
 "and Qt Framework."
 msgstr ""
-"Капзила је нов, брз и сигуран веб прегледач отвореног кода. Лиценциран под "
-"издањем 3 ГПЛ лиценце или (по вашем нахођењу) било којим каснијим издањем "
-"лиценце. Базиран на ВебКит језгру и Кут радном окружењу."
+"Falkon је нов и веома брз веб прегледач заснован на КуТ‑у. Falkon је "
+"лиценциран под ОЈЛ‑ом, издање 3 или (по вашем избору) било које касније "
+"издање. Заснован је на КуТ‑вебенџину и радном оквиру КуТ."
 
 #: lib/app/mainmenu.cpp:84 lib/app/mainmenu.cpp:502
 msgctxt "MainMenu|"
 msgid "Sessions"
-msgstr ""
+msgstr "Сесије"
 
 #: lib/app/mainmenu.cpp:472
 msgctxt "MainMenu|"
 msgid "&About Falkon"
-msgstr ""
+msgstr "&О програму Falkon"
 
 #: lib/app/mainmenu.cpp:477
 msgctxt "MainMenu|"
@@ -475,7 +458,7 @@ msgstr "Затвори прозор"
 #: lib/app/mainmenu.cpp:505
 msgctxt "MainMenu|"
 msgid "Session Manager"
-msgstr ""
+msgstr "Менаџер сесија"
 
 #: lib/app/mainmenu.cpp:512
 msgctxt "MainMenu|"
@@ -545,7 +528,7 @@ msgstr "Траке алатки"
 #: lib/app/mainmenu.cpp:546
 msgctxt "MainMenu|"
 msgid "Sidebar"
-msgstr ""
+msgstr "Бочна трака"
 
 #: lib/app/mainmenu.cpp:548
 msgctxt "MainMenu|"
@@ -680,20 +663,16 @@ msgid "for <b>%1</b>"
 msgstr "за <b>%1</b>"
 
 #: lib/autofill/autofillnotification.cpp:47
-#, fuzzy, qt-format
-#| msgctxt "AutoFillNotification|"
-#| msgid "Do you want QupZilla to update saved password %1?"
+#, qt-format
 msgctxt "AutoFillNotification|"
 msgid "Do you want Falkon to update saved password %1?"
-msgstr "Желите ли да Капзила ажурира лозинку %1?"
+msgstr "Желите ли да Falkon ажурира сачувану лозинку %1?"
 
 #: lib/autofill/autofillnotification.cpp:53
-#, fuzzy, qt-format
-#| msgctxt "AutoFillNotification|"
-#| msgid "Do you want QupZilla to remember the password %1 %2?"
+#, qt-format
 msgctxt "AutoFillNotification|"
 msgid "Do you want Falkon to remember the password %1 %2?"
-msgstr "Желите ли да Капзила упамти лозинку %1 %2?"
+msgstr "Желите ли да Falkon запамти лозинку %1 %2?"
 
 #: lib/autofill/autofillnotification.ui:69
 msgctxt "AutoFillNotification|"
@@ -749,18 +728,13 @@ msgid "Warning!"
 msgstr "Упозорење!"
 
 #: lib/autofill/passwordbackends/databaseencryptedpasswordbackend.cpp:580
-#, fuzzy
-#| msgctxt "AutoFill|"
-#| msgid ""
-#| "This backend needs a master password to be set! QupZilla just switches to "
-#| "its default backend"
 msgctxt "AutoFill|"
 msgid ""
 "This backend needs a master password to be set! Falkon just switches to its "
 "default backend"
 msgstr ""
-"Ова позадина захтева да главна лозинка буде постављена! Капзила враћа "
-"подразумевану позадину"
+"Ова позадина захтева да главна лозинка буде постављена! Falkon се само "
+"пребацује на своју подразумевану позадину"
 
 #: lib/autofill/passwordbackends/databaseencryptedpasswordbackend.cpp:601
 msgctxt "MasterPasswordDialog|"
@@ -1064,8 +1038,8 @@ msgid ""
 "You can import bookmarks from any browser that supports HTML exporting. This "
 "file has usually these suffixes"
 msgstr ""
-"Можете увести обележиваче из било ког прегледача који подржава извоз у ХТМЛ-"
-"у. Овај фајл обично има ове суфиксе"
+"Можете увести обележиваче из било ког прегледача који подржава извоз у "
+"ХТМЛ‑у. Овај фајл обично има ове суфиксе"
 
 #: lib/bookmarks/bookmarksimport/htmlimporter.cpp:43
 msgctxt "BookmarksImporter|"
@@ -1103,7 +1077,7 @@ msgstr "Фајл није исправан фајл Опериних обеле�
 #: lib/bookmarks/bookmarksimport/operaimporter.cpp:69
 msgctxt "BookmarksImporter|"
 msgid "Only UTF-8 encoded Opera bookmarks file is supported!"
-msgstr "Подржан је само УТФ-8 кодиран фајл Опериних обележивача!"
+msgstr "Подржан је само УТФ‑8 кодиран фајл Опериних обележивача!"
 
 #: lib/bookmarks/bookmarksmanager.cpp:106
 msgctxt "BookmarksManager|"
@@ -1138,36 +1112,24 @@ msgid "New Separator"
 msgstr "Нови раздвајач"
 
 #: lib/bookmarks/bookmarksmanager.cpp:117
-#, fuzzy
-#| msgctxt "LineEdit|"
-#| msgid "Cu&t"
 msgctxt "BookmarksManager|"
 msgid "Cu&t"
 msgstr "&Исеци"
 
 #: lib/bookmarks/bookmarksmanager.cpp:118
-#, fuzzy
-#| msgctxt "LineEdit|"
-#| msgid "&Copy"
 msgctxt "BookmarksManager|"
 msgid "&Copy"
 msgstr "&Копирај"
 
 #: lib/bookmarks/bookmarksmanager.cpp:119
-#, fuzzy
-#| msgctxt "LineEdit|"
-#| msgid "&Paste"
 msgctxt "BookmarksManager|"
 msgid "&Paste"
 msgstr "&Налепи"
 
 #: lib/bookmarks/bookmarksmanager.cpp:121
-#, fuzzy
-#| msgctxt "CookieManager|"
-#| msgid "Remove"
 msgctxt "BookmarksManager|"
 msgid "&Remove"
-msgstr "Уклони"
+msgstr "&Уклони"
 
 #: lib/bookmarks/bookmarksmanager.ui:14
 msgctxt "BookmarksManager|"
@@ -1240,9 +1202,6 @@ msgid "Open in new private window"
 msgstr "Отвори у приватном прозору"
 
 #: lib/bookmarks/bookmarkstoolbar.cpp:77 lib/bookmarks/bookmarkstoolbar.cpp:197
-#, fuzzy
-#| msgctxt "BookmarksManager|"
-#| msgid "New Folder"
 msgctxt "BookmarksToolbar|"
 msgid "New Folder"
 msgstr "Нова фасцикла"
@@ -1270,7 +1229,7 @@ msgstr "Прикажи само текст"
 #: lib/bookmarks/bookmarkstoolbar.cpp:197
 msgctxt "BookmarksToolbar|"
 msgid "Enter Folder Name:"
-msgstr ""
+msgstr "Унесите име фасцикле:"
 
 #: lib/bookmarks/bookmarkstools.cpp:77
 #, qt-format
@@ -1296,7 +1255,7 @@ msgstr "Изаберите фасциклу обележивача:"
 #: lib/bookmarks/bookmarkstools.cpp:199
 msgctxt "Bookmarks|"
 msgid "Bookmark All Tabs"
-msgstr "Обележи све језичке"
+msgstr "Обележавање свих језичака"
 
 #: lib/bookmarks/bookmarkstools.cpp:240
 msgctxt "Bookmarks|"
@@ -1326,13 +1285,14 @@ msgstr "Уређивање обележивача"
 #: lib/bookmarks/bookmarkstools.cpp:345
 msgctxt "Bookmarks|"
 msgid "Confirmation"
-msgstr ""
+msgstr "Потврда"
 
 #: lib/bookmarks/bookmarkstools.cpp:346
 #, qt-format
 msgctxt "Bookmarks|"
 msgid "Are you sure you want to open all bookmarks from '%1' folder in tabs?"
 msgstr ""
+"Желите ли заиста да отворите све обележиваче из фасцикле „%1“ у језичцима?"
 
 #: lib/bookmarks/bookmarkstools.cpp:456
 msgctxt "Bookmarks|"
@@ -1362,7 +1322,7 @@ msgstr "Уклони из обележивача"
 #: lib/bookmarks/bookmarkswidget.ui:20
 msgctxt "BookmarksWidget|"
 msgid "Add to Bookmarks"
-msgstr ""
+msgstr "Додај у обележиваче"
 
 #: lib/cookies/cookiemanager.cpp:78
 msgctxt "CookieManager|"
@@ -1398,12 +1358,9 @@ msgstr "Уклони колачиће"
 #: lib/cookies/cookiemanager.cpp:189 lib/cookies/cookiemanager.cpp:190
 #: lib/cookies/cookiemanager.cpp:191 lib/cookies/cookiemanager.cpp:192
 #: lib/cookies/cookiemanager.cpp:193 lib/cookies/cookiemanager.cpp:194
-#, fuzzy
-#| msgctxt "CookieManager|"
-#| msgid "<cookie not selected>"
 msgctxt "CookieManager|"
 msgid "<multiple cookies selected>"
-msgstr "<колачић није изабран>"
+msgstr "<изабрано више колачића>"
 
 #: lib/cookies/cookiemanager.cpp:206
 msgctxt "CookieManager|"
@@ -1590,7 +1547,7 @@ msgstr "Пречишћај колачиће пратиоце"
 #: lib/cookies/cookiemanager.ui:435
 msgctxt "CookieManager|"
 msgid "Delete cookies on close"
-msgstr ""
+msgstr "Обриши колачиће при затварању"
 
 #: lib/downloads/downloaditem.cpp:77
 msgctxt "DownloadItem|"
@@ -1658,28 +1615,22 @@ msgid "Unknown speed"
 msgstr "Брзина није позната"
 
 #: lib/downloads/downloaditem.cpp:226
-#, fuzzy, qt-format
-#| msgctxt "DownloadItem|"
-#| msgid "kB/s"
+#, qt-format
 msgctxt "DownloadItem|"
 msgid "%1 kB/s"
-msgstr "kB/s"
+msgstr "%1 kB/s"
 
 #: lib/downloads/downloaditem.cpp:231
-#, fuzzy, qt-format
-#| msgctxt "DownloadItem|"
-#| msgid "MB/s"
+#, qt-format
 msgctxt "DownloadItem|"
 msgid "%1 MB/s"
-msgstr "MB/s"
+msgstr "%1 MB/s"
 
 #: lib/downloads/downloaditem.cpp:235
-#, fuzzy, qt-format
-#| msgctxt "DownloadItem|"
-#| msgid "GB/s"
+#, qt-format
 msgctxt "DownloadItem|"
 msgid "%1 GB/s"
-msgstr "GB/s"
+msgstr "%1 GB/s"
 
 #: lib/downloads/downloaditem.cpp:263
 msgctxt "DownloadItem|"
@@ -1699,12 +1650,10 @@ msgid "Remaining %1 - %2 of %3 (%4)"
 msgstr "Преостало %1 - %2 од %3 (%4)"
 
 #: lib/downloads/downloaditem.cpp:299
-#, fuzzy, qt-format
-#| msgctxt "DownloadItem|"
-#| msgid "Cancelled - %1"
+#, qt-format
 msgctxt "DownloadItem|"
 msgid "Paused - %1"
-msgstr "Отказано - %1"
+msgstr "Паузирано - %1"
 
 #: lib/downloads/downloaditem.cpp:312
 msgctxt "DownloadItem|"
@@ -1727,20 +1676,14 @@ msgid "Cancel downloading"
 msgstr "Откажи преузимање"
 
 #: lib/downloads/downloaditem.cpp:321
-#, fuzzy
-#| msgctxt "DownloadItem|"
-#| msgid "Cancel downloading"
 msgctxt "DownloadItem|"
 msgid "Resume downloading"
-msgstr "Откажи преузимање"
+msgstr "Настави преузимање"
 
 #: lib/downloads/downloaditem.cpp:323
-#, fuzzy
-#| msgctxt "DownloadItem|"
-#| msgid "Cancel downloading"
 msgctxt "DownloadItem|"
 msgid "Pause downloading"
-msgstr "Откажи преузимање"
+msgstr "Паузирај преузимање"
 
 #: lib/downloads/downloaditem.cpp:326
 msgctxt "DownloadItem|"
@@ -1813,12 +1756,9 @@ msgid "Save page as..."
 msgstr "Сачувај страницу као..."
 
 #: lib/downloads/downloadmanager.cpp:382
-#, fuzzy
-#| msgctxt "DownloadOptionsDialog|"
-#| msgid "Download link copied."
 msgctxt "DownloadManager|"
 msgid "Falkon: Download Finished"
-msgstr "Веза је копирана."
+msgstr "Falkon: преузимање завршено"
 
 #: lib/downloads/downloadmanager.cpp:382
 msgctxt "DownloadManager|"
@@ -1854,12 +1794,9 @@ msgid "Download link copied."
 msgstr "Веза је копирана."
 
 #: lib/downloads/downloadoptionsdialog.ui:25
-#, fuzzy
-#| msgctxt "DownloadOptionsDialog|"
-#| msgid "What should QupZilla do with this file?"
 msgctxt "DownloadOptionsDialog|"
 msgid "What should Falkon do with this file?"
-msgstr "Шта да радим са овим фајлом?"
+msgstr "Шта Falkon да уради са овим фајлом?"
 
 #: lib/downloads/downloadoptionsdialog.ui:47
 msgctxt "DownloadOptionsDialog|"
@@ -1879,7 +1816,7 @@ msgstr "Преузми спољашњим менаџером"
 #: lib/downloads/downloadoptionsdialog.ui:165
 msgctxt "DownloadOptionsDialog|"
 msgid "which is:"
-msgstr ""
+msgstr "који је:"
 
 #: lib/downloads/downloadoptionsdialog.ui:215
 msgctxt "DownloadOptionsDialog|"
@@ -1899,12 +1836,12 @@ msgstr "Изабрали сте да отворите"
 #: lib/downloads/downloadsbutton.cpp:27 lib/downloads/downloadsbutton.cpp:43
 msgctxt "DownloadsButton|"
 msgid "Downloads"
-msgstr ""
+msgstr "Преузимања"
 
 #: lib/downloads/downloadsbutton.cpp:28
 msgctxt "DownloadsButton|"
 msgid "Open Download Manager"
-msgstr ""
+msgstr "Отвори менаџер преузимања"
 
 #: lib/history/history.cpp:83
 msgctxt "History|"
@@ -2040,7 +1977,7 @@ msgstr "Очисти списак"
 #: lib/history/historymenu.cpp:200
 msgctxt "HistoryMenu|"
 msgid "Restore All Closed Windows"
-msgstr ""
+msgstr "Врати све затворене прозоре"
 
 #: lib/history/historymenu.cpp:252
 msgctxt "HistoryMenu|"
@@ -2080,7 +2017,7 @@ msgstr "Затворени језичци"
 #: lib/history/historymenu.cpp:278
 msgctxt "HistoryMenu|"
 msgid "Closed Windows"
-msgstr ""
+msgstr "Затворени прозори"
 
 #: lib/history/historymodel.cpp:57
 msgctxt "HistoryModel|"
@@ -2120,29 +2057,29 @@ msgstr "Овога месеца"
 #: lib/navigation/completer/locationcompleterdelegate.cpp:158
 msgctxt "LocationCompleterDelegate|"
 msgid "Visit"
-msgstr ""
+msgstr "Посети"
 
 #: lib/navigation/completer/locationcompleterdelegate.cpp:165
 #: lib/navigation/completer/locationcompleterdelegate.cpp:172
 #, qt-format
 msgctxt "LocationCompleterDelegate|"
 msgid "Search with %1"
-msgstr ""
+msgstr "Тражи помоћу %1"
 
 #: lib/navigation/completer/locationcompleterdelegate.cpp:206
 msgctxt "LocationCompleterDelegate|"
 msgid "Switch to tab"
-msgstr ""
+msgstr "Пребаци на језичак"
 
 #: lib/navigation/completer/locationcompleterview.cpp:73
 msgctxt "LocationCompleterView|"
 msgid "Manage Search Engines"
-msgstr ""
+msgstr "Управљај моторима претраге"
 
 #: lib/navigation/completer/locationcompleterview.cpp:78
 msgctxt "LocationCompleterView|"
 msgid "Search with:"
-msgstr ""
+msgstr "Тражи помоћу:"
 
 #: lib/navigation/locationbar.cpp:96
 msgctxt "LocationBar|"
@@ -2153,12 +2090,12 @@ msgstr "Налепи и и&ди"
 #, qt-format
 msgctxt "LocationBar|"
 msgid "Enter address or search with %1"
-msgstr ""
+msgstr "Унесите адресу или тражите помоћу %1"
 
 #: lib/navigation/locationbar.cpp:173
 msgctxt "LocationBar|"
 msgid "Enter address"
-msgstr ""
+msgstr "Унесите адресу"
 
 #: lib/navigation/navigationbar.cpp:50
 msgctxt "NavigationBar|"
@@ -2188,7 +2125,7 @@ msgstr "Нови језичак"
 #: lib/navigation/navigationbar.cpp:136
 msgctxt "NavigationBar|"
 msgid "Tools"
-msgstr ""
+msgstr "Алатке"
 
 #: lib/navigation/navigationbar.cpp:149
 msgctxt "NavigationBar|"
@@ -2198,42 +2135,42 @@ msgstr "Главни мени"
 #: lib/navigation/navigationbar.cpp:166
 msgctxt "NavigationBar|"
 msgid "Exit Fullscreen"
-msgstr ""
+msgstr "Напусти цео екран"
 
 #: lib/navigation/navigationbar.cpp:192
 msgctxt "NavigationBar|"
 msgid "Back and Forward buttons"
-msgstr ""
+msgstr "Дугмад за назад и напред"
 
 #: lib/navigation/navigationbar.cpp:193
 msgctxt "NavigationBar|"
 msgid "Reload button"
-msgstr ""
+msgstr "Дугме за поновно учитавање"
 
 #: lib/navigation/navigationbar.cpp:194
 msgctxt "NavigationBar|"
 msgid "Home button"
-msgstr ""
+msgstr "Дугме за домаћу страницу"
 
 #: lib/navigation/navigationbar.cpp:195
 msgctxt "NavigationBar|"
 msgid "Add tab button"
-msgstr ""
+msgstr "Дугме за додавање језичка"
 
 #: lib/navigation/navigationbar.cpp:196
 msgctxt "NavigationBar|"
 msgid "Address and Search bar"
-msgstr ""
+msgstr "Трака адресе и претраге"
 
 #: lib/navigation/navigationbar.cpp:197
 msgctxt "NavigationBar|"
 msgid "Tools button"
-msgstr ""
+msgstr "Дугме алатки"
 
 #: lib/navigation/navigationbar.cpp:198
 msgctxt "NavigationBar|"
 msgid "Exit Fullscreen button"
-msgstr ""
+msgstr "Дугме за напуштање целог екрана"
 
 #: lib/navigation/navigationbar.cpp:399 lib/navigation/navigationbar.cpp:438
 msgctxt "NavigationBar|"
@@ -2243,37 +2180,37 @@ msgstr "Обриши историјат"
 #: lib/navigation/navigationbar.cpp:447
 msgctxt "NavigationBar|"
 msgid "Toolbars"
-msgstr ""
+msgstr "Траке алатки"
 
 #: lib/navigation/navigationbar.cpp:448
 msgctxt "NavigationBar|"
 msgid "Sidebar"
-msgstr ""
+msgstr "Бочна трака"
 
 #: lib/navigation/navigationbar.cpp:463 lib/navigation/navigationbar.cpp:477
 msgctxt "NavigationBar|"
 msgid "Configure Toolbar"
-msgstr ""
+msgstr "Подеси траку алатки"
 
 #: lib/navigation/navigationbarconfigdialog.ui:14
 msgctxt "NavigationBarConfigDialog|"
 msgid "Configure Toolbar"
-msgstr ""
+msgstr "Подешавање траке алатки"
 
 #: lib/navigation/navigationbarconfigdialog.ui:62
 msgctxt "NavigationBarConfigDialog|"
 msgid "Show search bar"
-msgstr ""
+msgstr "Прикажи траку претраге"
 
 #: lib/navigation/navigationbarconfigdialog.ui:82
 msgctxt "NavigationBarConfigDialog|"
 msgid "Available items:"
-msgstr ""
+msgstr "Доступне ставке:"
 
 #: lib/navigation/navigationbarconfigdialog.ui:89
 msgctxt "NavigationBarConfigDialog|"
 msgid "Current items:"
-msgstr ""
+msgstr "Тренутне ставке:"
 
 #: lib/navigation/reloadstopbutton.cpp:57
 msgctxt "ReloadStopButton|"
@@ -2319,13 +2256,13 @@ msgstr "Претражуј по промени мотора"
 #: lib/navigation/zoomlabel.cpp:36
 msgctxt "ZoomLabel|"
 msgid "Reset zoom level"
-msgstr ""
+msgstr "Ресетуј ниво увеличања"
 
 #: lib/navigation/zoomlabel.cpp:61
 #, qt-format
 msgctxt "ZoomLabel|"
 msgid "%1%"
-msgstr ""
+msgstr "%1%"
 
 #: lib/network/networkmanager.cpp:91
 msgctxt "NetworkManager|"
@@ -2333,17 +2270,14 @@ msgid "SSL Certificate Error!"
 msgstr "Грешка ССЛ сертификата!"
 
 #: lib/network/networkmanager.cpp:92
-#, fuzzy, qt-format
-#| msgctxt "NetworkManager|"
-#| msgid ""
-#| "The page you are trying to access has the following errors in the SSL "
-#| "certificate:"
+#, qt-format
 msgctxt "NetworkManager|"
 msgid ""
 "The page <strong>%1</strong> you are trying to access has the following "
 "errors in the SSL certificate:"
 msgstr ""
-"Страница којој покушавате да приступите има следеће грешке у ССЛ сертификату:"
+"Страница <strong>%1</strong> којој покушавате да приступите има следеће "
+"грешке у ССЛ сертификату:"
 
 #: lib/network/networkmanager.cpp:93
 msgctxt "NetworkManager|"
@@ -2351,9 +2285,6 @@ msgid "Would you like to make an exception for this certificate?"
 msgstr "Желите ли да направите изузетак за овај сертификат?"
 
 #: lib/network/networkmanager.cpp:125
-#, fuzzy
-#| msgctxt "NetworkManager|"
-#| msgid "Authorisation required"
 msgctxt "NetworkManager|"
 msgid "Authorization required"
 msgstr "Потребно овлашћење"
@@ -2381,9 +2312,6 @@ msgid ""
 msgstr "%1 захтева корисничко име и лозинку. Сајт каже: „%2“"
 
 #: lib/network/networkmanager.cpp:211
-#, fuzzy
-#| msgctxt "NetworkManager|"
-#| msgid "Proxy authorisation required"
 msgctxt "NetworkManager|"
 msgid "Proxy authorization required"
 msgstr "Потребно је овлашћење за прокси"
@@ -2400,73 +2328,75 @@ msgid ""
 "The certificate did not match the built-in public keys pinned for the host "
 "name."
 msgstr ""
+"Сертификат се не поклапа са уграђеним јавним кључевима закаченим за име "
+"домаћина."
 
 #: lib/network/networkmanager.cpp:347
 msgctxt "NetworkManager|"
 msgid "The certificate's common name did not match the host name."
-msgstr ""
+msgstr "Уобичајено име сертификата се не поклапа са именом домаћина."
 
 #: lib/network/networkmanager.cpp:349
 msgctxt "NetworkManager|"
 msgid "The certificate is not valid at the current date and time."
-msgstr ""
+msgstr "Сертификат не важи за текући датум и време."
 
 #: lib/network/networkmanager.cpp:351
 msgctxt "NetworkManager|"
 msgid "The certificate is not signed by a trusted authority."
-msgstr ""
+msgstr "Сертификат није потписало поуздано сертификационо тело."
 
 #: lib/network/networkmanager.cpp:353
 msgctxt "NetworkManager|"
 msgid "The certificate contains errors."
-msgstr ""
+msgstr "Сертификат садржи грешке."
 
 #: lib/network/networkmanager.cpp:355
 msgctxt "NetworkManager|"
 msgid ""
 "The certificate has no mechanism for determining if it has been revoked."
-msgstr ""
+msgstr "Сертификат нема механизам којим би се утврдило да ли је опозван."
 
 #: lib/network/networkmanager.cpp:357
 msgctxt "NetworkManager|"
 msgid "Revocation information for the certificate is not available."
-msgstr ""
+msgstr "Подаци о опозиву сертификата нису доступни."
 
 #: lib/network/networkmanager.cpp:359
 msgctxt "NetworkManager|"
 msgid "The certificate has been revoked."
-msgstr ""
+msgstr "Сертификат је опозван."
 
 #: lib/network/networkmanager.cpp:361
 msgctxt "NetworkManager|"
 msgid "The certificate is invalid."
-msgstr ""
+msgstr "Сертификат је неваљан."
 
 #: lib/network/networkmanager.cpp:363
 msgctxt "NetworkManager|"
 msgid "The certificate is signed using a weak signature algorithm."
-msgstr ""
+msgstr "Сертификат је потписан слабим алгоритмом потписа."
 
 #: lib/network/networkmanager.cpp:365
 msgctxt "NetworkManager|"
 msgid "The host name specified in the certificate is not unique."
-msgstr ""
+msgstr "Име домаћина наведено у сертификату није јединствено."
 
 #: lib/network/networkmanager.cpp:367
 msgctxt "NetworkManager|"
 msgid "The certificate contains a weak key."
-msgstr ""
+msgstr "Сертификат садржи слаб кључ."
 
 #: lib/network/networkmanager.cpp:369
 msgctxt "NetworkManager|"
 msgid ""
 "The certificate claimed DNS names that are in violation of name constraints."
-msgstr ""
+msgstr "Сертификат наводи ДНС имена која крше ограничења имена."
 
 #: lib/network/networkmanager.cpp:371
 msgctxt "NetworkManager|"
 msgid "The certificate has a validity period that is too long."
-msgstr ""
+msgstr "Сертификат има предуг рок важења."
 
 #: lib/network/networkmanager.cpp:373
 msgctxt "NetworkManager|"
@@ -2474,6 +2404,8 @@ msgid ""
 "Certificate Transparency was required for this connection, but the server "
 "did not provide CT information that complied with the policy."
 msgstr ""
+"За ову везу је захтевана транспарентност сертификата, али сервер није пружио "
+"податке о транспарентности сагласне са смерницама."
 
 #: lib/network/networkmanager.cpp:375
 msgctxt "NetworkManager|"
@@ -2481,45 +2413,35 @@ msgid ""
 "The certificate is known to be used for interception by an entity other the "
 "device owner."
 msgstr ""
+"Познато је да сертификат за пресретање користи неко други осим власника "
+"уређаја."
 
 #: lib/network/networkmanager.cpp:377
 msgctxt "NetworkManager|"
 msgid "The connection uses an obsolete version of SSL/TLS"
-msgstr ""
+msgstr "Веза користи застарело издање протокола ССЛ/ТЛС"
 
 #: lib/network/networkmanager.cpp:379
 msgctxt "NetworkManager|"
 msgid "The certificate is a legacy Symantec one that's no longer valid."
-msgstr ""
+msgstr "Ово је стари сертификат компаније Symantec који више не важи."
 
 #: lib/network/networkmanager.cpp:382
-#, fuzzy
-#| msgctxt "DownloadItem|"
-#| msgid "Unknown size"
 msgctxt "NetworkManager|"
 msgid "Unknown error"
-msgstr "Величина није позната"
+msgstr "Непозната грешка"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:163
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Start Page"
 msgctxt "FalkonSchemeReply|"
 msgid "Start Page"
 msgstr "Почетна страница"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:164
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Search on Web"
 msgctxt "FalkonSchemeReply|"
 msgid "Search on Web"
-msgstr "Тражи на вебу"
+msgstr "Претражи веб"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:165
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Search results provided by DuckDuckGo"
 msgctxt "FalkonSchemeReply|"
 msgid "Search results provided by DuckDuckGo"
 msgstr "Резултате претраге обезбеђује ДакДакГо"
@@ -2529,110 +2451,71 @@ msgstr "Резултате претраге обезбеђује ДакДакГ�
 #: lib/network/schemehandlers/falkonschemehandler.cpp:185
 msgctxt "FalkonSchemeReply|"
 msgid "About Falkon"
-msgstr ""
+msgstr "О програму Falkon"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:168
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "<h1>Private Browsing</h1>"
 msgctxt "FalkonSchemeReply|"
 msgid "<h1>Private Browsing</h1>"
 msgstr "<h1>Приватно прегледање</h1>"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:186
 #: lib/network/schemehandlers/falkonschemehandler.cpp:303
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Information about version"
 msgctxt "FalkonSchemeReply|"
 msgid "Information about version"
 msgstr "Подаци о издању"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:187
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Copyright"
 msgctxt "FalkonSchemeReply|"
 msgid "Copyright"
 msgstr "Ауторска права"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:190
 #: lib/network/schemehandlers/falkonschemehandler.cpp:313
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Version"
 msgctxt "FalkonSchemeReply|"
 msgid "Version"
 msgstr "Издање"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:197
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Main developer"
 msgctxt "FalkonSchemeReply|"
 msgid "Main developer"
 msgstr "Главни програмер"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:224
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Speed Dial"
 msgctxt "FalkonSchemeReply|"
 msgid "Speed Dial"
 msgstr "Брзо бирање"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:225
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Add New Page"
 msgctxt "FalkonSchemeReply|"
 msgid "Add New Page"
 msgstr "Додај нову страницу"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:226
-#, fuzzy
-#| msgctxt "AutoFillManager|"
-#| msgid "Edit"
 msgctxt "FalkonSchemeReply|"
 msgid "Edit"
 msgstr "Уреди"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:227
-#, fuzzy
-#| msgctxt "AcceptLanguage|"
-#| msgid "Remove"
 msgctxt "FalkonSchemeReply|"
 msgid "Remove"
 msgstr "Уклони"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:228
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Reload"
 msgctxt "FalkonSchemeReply|"
 msgid "Reload"
 msgstr "Учитај поново"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:229
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Are you sure you want to remove this speed dial?"
 msgctxt "FalkonSchemeReply|"
 msgid "Are you sure you want to remove this speed dial?"
 msgstr "Желите ли заиста да уклоните ово брзо бирање?"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:230
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Are you sure you want to reload all speed dials?"
 msgctxt "FalkonSchemeReply|"
 msgid "Are you sure you want to reload all speed dials?"
 msgstr "Желите ли заиста поново да учитате сва брза бирања?"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:231
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Load title from page"
 msgctxt "FalkonSchemeReply|"
 msgid "Load title from page"
 msgstr "Учитај наслов са странице"
@@ -2640,100 +2523,64 @@ msgstr "Учитај наслов са странице"
 #: lib/network/schemehandlers/falkonschemehandler.cpp:232
 msgctxt "FalkonSchemeReply|"
 msgid "SpeedDial requires enabled JavaScript."
-msgstr ""
+msgstr "Брзо бирање захтева укључен јаваскрипт."
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:233
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Url"
 msgctxt "FalkonSchemeReply|"
 msgid "Url"
-msgstr "Урл"
+msgstr "УРЛ"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:234
-#, fuzzy
-#| msgctxt "BookmarksModel|"
-#| msgid "Title"
 msgctxt "FalkonSchemeReply|"
 msgid "Title"
-msgstr "име"
+msgstr "Наслов"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:235
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Apply"
 msgctxt "FalkonSchemeReply|"
 msgid "Apply"
 msgstr "Примени"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:236
-#, fuzzy
-#| msgctxt "DownloadItem|"
-#| msgid "Cancelled"
 msgctxt "FalkonSchemeReply|"
 msgid "Cancel"
-msgstr "Отказано"
+msgstr "Одустани"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:237
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "New Page"
 msgctxt "FalkonSchemeReply|"
 msgid "New Page"
 msgstr "Нова страница"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:238
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Speed Dial settings"
 msgctxt "FalkonSchemeReply|"
 msgid "Speed Dial settings"
-msgstr "Подеси брзо бирање"
+msgstr "Поставке брзог бирања"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:239
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Placement: "
 msgctxt "FalkonSchemeReply|"
 msgid "Placement: "
 msgstr "Положај: "
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:240
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Auto"
 msgctxt "FalkonSchemeReply|"
 msgid "Auto"
 msgstr "Ауто"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:241
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Cover"
 msgctxt "FalkonSchemeReply|"
 msgid "Cover"
 msgstr "Прекриј"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:242
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Fit"
 msgctxt "FalkonSchemeReply|"
 msgid "Fit"
 msgstr "Уклопи"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:243
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Fit Width"
 msgctxt "FalkonSchemeReply|"
 msgid "Fit Width"
 msgstr "Уклопи ширину"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:244
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Fit Height"
 msgctxt "FalkonSchemeReply|"
 msgid "Fit Height"
 msgstr "Уклопи висину"
@@ -2741,33 +2588,24 @@ msgstr "Уклопи висину"
 #: lib/network/schemehandlers/falkonschemehandler.cpp:245
 msgctxt "FalkonSchemeReply|"
 msgid "Use custom wallpaper"
-msgstr ""
+msgstr "Користи посебан тапет"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:246
 msgctxt "FalkonSchemeReply|"
 msgid "Click to select image"
-msgstr ""
+msgstr "Кликните да изаберете слику"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:247
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Maximum pages in a row:"
 msgctxt "FalkonSchemeReply|"
 msgid "Maximum pages in a row:"
 msgstr "Највише брзих бирања у реду:"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:248
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Change size of pages:"
 msgctxt "FalkonSchemeReply|"
 msgid "Change size of pages:"
 msgstr "Промени величину брзих бирања:"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:249
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Center speed dials"
 msgctxt "FalkonSchemeReply|"
 msgid "Center speed dials"
 msgstr "Центрирај брза бирања"
@@ -2775,38 +2613,25 @@ msgstr "Центрирај брза бирања"
 #: lib/network/schemehandlers/falkonschemehandler.cpp:250
 msgctxt "FalkonSchemeReply|"
 msgid "Lock the position of SpeedDial entries."
-msgstr ""
+msgstr "Закључај положај ставки брзог бирања."
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:276
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Restore Session"
 msgctxt "FalkonSchemeReply|"
 msgid "Restore Session"
 msgstr "Обнови сесију"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:277
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Oops, QupZilla crashed."
 msgctxt "FalkonSchemeReply|"
 msgid "Oops, Falkon crashed."
-msgstr "Упс, Капзила се срушила."
+msgstr "Упс, Falkon се срушио."
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:278
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid ""
-#| "We apologize for this. Would you like to restore the last saved state?"
 msgctxt "FalkonSchemeReply|"
 msgid "We apologize for this. Would you like to restore the last saved state?"
 msgstr ""
 "Извињавамо се због овога. Желите ли да обновите последње сачувано стање?"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:279
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Try removing one or more tabs that you think cause troubles"
 msgctxt "FalkonSchemeReply|"
 msgid "Try removing one or more tabs that you think cause troubles"
 msgstr ""
@@ -2814,41 +2639,26 @@ msgstr ""
 "проблеме"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:280
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Or you can start completely new session"
 msgctxt "FalkonSchemeReply|"
 msgid "Or you can start completely new session"
 msgstr "Или можете покренути нову сесију"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:281
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Window"
 msgctxt "FalkonSchemeReply|"
 msgid "Window"
 msgstr "Прозор"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:282
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Windows and Tabs"
 msgctxt "FalkonSchemeReply|"
 msgid "Windows and Tabs"
 msgstr "Прозори и језичци"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:283
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Start New Session"
 msgctxt "FalkonSchemeReply|"
 msgid "Start New Session"
 msgstr "Почни нову сесију"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:284
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Restore"
 msgctxt "FalkonSchemeReply|"
 msgid "Restore"
 msgstr "Обнови"
@@ -2856,182 +2666,116 @@ msgstr "Обнови"
 #: lib/network/schemehandlers/falkonschemehandler.cpp:285
 msgctxt "FalkonSchemeReply|"
 msgid "Requires enabled JavaScript."
-msgstr ""
+msgstr "Захтева укључен јаваскрипт."
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:301
 #: lib/network/schemehandlers/falkonschemehandler.cpp:302
-#, fuzzy
-#| msgctxt "MainMenu|"
-#| msgid "Configuration Information"
 msgctxt "FalkonSchemeReply|"
 msgid "Configuration Information"
 msgstr "Поставке програма"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:304
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid ""
-#| "This page contains information about QupZilla's current configuration - "
-#| "relevant for troubleshooting. Please include this information when "
-#| "submitting bug reports."
 msgctxt "FalkonSchemeReply|"
 msgid ""
 "This page contains information about Falkon's current configuration - "
 "relevant for troubleshooting. Please include this information when "
 "submitting bug reports."
 msgstr ""
-"Ова страница садржи податке о текућим Капзилиним поставкама битним за "
-"решавање проблема. Укључите ове податке приликом слања извештаја о грешци."
+"Ова страница садржи податке о текућим поставкама програма Falkon, битне за "
+"решавање проблема. Укључите ове податке када шаљете извештај о грешци."
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:305
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Browser Identification"
 msgctxt "FalkonSchemeReply|"
 msgid "Browser Identification"
 msgstr "Идентификација прегледача"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:306
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Paths"
 msgctxt "FalkonSchemeReply|"
 msgid "Paths"
 msgstr "Путање"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:307
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Build Configuration"
 msgctxt "FalkonSchemeReply|"
 msgid "Build Configuration"
-msgstr "Параметри компајлирања"
+msgstr "Постава изградње"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:308
-#, fuzzy
-#| msgctxt "Preferences|"
-#| msgid "Preferences"
 msgctxt "FalkonSchemeReply|"
 msgid "Preferences"
 msgstr "Поставке"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:309
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Option"
 msgctxt "FalkonSchemeReply|"
 msgid "Option"
 msgstr "Поставка"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:310
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Value"
 msgctxt "FalkonSchemeReply|"
 msgid "Value"
 msgstr "Вредност"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:311
 #: lib/network/schemehandlers/falkonschemehandler.cpp:347
-#, fuzzy
-#| msgctxt "Preferences|"
-#| msgid "Extensions"
 msgctxt "FalkonSchemeReply|"
 msgid "Extensions"
 msgstr "Проширења"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:312
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Name"
 msgctxt "FalkonSchemeReply|"
 msgid "Name"
 msgstr "Име"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:314
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Author"
 msgctxt "FalkonSchemeReply|"
 msgid "Author"
 msgstr "Аутор"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:315
-#, fuzzy
-#| msgctxt "BookmarksManager|"
-#| msgid "Description"
 msgctxt "FalkonSchemeReply|"
 msgid "Description"
 msgstr "Опис"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:330
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Application version"
 msgctxt "FalkonSchemeReply|"
 msgid "Application version"
 msgstr "Издање програма"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:337
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Qt version"
 msgctxt "FalkonSchemeReply|"
 msgid "Qt version"
-msgstr "Издање Кут-а"
+msgstr "Издање КуТ‑а"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:338
-#, fuzzy
-#| msgctxt "AboutDialog|"
-#| msgid "<b>QtWebEngine version %1</b></p>"
 msgctxt "FalkonSchemeReply|"
 msgid "QtWebEngine version"
-msgstr "<b>Кутов вебенџин, издање %1</b></p>"
+msgstr "Издање КуТ‑вебенџина"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:339
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Platform"
 msgctxt "FalkonSchemeReply|"
 msgid "Platform"
 msgstr "Платформа"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:342
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Profile"
 msgctxt "FalkonSchemeReply|"
 msgid "Profile"
 msgstr "Профил"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:343
-#, fuzzy
-#| msgctxt "CookieManager|"
-#| msgid "Settings"
 msgctxt "FalkonSchemeReply|"
 msgid "Settings"
-msgstr "Подешавање"
+msgstr "Поставке"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:344
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Saved session"
 msgctxt "FalkonSchemeReply|"
 msgid "Saved session"
-msgstr "Сачуване сесије"
+msgstr "Сачувана сесија"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:345
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Data"
 msgctxt "FalkonSchemeReply|"
 msgid "Data"
 msgstr "Подаци"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:346
-#, fuzzy
-#| msgctxt "Preferences|"
-#| msgid "Themes"
 msgctxt "FalkonSchemeReply|"
 msgid "Themes"
 msgstr "Теме"
@@ -3039,9 +2783,6 @@ msgstr "Теме"
 #: lib/network/schemehandlers/falkonschemehandler.cpp:350
 #: lib/network/schemehandlers/falkonschemehandler.cpp:357
 #: lib/network/schemehandlers/falkonschemehandler.cpp:363
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "<b>Enabled</b>"
 msgctxt "FalkonSchemeReply|"
 msgid "<b>Enabled</b>"
 msgstr "<b>укључено</b>"
@@ -3049,41 +2790,26 @@ msgstr "<b>укључено</b>"
 #: lib/network/schemehandlers/falkonschemehandler.cpp:352
 #: lib/network/schemehandlers/falkonschemehandler.cpp:359
 #: lib/network/schemehandlers/falkonschemehandler.cpp:363
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Disabled"
 msgctxt "FalkonSchemeReply|"
 msgid "Disabled"
 msgstr "искључено"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:366
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Debug build"
 msgctxt "FalkonSchemeReply|"
 msgid "Debug build"
 msgstr "Проналажење грешака"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:368
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Windows 7 API"
 msgctxt "FalkonSchemeReply|"
 msgid "Windows 7 API"
-msgstr "Виндоуз 7 АПИ"
+msgstr "АПИ за Виндоуз 7"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:370
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Portable build"
 msgctxt "FalkonSchemeReply|"
 msgid "Portable build"
 msgstr "Преносно издање"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:388
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "No available extensions."
 msgctxt "FalkonSchemeReply|"
 msgid "No available extensions."
 msgstr "Нема доступних проширења."
@@ -3091,7 +2817,7 @@ msgstr "Нема доступних проширења."
 #: lib/network/sslerrordialog.cpp:32
 msgctxt "SslErrorDialog|"
 msgid "Only for this session"
-msgstr ""
+msgstr "Само за ову сесију"
 
 #: lib/network/sslerrordialog.ui:14
 msgctxt "SslErrorDialog|"
@@ -3101,17 +2827,17 @@ msgstr "Грешка ССЛ сертификата!"
 #: lib/network/sslerrordialog.ui:90
 msgctxt "SslErrorDialog|"
 msgid "Toggle Certificate Details"
-msgstr ""
+msgstr "Укључи/искључи детаље сертификата"
 
 #: lib/notifications/desktopnotificationsfactory.cpp:124
 msgctxt "DesktopNotificationsFactory|"
 msgid "Preview"
-msgstr ""
+msgstr "Преглед"
 
 #: lib/notifications/desktopnotificationsfactory.cpp:124
 msgctxt "QObject|"
 msgid "Native System Notification"
-msgstr "Изворна системска обавештења"
+msgstr "Изворно системско обавештење"
 
 #: lib/opensearch/editsearchengine.ui:20
 msgctxt "EditSearchEngine|"
@@ -3121,7 +2847,7 @@ msgstr "Име:"
 #: lib/opensearch/editsearchengine.ui:30
 msgctxt "EditSearchEngine|"
 msgid "URL:"
-msgstr ""
+msgstr "УРЛ:"
 
 #: lib/opensearch/editsearchengine.ui:44
 msgctxt "EditSearchEngine|"
@@ -3129,12 +2855,9 @@ msgid "Post Data:"
 msgstr "ПОСТ подаци:"
 
 #: lib/opensearch/editsearchengine.ui:54
-#, fuzzy
-#| msgctxt "WebSearchBar|"
-#| msgid "Show suggestions"
 msgctxt "EditSearchEngine|"
 msgid "Suggestions URL:"
-msgstr "Приказуј предлоге"
+msgstr "УРЛ за предлоге:"
 
 #: lib/opensearch/editsearchengine.ui:64
 msgctxt "EditSearchEngine|"
@@ -3152,12 +2875,10 @@ msgid "Change..."
 msgstr "Промени..."
 
 #: lib/opensearch/editsearchengine.ui:126
-#, fuzzy
-#| msgctxt "EditSearchEngine|"
-#| msgid "<b>Note: </b>%s in url or post data represent searched string"
 msgctxt "EditSearchEngine|"
 msgid "<b>Note: </b>%s in URLs and post data represent searched string"
-msgstr "<b>Напомена:</b> %s у УРЛ-у или ПОСТ подацима представља тражени израз"
+msgstr ""
+"<b>Напомена: </b>%s у УРЛ адресама и ПОСТ подацима представља тражени израз"
 
 #: lib/opensearch/opensearchreader.cpp:105
 msgctxt "QObject|"
@@ -3213,7 +2934,7 @@ msgstr "Уреди"
 #: lib/opensearch/searchenginesdialog.ui:56
 msgctxt "SearchEnginesDialog|"
 msgid "Set as default"
-msgstr "Подразумеван"
+msgstr "Постави за подразумеван"
 
 #: lib/opensearch/searchenginesdialog.ui:63
 msgctxt "SearchEnginesDialog|"
@@ -3282,7 +3003,7 @@ msgstr "<b>Кутов вебенџин, издање %1</b></p>"
 #: lib/other/aboutdialog.ui:14
 msgctxt "AboutDialog|"
 msgid "About Falkon"
-msgstr ""
+msgstr "О програму Falkon"
 
 #: lib/other/browsinglibrary.cpp:55
 msgctxt "BrowsingLibrary|"
@@ -3462,25 +3183,19 @@ msgstr "Прегледач лиценце"
 #: lib/other/protocolhandlerdialog.ui:14
 msgctxt "ProtocolHandlerDialog|"
 msgid "Manage protocol handlers"
-msgstr ""
+msgstr "Управљање руковаоцима протокола"
 
 #: lib/other/protocolhandlerdialog.ui:40
 msgctxt "ProtocolHandlerDialog|"
 msgid "Protocol"
-msgstr ""
+msgstr "протокол"
 
 #: lib/other/protocolhandlerdialog.ui:45
-#, fuzzy
-#| msgctxt "UserAgentDialog|"
-#| msgid "Site"
 msgctxt "ProtocolHandlerDialog|"
 msgid "Site"
 msgstr "сајт"
 
 #: lib/other/protocolhandlerdialog.ui:68
-#, fuzzy
-#| msgctxt "CookieManager|"
-#| msgid "Remove"
 msgctxt "ProtocolHandlerDialog|"
 msgid "Remove"
 msgstr "Уклони"
@@ -3491,18 +3206,13 @@ msgid "Warning!"
 msgstr "Упозорење!"
 
 #: lib/other/registerqappassociation.cpp:112
-#, fuzzy
-#| msgctxt "RegisterQAppAssociation|"
-#| msgid ""
-#| "There are some problems. Please, reinstall QupZilla.\n"
-#| "Maybe relaunch with administrator right do a magic for you! ;)"
 msgctxt "RegisterQAppAssociation|"
 msgid ""
 "There are some problems. Please, reinstall Falkon.\n"
 "Maybe relaunch with administrator right do a magic for you! ;)"
 msgstr ""
-"Појавио се проблем. Поново инсталирајте Капзилу,\n"
-"или је покушајте покренути са административним привилегијама."
+"Појавио се проблем. Поново инсталирајте програм Falkon.\n"
+"Можда ће поновно покретање са администраторским овлашћењима учинити чудо! ;)"
 
 #: lib/other/siteinfo.cpp:71
 msgctxt "SiteInfo|"
@@ -3512,17 +3222,17 @@ msgstr "<b>Веза је шифрована.</b>"
 #: lib/other/siteinfo.cpp:75
 msgctxt "SiteInfo|"
 msgid "Any certificate error is <b>permanently</b> ignored."
-msgstr ""
+msgstr "Свака грешка сертификата се <b>трајно</b> занемарује."
 
 #: lib/other/siteinfo.cpp:78
 msgctxt "SiteInfo|"
 msgid "The certificate error is <b>temporarily</b> ignored."
-msgstr ""
+msgstr "Грешка сертификата је <b>привремено</b> занемарена."
 
 #: lib/other/siteinfo.cpp:82
 msgctxt "SiteInfo|"
 msgid "Certificate was rejected."
-msgstr ""
+msgstr "Сертификат је одбијен."
 
 #: lib/other/siteinfo.cpp:89
 msgctxt "SiteInfo|"
@@ -3545,20 +3255,14 @@ msgid "Save Image to Disk"
 msgstr "Сачувај слику на диск"
 
 #: lib/other/siteinfo.cpp:213
-#, fuzzy
-#| msgctxt "HistoryManager|"
-#| msgid "Copy title"
 msgctxt "SiteInfo|"
 msgid "Copy Values"
-msgstr "Копирај наслов"
+msgstr "Копирај вредности"
 
 #: lib/other/siteinfo.cpp:214
-#, fuzzy
-#| msgctxt "WebView|"
-#| msgid "Copy image ad&dress"
 msgctxt "SiteInfo|"
 msgid "Copy Tags and Values"
-msgstr "Копирај &адресу слике"
+msgstr "Копирај ознаке и вредности"
 
 #: lib/other/siteinfo.cpp:252 lib/other/siteinfo.cpp:271
 msgctxt "SiteInfo|"
@@ -3606,12 +3310,9 @@ msgid "Media"
 msgstr "Медији"
 
 #: lib/other/siteinfo.ui:57
-#, fuzzy
-#| msgctxt "Preferences|"
-#| msgid "HTML5 Permissions"
 msgctxt "SiteInfo|"
 msgid "Permissions"
-msgstr "ХТМЛ5 дозволе"
+msgstr "Дозволе"
 
 #: lib/other/siteinfo.ui:89
 msgctxt "SiteInfo|"
@@ -3659,54 +3360,45 @@ msgid "<b>Preview</b>"
 msgstr "<b>Преглед</b>"
 
 #: lib/other/siteinfopermissionitem.ui:32
-#, fuzzy
-#| msgctxt "Preferences|"
-#| msgid "Default"
 msgctxt "SiteInfoPermissionItem|"
 msgid "Default"
-msgstr "Подразумеван"
+msgstr "Подразумевано"
 
 #: lib/other/siteinfopermissionitem.ui:62
 msgctxt "SiteInfoPermissionItem|"
 msgid "Ask"
-msgstr ""
+msgstr "Питај"
 
 #: lib/other/siteinfopermissionitem.ui:69
-#, fuzzy
-#| msgctxt "HTML5PermissionsDialog|"
-#| msgid "Allow"
 msgctxt "SiteInfoPermissionItem|"
 msgid "Allow"
-msgstr "дозволи"
+msgstr "Дозволи"
 
 #: lib/other/siteinfopermissionitem.ui:76
-#, fuzzy
-#| msgctxt "HTML5PermissionsDialog|"
-#| msgid "Deny"
 msgctxt "SiteInfoPermissionItem|"
 msgid "Deny"
-msgstr "одбиј"
+msgstr "Одбиј"
 
 #: lib/other/siteinfowidget.cpp:43
 #, qt-format
 msgctxt "SiteInfoWidget|"
 msgid "<b>Site %1<b/>"
-msgstr ""
+msgstr "<b>Сајт %1</b>"
 
 #: lib/other/siteinfowidget.cpp:52
 msgctxt "SiteInfoWidget|"
 msgid "Any certificate error is <b>permanently</b> ignored."
-msgstr ""
+msgstr "Свака грешка сертификата се <b>трајно</b> занемарује."
 
 #: lib/other/siteinfowidget.cpp:55
 msgctxt "SiteInfoWidget|"
 msgid "The certificate error is <b>temporarily</b> ignored."
-msgstr ""
+msgstr "Грешка сертификата је <b>привремено</b> занемарена."
 
 #: lib/other/siteinfowidget.cpp:58
 msgctxt "SiteInfoWidget|"
 msgid "Certificate was rejected."
-msgstr ""
+msgstr "Сертификат је одбијен."
 
 #: lib/other/siteinfowidget.cpp:67
 msgctxt "SiteInfoWidget|"
@@ -3748,12 +3440,12 @@ msgstr "трећа"
 #, qt-format
 msgctxt "SiteInfoWidget|"
 msgid "Register as <b>%1</b> links handler"
-msgstr ""
+msgstr "Региструј као руковаоца везама <b>%1</b>"
 
 #: lib/other/siteinfowidget.cpp:129
 msgctxt "SiteInfoWidget|"
 msgid "Register"
-msgstr ""
+msgstr "Региструј"
 
 #: lib/other/siteinfowidget.ui:98
 msgctxt "SiteInfoWidget|"
@@ -3763,177 +3455,120 @@ msgstr "Више..."
 #: lib/other/sitesettingsmanager.cpp:324
 msgctxt "SiteSettingsManager|"
 msgid "Zoom level"
-msgstr ""
+msgstr "Ниво увеличања"
 
 #: lib/other/sitesettingsmanager.cpp:326
-#, fuzzy
-#| msgctxt "CookieManager|"
-#| msgid "Cookies"
 msgctxt "SiteSettingsManager|"
 msgid "Cookies"
 msgstr "Колачићи"
 
 #: lib/other/sitesettingsmanager.cpp:329 lib/other/sitesettingsmanager.cpp:354
 #: lib/other/sitesettingsmanager.cpp:394 lib/other/sitesettingsmanager.cpp:411
-#, fuzzy
-#| msgctxt "DownloadItem|"
-#| msgid "Unknown size"
 msgctxt "SiteSettingsManager|"
 msgid "Unknown"
-msgstr "Величина није позната"
+msgstr "Непознато"
 
 #: lib/other/sitesettingsmanager.cpp:337
-#, fuzzy
-#| msgctxt "Preferences|"
-#| msgid "Notifications"
 msgctxt "SiteSettingsManager|"
 msgid "Notifications"
 msgstr "Обавештења"
 
 #: lib/other/sitesettingsmanager.cpp:339
-#, fuzzy
-#| msgctxt "HTML5PermissionsDialog|"
-#| msgid "Geolocation"
 msgctxt "SiteSettingsManager|"
 msgid "Geolocation"
 msgstr "Геолокација"
 
 #: lib/other/sitesettingsmanager.cpp:341
-#, fuzzy
-#| msgctxt "HTML5PermissionsDialog|"
-#| msgid "Microphone"
 msgctxt "SiteSettingsManager|"
 msgid "Microphone"
 msgstr "Микрофон"
 
 #: lib/other/sitesettingsmanager.cpp:343
-#, fuzzy
-#| msgctxt "HTML5PermissionsDialog|"
-#| msgid "Camera"
 msgctxt "SiteSettingsManager|"
 msgid "Camera"
 msgstr "Камера"
 
 #: lib/other/sitesettingsmanager.cpp:345
-#, fuzzy
-#| msgctxt "HTML5PermissionsDialog|"
-#| msgid "Microphone and Camera"
 msgctxt "SiteSettingsManager|"
 msgid "Microphone and Camera"
 msgstr "Микрофон и камера"
 
 #: lib/other/sitesettingsmanager.cpp:347
-#, fuzzy
-#| msgctxt "HTML5PermissionsDialog|"
-#| msgid "Hide Pointer"
 msgctxt "SiteSettingsManager|"
 msgid "Hide mouse pointer"
-msgstr "Сакриј показивач"
+msgstr "Сакривање показивача миша"
 
 #: lib/other/sitesettingsmanager.cpp:349
 msgctxt "SiteSettingsManager|"
 msgid "Screen capture"
-msgstr ""
+msgstr "Снимање екрана"
 
 #: lib/other/sitesettingsmanager.cpp:351
 msgctxt "SiteSettingsManager|"
 msgid "Screen capture with audio"
-msgstr ""
+msgstr "Снимање екрана са звуком"
 
 #: lib/other/sitesettingsmanager.cpp:362
-#, fuzzy
-#| msgctxt "WebPage|"
-#| msgid "Reload page"
 msgctxt "SiteSettingsManager|"
 msgid "Autoload images"
-msgstr "Поново учитај страницу"
+msgstr "Аутоматско учитавање слика"
 
 #: lib/other/sitesettingsmanager.cpp:365
-#, fuzzy
-#| msgctxt "Preferences|"
-#| msgid "Allow JavaScript"
 msgctxt "SiteSettingsManager|"
 msgid "Enable JavaScript"
-msgstr "Дозволи Јаваскрипте"
+msgstr "Укључивање јаваскрипта"
 
 #: lib/other/sitesettingsmanager.cpp:367
-#, fuzzy
-#| msgctxt "JsOptions|"
-#| msgid "Open popup windows"
 msgctxt "SiteSettingsManager|"
 msgid "JavaScript: Open popup windows"
-msgstr "отвори искачући прозор"
+msgstr "Јаваскрипт: отварање искачућих прозора"
 
 #: lib/other/sitesettingsmanager.cpp:369
-#, fuzzy
-#| msgctxt "JsOptions|"
-#| msgid "Access clipboard"
 msgctxt "SiteSettingsManager|"
 msgid "JavaScript: Access clipboard"
-msgstr "приступи клипборду"
+msgstr "Јаваскрипт: приступ клипборду"
 
 #: lib/other/sitesettingsmanager.cpp:371
-#, fuzzy
-#| msgctxt "JsOptions|"
-#| msgid "Access clipboard"
 msgctxt "SiteSettingsManager|"
 msgid "JavaScript: Paste from clipboard"
-msgstr "приступи клипборду"
+msgstr "Јаваскрипт: налепљивање из клипборда"
 
 #: lib/other/sitesettingsmanager.cpp:373
-#, fuzzy
-#| msgctxt "MainMenu|"
-#| msgid "New &Private Window"
 msgctxt "SiteSettingsManager|"
 msgid "JavaScript: Activate windows"
-msgstr "Нови п&риватни прозор"
+msgstr "Јаваскрипт: активирање прозора"
 
 #: lib/other/sitesettingsmanager.cpp:376
-#, fuzzy
-#| msgctxt "ClearPrivateData|"
-#| msgid "Local storage"
 msgctxt "SiteSettingsManager|"
 msgid "Local storage"
 msgstr "Локално складиште"
 
 #: lib/other/sitesettingsmanager.cpp:378
-#, fuzzy
-#| msgctxt "MainMenu|"
-#| msgid "&FullScreen"
 msgctxt "SiteSettingsManager|"
 msgid "FullScreen support"
-msgstr "&Цео екран"
+msgstr "Подршка за цео екран"
 
 #: lib/other/sitesettingsmanager.cpp:380
 msgctxt "SiteSettingsManager|"
 msgid "Run insecure content"
-msgstr ""
+msgstr "Покретање небезбедног садржаја"
 
 #: lib/other/sitesettingsmanager.cpp:382
-#, fuzzy
-#| msgctxt "Preferences|"
-#| msgid "Enable automatic searching from the address bar"
 msgctxt "SiteSettingsManager|"
 msgid "Automatic playing of videos"
-msgstr "Аутоматска претрага са траке адресе"
+msgstr "Аутоматско пуштање видео снимака"
 
 #: lib/other/sitesettingsmanager.cpp:385
-#, fuzzy
-#| msgctxt "CookieManager|"
-#| msgid "Allow storing of cookies"
 msgctxt "SiteSettingsManager|"
 msgid "Allow reading from canvas"
-msgstr "Дозволи успремање колачића"
+msgstr "Читање са платна"
 
 #: lib/other/sitesettingsmanager.cpp:389
 msgctxt "SiteSettingsManager|"
 msgid "Force dark mode"
-msgstr ""
+msgstr "Наметање тамног режима"
 
 #: lib/other/sitesettingsmanager.cpp:402
-#, fuzzy
-#| msgctxt "HTML5PermissionsDialog|"
-#| msgid "Allow"
 msgctxt "SiteSettingsManager|"
 msgid "Allow"
 msgstr "дозволи"
@@ -3941,28 +3576,22 @@ msgstr "дозволи"
 #: lib/other/sitesettingsmanager.cpp:404
 msgctxt "SiteSettingsManager|"
 msgid "Ask"
-msgstr ""
+msgstr "питај"
 
 #: lib/other/sitesettingsmanager.cpp:406
-#, fuzzy
-#| msgctxt "HTML5PermissionsDialog|"
-#| msgid "Deny"
 msgctxt "SiteSettingsManager|"
 msgid "Deny"
 msgstr "одбиј"
 
 #: lib/other/sitesettingsmanager.cpp:408
-#, fuzzy
-#| msgctxt "Preferences|"
-#| msgid "Default"
 msgctxt "SiteSettingsManager|"
 msgid "Default"
-msgstr "Подразумеван"
+msgstr "подразумевано"
 
 #: lib/other/statusbar.cpp:248
 msgctxt "StatusBar|"
 msgid "Hide"
-msgstr ""
+msgstr "Сакриј"
 
 #: lib/other/updater.cpp:151
 msgctxt "Updater|"
@@ -3970,12 +3599,9 @@ msgid "Update available"
 msgstr "Надоградња је доступна"
 
 #: lib/other/updater.cpp:151
-#, fuzzy
-#| msgctxt "Updater|"
-#| msgid "New version of QupZilla is ready to download."
 msgctxt "Updater|"
 msgid "New version of Falkon is ready to download."
-msgstr "Ново издање Капзиле је спремно за преузимање."
+msgstr "Ново издање програма Falkon спремно је за преузимање."
 
 #: lib/other/updater.cpp:163
 msgctxt "Updater|"
@@ -4000,7 +3626,7 @@ msgstr "Пошаљи везу..."
 #: lib/popupwindow/popupwindow.cpp:85
 msgctxt "PopupWindow|"
 msgid "&Print..."
-msgstr ""
+msgstr "&Штампај..."
 
 #: lib/popupwindow/popupwindow.cpp:87
 msgctxt "PopupWindow|"
@@ -4056,7 +3682,7 @@ msgstr "&Извор странице"
 #, qt-format
 msgctxt "PopupWindow|"
 msgid "%1 - Falkon"
-msgstr ""
+msgstr "%1 - Falkon"
 
 #: lib/preferences/acceptlanguage.cpp:99 lib/preferences/acceptlanguage.cpp:164
 #, qt-format
@@ -4278,26 +3904,23 @@ msgstr "Изузеци"
 #: lib/preferences/autoopenprotocolsdialog.cpp:78
 msgctxt "AutoOpenProtocolsDialog|"
 msgid "Add allowed scheme"
-msgstr ""
+msgstr "Додавање дозвољене шеме"
 
 #: lib/preferences/autoopenprotocolsdialog.cpp:78
 #: lib/preferences/autoopenprotocolsdialog.cpp:101
-#, fuzzy
-#| msgctxt "Preferences|"
-#| msgid "Themes"
 msgctxt "AutoOpenProtocolsDialog|"
 msgid "Scheme:"
-msgstr "Теме"
+msgstr "Шема:"
 
 #: lib/preferences/autoopenprotocolsdialog.cpp:101
 msgctxt "AutoOpenProtocolsDialog|"
 msgid "Add blocked scheme"
-msgstr ""
+msgstr "Додавање блокиране шеме"
 
 #: lib/preferences/autoopenprotocolsdialog.ui:14
 msgctxt "AutoOpenProtocolsDialog|"
 msgid "Auto-Open Protocols"
-msgstr ""
+msgstr "Протоколи за аутоматско отварање"
 
 #: lib/preferences/autoopenprotocolsdialog.ui:20
 msgctxt "AutoOpenProtocolsDialog|"
@@ -4305,21 +3928,17 @@ msgid ""
 "<html><head/><body><p><span style=\" font-weight:700;\">Auto Open</span></"
 "p></body></html>"
 msgstr ""
+"<html><head/><body><p><span style=\" font-weight:700;\">Аутоматско отварање</"
+"span></p></body></html>"
 
 #: lib/preferences/autoopenprotocolsdialog.ui:34
 #: lib/preferences/autoopenprotocolsdialog.ui:79
-#, fuzzy
-#| msgctxt "CookieManager|"
-#| msgid "Add"
 msgctxt "AutoOpenProtocolsDialog|"
 msgid "Add"
 msgstr "Додај"
 
 #: lib/preferences/autoopenprotocolsdialog.ui:41
 #: lib/preferences/autoopenprotocolsdialog.ui:86
-#, fuzzy
-#| msgctxt "CookieManager|"
-#| msgid "Remove"
 msgctxt "AutoOpenProtocolsDialog|"
 msgid "Remove"
 msgstr "Уклони"
@@ -4330,48 +3949,41 @@ msgid ""
 "<html><head/><body><p><span style=\" font-weight:700;\">Blocked</span></p></"
 "body></html>"
 msgstr ""
+"<html><head/><body><p><span style=\" font-weight:700;\">Блокирано</span></"
+"p></body></html>"
 
 #: lib/preferences/certificatemanager.cpp:61
 msgctxt "CertificateManager|"
 msgid "Host: "
-msgstr ""
+msgstr "Домаћин: "
 
 #: lib/preferences/certificatemanager.cpp:65
 msgctxt "CertificateManager|"
 msgid "Add certificate exception"
-msgstr ""
+msgstr "Додавање изузетка за сертификат"
 
 #: lib/preferences/certificatemanager.cpp:74
 #, qt-format
 msgctxt "CertificateManager|"
 msgid "Host %1 already in the list"
-msgstr ""
+msgstr "Домаћин %1 је већ на списку"
 
 #: lib/preferences/certificatemanager.cpp:83
-#, fuzzy
-#| msgctxt "Bookmarks|"
-#| msgid "Empty"
 msgctxt "CertificateManager|"
 msgid "Empty host"
-msgstr "Празно"
+msgstr "Празан домаћин"
 
 #: lib/preferences/certificatemanager.ui:14
 msgctxt "CertificateManager|"
 msgid "Certificate exception manager"
-msgstr ""
+msgstr "Менаџер изузетака сертификата"
 
 #: lib/preferences/certificatemanager.ui:22
-#, fuzzy
-#| msgctxt "CookieManager|"
-#| msgid "Add"
 msgctxt "CertificateManager|"
 msgid "Add"
 msgstr "Додај"
 
 #: lib/preferences/certificatemanager.ui:29
-#, fuzzy
-#| msgctxt "CookieManager|"
-#| msgid "Remove"
 msgctxt "CertificateManager|"
 msgid "Remove"
 msgstr "Уклони"
@@ -4379,7 +3991,7 @@ msgstr "Уклони"
 #: lib/preferences/certificatemanager.ui:69
 msgctxt "CertificateManager|"
 msgid "Removing an entry requires a restart"
-msgstr ""
+msgstr "Уклањање ставке захтева поновно покретање"
 
 #: lib/preferences/jsoptions.ui:14
 msgctxt "JsOptions|"
@@ -4397,12 +4009,9 @@ msgid "Open popup windows"
 msgstr "отвори искачући прозор"
 
 #: lib/preferences/jsoptions.ui:36
-#, fuzzy
-#| msgctxt "MainMenu|"
-#| msgid "New &Private Window"
 msgctxt "JsOptions|"
 msgid "Activate windows"
-msgstr "Нови п&риватни прозор"
+msgstr "активира прозоре"
 
 #: lib/preferences/jsoptions.ui:43
 msgctxt "JsOptions|"
@@ -4410,20 +4019,14 @@ msgid "Access clipboard"
 msgstr "приступи клипборду"
 
 #: lib/preferences/jsoptions.ui:50
-#, fuzzy
-#| msgctxt "JsOptions|"
-#| msgid "Access clipboard"
 msgctxt "JsOptions|"
 msgid "Paste from clipboard"
-msgstr "приступи клипборду"
+msgstr "налепи из клипборда"
 
 #: lib/preferences/pluginslist.ui:17
-#, fuzzy
-#| msgctxt "AutoFillManager|"
-#| msgid "Username"
 msgctxt "PluginsList|"
 msgid "Enter name"
-msgstr "корисничко име"
+msgstr "Унесите име"
 
 #: lib/preferences/pluginslist.ui:51
 msgctxt "PluginsList|"
@@ -4431,9 +4034,6 @@ msgid "Settings"
 msgstr "Подешавање"
 
 #: lib/preferences/pluginslist.ui:61
-#, fuzzy
-#| msgctxt "CookieManager|"
-#| msgid "Remove"
 msgctxt "PluginsList|"
 msgid "Remove"
 msgstr "Уклони"
@@ -4443,6 +4043,7 @@ msgctxt "PluginsList|"
 msgid ""
 "<a href=\"https://store.kde.org/browse/cat/571/\">Get more extensions...</a>"
 msgstr ""
+"<a href=\"https://store.kde.org/browse/cat/571/\">Добави још проширења...</a>"
 
 #: lib/preferences/pluginsmanager.cpp:201
 msgctxt "PluginsManager|"
@@ -4455,20 +4056,15 @@ msgid "Cannot load extension!"
 msgstr "Не могу да учитам проширење!"
 
 #: lib/preferences/pluginsmanager.cpp:240
-#, fuzzy
-#| msgctxt "CookieManager|"
-#| msgid "Confirmation"
 msgctxt "PluginsManager|"
 msgid "Confirmation"
 msgstr "Потврда"
 
 #: lib/preferences/pluginsmanager.cpp:241
-#, fuzzy, qt-format
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Are you sure you want to remove this speed dial?"
+#, qt-format
 msgctxt "PluginsManager|"
 msgid "Are you sure you want to remove '%1'?"
-msgstr "Желите ли заиста да уклоните ово брзо бирање?"
+msgstr "Желите ли заиста да уклоните „%1“?"
 
 #: lib/preferences/preferences.cpp:157 lib/preferences/preferences.cpp:685
 msgctxt "Preferences|"
@@ -4481,28 +4077,25 @@ msgid "Set as default"
 msgstr "Постави за подразумеван"
 
 #: lib/preferences/preferences.cpp:341
-#, fuzzy
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Auto"
 msgctxt "Preferences|"
 msgid "Auto"
-msgstr "Ауто"
+msgstr "аутоматска"
 
 #: lib/preferences/preferences.cpp:343
 msgctxt "Preferences|"
 msgid "Light"
-msgstr ""
+msgstr "светла"
 
 #: lib/preferences/preferences.cpp:344
 msgctxt "Preferences|"
 msgid "Dark"
-msgstr ""
+msgstr "тамна"
 
 #: lib/preferences/preferences.cpp:354
 #, qt-format
 msgctxt "Preferences|"
 msgid "%1%"
-msgstr ""
+msgstr "%1%"
 
 #: lib/preferences/preferences.cpp:628
 msgctxt "Preferences|"
@@ -4702,7 +4295,7 @@ msgstr "обнови сесију"
 #: lib/preferences/preferences.ui:341
 msgctxt "Preferences|"
 msgid "Select session"
-msgstr ""
+msgstr "изабери сесију"
 
 #: lib/preferences/preferences.ui:349
 msgctxt "Preferences|"
@@ -4750,12 +4343,9 @@ msgid "Don't load tabs until selected"
 msgstr "Не учитавај језичке док не буду изабрани"
 
 #: lib/preferences/preferences.ui:462
-#, fuzzy
-#| msgctxt "Preferences|"
-#| msgid "Check to see if QupZilla is the default browser on startup"
 msgctxt "Preferences|"
 msgid "Check to see if Falkon is the default browser on startup"
-msgstr "Провера подразумеваног прегледача по старту"
+msgstr "При покретању провери да ли је Falkon подразумевани прегледач"
 
 #: lib/preferences/preferences.ui:472
 msgctxt "Preferences|"
@@ -4780,7 +4370,7 @@ msgstr "Прикажи траку обележивача по покретању
 #: lib/preferences/preferences.ui:539
 msgctxt "Preferences|"
 msgid "Default minimal sideBar width:"
-msgstr ""
+msgstr "Подразумевана најмања ширина бочне траке:"
 
 #: lib/preferences/preferences.ui:546
 msgctxt "Preferences|"
@@ -4800,12 +4390,12 @@ msgstr "Трака брзих обележивача"
 #: lib/preferences/preferences.ui:567
 msgctxt "Preferences|"
 msgid "px"
-msgstr ""
+msgstr "пикс."
 
 #: lib/preferences/preferences.ui:577
 msgctxt "Preferences|"
 msgid "Show Profile Name in Window Title"
-msgstr ""
+msgstr "Прикажи име профила у наслову прозора"
 
 #: lib/preferences/preferences.ui:586
 msgctxt "Preferences|"
@@ -4813,6 +4403,8 @@ msgid ""
 "<html><head/><body><p><span style=\" font-weight:700;\">Web Page Background "
 "Colors</span></p></body></html>"
 msgstr ""
+"<html><head/><body><p><span style=\" font-weight:700;\">Боје позадине веб "
+"странице</span></p></body></html>"
 
 #: lib/preferences/preferences.ui:611 lib/preferences/preferences.ui:625
 #: lib/preferences/preferences.ui:1134 lib/preferences/preferences.ui:1495
@@ -4831,17 +4423,17 @@ msgstr "Подразумевана"
 #: lib/preferences/preferences.ui:639
 msgctxt "Preferences|"
 msgid "Background color when loaded:"
-msgstr ""
+msgstr "Боја позадине после учитавања:"
 
 #: lib/preferences/preferences.ui:646
 msgctxt "Preferences|"
 msgid "Background color while loading:"
-msgstr ""
+msgstr "Боја позадине током учитавања:"
 
 #: lib/preferences/preferences.ui:653
 msgctxt "Preferences|miliseconds"
 msgid "ms"
-msgstr ""
+msgstr "ms"
 
 #: lib/preferences/preferences.ui:666
 msgctxt ""
@@ -4849,7 +4441,7 @@ msgctxt ""
 "page was initially loaded before switching the backgroung color to the "
 "loaded variant."
 msgid "Loaded state switch delay:"
-msgstr ""
+msgstr "Кашњење преласка у учитано стање:"
 
 #: lib/preferences/preferences.ui:675
 msgctxt "Preferences|"
@@ -4869,25 +4461,22 @@ msgstr "Сакриј траку са језичцима када има само
 #: lib/preferences/preferences.ui:738
 msgctxt "Preferences|"
 msgid "When closing the active tab, activate:"
-msgstr ""
+msgstr "При затварању активног језичка активирај:"
 
 #: lib/preferences/preferences.ui:746
 msgctxt "Preferences|"
 msgid "Previous tab"
-msgstr ""
+msgstr "претходни језичак"
 
 #: lib/preferences/preferences.ui:751
-#, fuzzy
-#| msgctxt "TabWidget|"
-#| msgid "New tab"
 msgctxt "Preferences|"
 msgid "Next tab"
-msgstr "Нови језичак"
+msgstr "следећи језичак"
 
 #: lib/preferences/preferences.ui:756
 msgctxt "Preferences|"
 msgid "Previously active tab"
-msgstr ""
+msgstr "претходно активни језичак"
 
 #: lib/preferences/preferences.ui:782
 msgctxt "Preferences|"
@@ -4902,7 +4491,7 @@ msgstr "Отварај празне језичке после активног"
 #: lib/preferences/preferences.ui:796
 msgctxt "Preferences|"
 msgid "Reverse new tabs order"
-msgstr ""
+msgstr "Обрни редослед нових језичака"
 
 #: lib/preferences/preferences.ui:803
 msgctxt "Preferences|"
@@ -4912,7 +4501,7 @@ msgstr "Отварај искачуће прозоре у језичцима"
 #: lib/preferences/preferences.ui:810
 msgctxt "Preferences|"
 msgid "Block automatic popups"
-msgstr ""
+msgstr "Блокирај аутоматске искачуће прозоре"
 
 #: lib/preferences/preferences.ui:817
 msgctxt "Preferences|"
@@ -5011,12 +4600,9 @@ msgid "Always show go icon"
 msgstr "Увек приказуј икону „иди на сајт“"
 
 #: lib/preferences/preferences.ui:999
-#, fuzzy
-#| msgctxt "WebView|"
-#| msgid "Show i&mage"
 msgctxt "Preferences|"
 msgid "Show zoom label"
-msgstr "П&рикажи слику"
+msgstr "Прикажи етикету увеличања"
 
 #: lib/preferences/preferences.ui:1006
 msgctxt "Preferences|"
@@ -5041,12 +4627,12 @@ msgstr "Тражи помоћу подразумеваног мотора"
 #: lib/preferences/preferences.ui:1034
 msgctxt "Preferences|"
 msgid "Show search suggestions"
-msgstr ""
+msgstr "Прикажи предлоге претраге"
 
 #: lib/preferences/preferences.ui:1041
 msgctxt "Preferences|"
 msgid "Expand suggestion popup to window width"
-msgstr ""
+msgstr "Рашири искачуће предлоге на ширину прозора"
 
 #: lib/preferences/preferences.ui:1064
 msgctxt "Preferences|"
@@ -5086,12 +4672,12 @@ msgstr "Веб поставке"
 #: lib/preferences/preferences.ui:1200
 msgctxt "Preferences|"
 msgid "Enable Pepper plugin API (PPAPI)"
-msgstr ""
+msgstr "Укључи Pepper АПИ прикључака (PPAPI)"
 
 #: lib/preferences/preferences.ui:1207
 msgctxt "Preferences|"
 msgid "Use built-in PDF viewer (requires PPAPI)"
-msgstr ""
+msgstr "Користи уграђени ПДФ приказивач (захтева PPAPI)"
 
 #: lib/preferences/preferences.ui:1214
 msgctxt "Preferences|"
@@ -5107,7 +4693,7 @@ msgstr "Укључи везе у ланац фокуса"
 #: lib/preferences/preferences.ui:1228
 msgctxt "Preferences|"
 msgid "Print element background"
-msgstr ""
+msgstr "Штампај позадину елемената"
 
 #: lib/preferences/preferences.ui:1235
 msgctxt "Preferences|"
@@ -5122,61 +4708,52 @@ msgstr "Просторна навигација"
 #: lib/preferences/preferences.ui:1249
 msgctxt "Preferences|"
 msgid "Use native scrollbars"
-msgstr ""
+msgstr "Користи изворне клизачке траке"
 
 #: lib/preferences/preferences.ui:1256
-#, fuzzy
-#| msgctxt "Preferences|"
-#| msgid "Enable automatic searching from the address bar"
 msgctxt "Preferences|"
 msgid "Disable automatic playing of videos"
-msgstr "Аутоматска претрага са траке адресе"
+msgstr "Искључи аутоматско пуштање видео снимака"
 
 #: lib/preferences/preferences.ui:1263
 msgctxt "Preferences|"
 msgid "Prevent WebRTC from leaking local IP address"
-msgstr ""
+msgstr "Спречи да веб технологија WebRTC ода локалну ИП адресу"
 
 #: lib/preferences/preferences.ui:1270
-#, fuzzy
-#| msgctxt "Preferences|"
-#| msgid "Enable XSS Auditing"
 msgctxt "Preferences|"
 msgid "Enable DNS prefetching"
-msgstr "Укључи ИксСС проверавање"
+msgstr "Укључи разрешавање ДНС имена унапред"
 
 #: lib/preferences/preferences.ui:1277
 msgctxt "Preferences|"
 msgid "Enable screen capture"
-msgstr ""
+msgstr "Укључи снимање екрана"
 
 #: lib/preferences/preferences.ui:1284
 msgctxt "Preferences|"
 msgid "Use hardware acceleration (requires restart)"
-msgstr ""
+msgstr "Користи хардверско убрзање (захтева поновно покретање)"
 
 #: lib/preferences/preferences.ui:1291
-#, fuzzy
-#| msgctxt "CookieManager|"
-#| msgid "Allow storing of cookies"
 msgctxt "Preferences|"
 msgid "Allow reading from canvas"
-msgstr "Дозволи успремање колачића"
+msgstr "Дозволи читање са платна"
 
 #: lib/preferences/preferences.ui:1298
 msgctxt "Preferences|"
 msgid "Force dark mode"
-msgstr ""
+msgstr "Наметни тамни режим"
 
 #: lib/preferences/preferences.ui:1305
 msgctxt "Preferences|"
 msgid "Allow image animation"
-msgstr ""
+msgstr "Дозволи анимацију слика"
 
 #: lib/preferences/preferences.ui:1314
 msgctxt "Preferences|"
 msgid "Preferred color scheme:"
-msgstr ""
+msgstr "Пожељна шема боја:"
 
 #: lib/preferences/preferences.ui:1349
 msgctxt "Preferences|"
@@ -5206,17 +4783,17 @@ msgstr "Дозволи смештање мрежног кеша на диск"
 #: lib/preferences/preferences.ui:1450
 msgctxt "Preferences|"
 msgid "Delete cache on close"
-msgstr ""
+msgstr "Обриши кеш при затварању"
 
 #: lib/preferences/preferences.ui:1457
 msgctxt "Preferences|"
 msgid "Maximum:"
-msgstr ""
+msgstr "Највише:"
 
 #: lib/preferences/preferences.ui:1464
 msgctxt "Preferences|"
 msgid " MB"
-msgstr ""
+msgstr " MB"
 
 #: lib/preferences/preferences.ui:1480
 msgctxt "Preferences|"
@@ -5256,7 +4833,7 @@ msgstr "Поставке проксија"
 #: lib/preferences/preferences.ui:1629
 msgctxt "Preferences|"
 msgid "System proxy configuration"
-msgstr "Системске поставке"
+msgstr "Системска постава проксија"
 
 #: lib/preferences/preferences.ui:1652
 msgctxt "Preferences|"
@@ -5291,7 +4868,7 @@ msgstr "Лозинка:"
 #: lib/preferences/preferences.ui:1742
 msgctxt "Preferences|"
 msgid "No proxy"
-msgstr ""
+msgstr "Без проксија"
 
 #: lib/preferences/preferences.ui:1757
 msgctxt "Preferences|"
@@ -5464,7 +5041,7 @@ msgstr "Дозволи успремање лозинки са сајтова"
 #: lib/preferences/preferences.ui:2226
 msgctxt "Preferences|"
 msgid "Automatically complete passwords on sites"
-msgstr ""
+msgstr "Аутоматски попуњавај лозинке на сајтовима"
 
 #: lib/preferences/preferences.ui:2247
 msgctxt "Preferences|"
@@ -5512,12 +5089,9 @@ msgid "HTML5 Permissions"
 msgstr "ХТМЛ5 дозволе"
 
 #: lib/preferences/preferences.ui:2374
-#, fuzzy
-#| msgctxt "CookieManager|"
-#| msgid "Settings"
 msgctxt "Preferences|"
 msgid "Site Settings"
-msgstr "Подешавање"
+msgstr "Поставке сајтова"
 
 #: lib/preferences/preferences.ui:2406
 msgctxt "Preferences|"
@@ -5542,7 +5116,7 @@ msgstr "Користи изворна системска обавештења (�
 #: lib/preferences/preferences.ui:2471
 msgctxt "Preferences|"
 msgid "Do not use Notifications"
-msgstr "Не користи ОСД обавештења"
+msgstr "Не користи обавештења"
 
 #: lib/preferences/preferences.ui:2494
 msgctxt "Preferences|"
@@ -5561,21 +5135,16 @@ msgstr "Користи ОСД обавештења"
 #: lib/preferences/preferences.ui:2527
 msgctxt "Preferences|"
 msgid "Preview"
-msgstr ""
+msgstr "Преглед"
 
 #: lib/preferences/preferences.ui:2624
-#, fuzzy
-#| msgctxt "Preferences|"
-#| msgid ""
-#| "For more information about Spell Check, please see <a href=\"https://"
-#| "github.com/QupZilla/qupzilla/wiki/Spell-Check\">wiki</a>."
 msgctxt "Preferences|"
 msgid ""
 "For more information about Spell Check, please see <a href=\"https://"
 "userbase.kde.org/Falkon#Spell_Check\">wiki</a>."
 msgstr ""
-"За више информација о провери правописа погледајте <a href=\"https://github."
-"com/QupZilla/qupzilla/wiki/Spell-Check\">вики</a>."
+"За више информација о провери правописа погледајте <a href=\"https://"
+"userbase.kde.org/Falkon#Spell_Check\">вики</a>."
 
 #: lib/preferences/preferences.ui:2665
 msgctxt "Preferences|"
@@ -5598,12 +5167,9 @@ msgid "Enable Spell Check"
 msgstr "Укључи проверу правописа"
 
 #: lib/preferences/preferences.ui:2715
-#, fuzzy
-#| msgctxt "Preferences|"
-#| msgid "Cookies Manager"
 msgctxt "Preferences|"
 msgid "Protocol Handlers Manager"
-msgstr "Менаџер колачића"
+msgstr "Менаџер руковалаца протокола"
 
 #: lib/preferences/preferences.ui:2737
 msgctxt "Preferences|"
@@ -5611,11 +5177,13 @@ msgid ""
 "<html><head/><body><p><span style=\" font-weight:700;\">Manage Auto Open "
 "protocols</span></p></body></html>"
 msgstr ""
+"<html><head/><body><p><span style=\" font-weight:700;\">Управљај протоколима "
+"за аутоматско отварање</span></p></body></html>"
 
 #: lib/preferences/preferences.ui:2749
 msgctxt "Preferences|"
 msgid "Manage custom schemes"
-msgstr ""
+msgstr "Управљај посебним шемама"
 
 #: lib/preferences/preferences.ui:2756
 msgctxt "Preferences|"
@@ -5638,17 +5206,14 @@ msgid "<b>User Style Sheet</b>"
 msgstr "<b>Кориснички опис стила</b>"
 
 #: lib/preferences/preferences.ui:2784
-#, fuzzy
-#| msgctxt "Preferences|"
-#| msgid "<b>Manage search engines</b>"
 msgctxt "Preferences|"
 msgid "<b>Manage protocol handlers</b>"
-msgstr "<b>Управљај моторима претраге</b>"
+msgstr "<b>Управљај руковаоцима протокола</b>"
 
 #: lib/preferences/preferences.ui:2839
 msgctxt "Preferences|"
 msgid "Certificate Exception Manager"
-msgstr ""
+msgstr "Менаџер изузетака сертификата"
 
 #: lib/preferences/preferences.ui:2879
 msgctxt "Preferences|"
@@ -5661,12 +5226,9 @@ msgid "Style Sheet automatically loaded with all websites: "
 msgstr "Опис стила који ће аутоматски бити учитан за све сајтове:"
 
 #: lib/preferences/preferences.ui:2939
-#, fuzzy
-#| msgctxt "Preferences|"
-#| msgid "Cookies Manager"
 msgctxt "Preferences|"
 msgid "Custom Scheme Manager"
-msgstr "Менаџер колачића"
+msgstr "Менаџер посебних шема"
 
 #: lib/preferences/preferences.ui:2979
 msgctxt "Preferences|"
@@ -5679,191 +5241,144 @@ msgid "Languages"
 msgstr "Језици"
 
 #: lib/preferences/preferences.ui:3054
-#, fuzzy
-#| msgctxt "Preferences|"
-#| msgid "<b>Notifications</b>"
 msgctxt "Preferences|"
 msgid "<b>Certificate manager</b>"
-msgstr "<b>Обавештења</b>"
+msgstr "<b>Менаџер сертификата</b>"
 
 #: lib/preferences/preferences.ui:3079
 msgctxt "Preferences|"
 msgid "Auto Open protocols"
-msgstr ""
+msgstr "Протоколи за аутоматско отварање"
 
 #: lib/preferences/schememanager.cpp:84
 msgctxt "SchemeManager|"
 msgid "Add allowed scheme"
-msgstr ""
+msgstr "Додавање дозвољене шеме"
 
 #: lib/preferences/schememanager.cpp:84 lib/preferences/schememanager.cpp:119
-#, fuzzy
-#| msgctxt "Preferences|"
-#| msgid "Themes"
 msgctxt "SchemeManager|"
 msgid "Scheme:"
-msgstr "Теме"
+msgstr "Шема:"
 
 #: lib/preferences/schememanager.cpp:119
 msgctxt "SchemeManager|"
 msgid "Add blocked scheme"
-msgstr ""
+msgstr "Додавање блокиране шеме"
 
 #: lib/preferences/schememanager.ui:14
 msgctxt "SchemeManager|"
 msgid "Custom scheme manager"
-msgstr ""
+msgstr "Менаџер посебних шема"
 
 #: lib/preferences/schememanager.ui:26
 msgctxt "SchemeManager|"
 msgid "Allowed schemes"
-msgstr ""
+msgstr "Дозвољене шеме"
 
 #: lib/preferences/schememanager.ui:33
 msgctxt "SchemeManager|"
 msgid "**Note:** Allowed schemes can be added by extensions."
-msgstr ""
+msgstr "**Напомена:** Дозвољене шеме могу да додају проширења."
 
 #: lib/preferences/schememanager.ui:54 lib/preferences/schememanager.ui:116
-#, fuzzy
-#| msgctxt "CookieManager|"
-#| msgid "Add"
 msgctxt "SchemeManager|"
 msgid "Add"
 msgstr "Додај"
 
 #: lib/preferences/schememanager.ui:61 lib/preferences/schememanager.ui:123
-#, fuzzy
-#| msgctxt "CookieManager|"
-#| msgid "Remove"
 msgctxt "SchemeManager|"
 msgid "Remove"
 msgstr "Уклони"
 
 #: lib/preferences/schememanager.ui:68
-#, fuzzy
-#| msgctxt "AdBlockDialog|"
-#| msgid "AdBlock"
 msgctxt "SchemeManager|"
 msgid "Block"
-msgstr "Адблок"
+msgstr "Блокирај"
 
 #: lib/preferences/schememanager.ui:98
 msgctxt "SchemeManager|"
 msgid "Blocked schemes"
-msgstr ""
+msgstr "Блокиране шеме"
 
 #: lib/preferences/schememanager.ui:147
 msgctxt "SchemeManager|"
 msgid "Changes will take effect after Falkon restart."
-msgstr ""
+msgstr "Измене ће ступити на снагу после поновног покретања програма Falkon."
 
 #: lib/preferences/sitesettingsattributesitem.ui:39
-#, fuzzy
-#| msgctxt "Preferences|"
-#| msgid "Browsing"
 msgctxt "SiteSettingsAttributesItem|"
 msgid "Browse"
-msgstr "Прегледање"
+msgstr "Прегледај"
 
 #: lib/preferences/sitesettingsbrowsedialog.cpp:36
 #: lib/preferences/sitesettingsbrowsedialog.ui:99
 msgctxt "SiteSettingsBrowseDialog|"
 msgid "Ask"
-msgstr ""
+msgstr "Питај"
 
 #: lib/preferences/sitesettingsbrowsedialog.cpp:37
 #: lib/preferences/sitesettingsbrowsedialog.ui:106
-#, fuzzy
-#| msgctxt "HTML5PermissionsDialog|"
-#| msgid "Allow"
 msgctxt "SiteSettingsBrowseDialog|"
 msgid "Allow"
-msgstr "дозволи"
+msgstr "Дозволи"
 
 #: lib/preferences/sitesettingsbrowsedialog.cpp:38
 #: lib/preferences/sitesettingsbrowsedialog.ui:113
-#, fuzzy
-#| msgctxt "HTML5PermissionsDialog|"
-#| msgid "Deny"
 msgctxt "SiteSettingsBrowseDialog|"
 msgid "Deny"
-msgstr "одбиј"
+msgstr "Одбиј"
 
 #: lib/preferences/sitesettingsbrowsedialog.cpp:39
 #: lib/preferences/sitesettingsbrowsedialog.ui:120
-#, fuzzy
-#| msgctxt "Preferences|"
-#| msgid "Default"
 msgctxt "SiteSettingsBrowseDialog|"
 msgid "Default"
-msgstr "Подразумеван"
+msgstr "Подразумевано"
 
 #: lib/preferences/sitesettingsbrowsedialog.ui:14
-#, fuzzy
-#| msgctxt "Preferences|"
-#| msgid "HTML5 Permissions"
 msgctxt "SiteSettingsBrowseDialog|"
 msgid "Site Permissions"
-msgstr "ХТМЛ5 дозволе"
+msgstr "Дозволе сајтова"
 
 #: lib/preferences/sitesettingsbrowsedialog.ui:22
-#, fuzzy
-#| msgctxt "EditSearchEngine|"
-#| msgid "Url:"
 msgctxt "SiteSettingsBrowseDialog|"
 msgid "Url:"
-msgstr "Урл:"
+msgstr "УРЛ:"
 
 #: lib/preferences/sitesettingsbrowsedialog.ui:32
 msgctxt "SiteSettingsBrowseDialog|"
 msgid "https://kde.org"
-msgstr ""
+msgstr "https://kde.org"
 
 #: lib/preferences/sitesettingsbrowsedialog.ui:51
 msgctxt "SiteSettingsBrowseDialog|Add or Modify"
 msgid "Set"
-msgstr ""
+msgstr "Постави"
 
 #: lib/preferences/sitesettingsbrowsedialog.ui:68
-#, fuzzy
-#| msgctxt "UserAgentDialog|"
-#| msgid "Site"
 msgctxt "SiteSettingsBrowseDialog|"
 msgid "Site"
 msgstr "сајт"
 
 #: lib/preferences/sitesettingsbrowsedialog.ui:73
-#, fuzzy
-#| msgctxt "HTML5PermissionsDialog|"
-#| msgid "Behaviour"
 msgctxt "SiteSettingsBrowseDialog|"
 msgid "Behaviour"
 msgstr "радња"
 
 #: lib/preferences/sitesettingshtml5item.ui:42
-#, fuzzy
-#| msgctxt "Preferences|"
-#| msgid "Browsing"
 msgctxt "SiteSettingsHtml5Item|"
 msgid "Browse"
-msgstr "Прегледање"
+msgstr "Прегледај"
 
 #: lib/preferences/thememanager.cpp:100
-#, fuzzy
-#| msgctxt "CookieManager|"
-#| msgid "Confirmation"
 msgctxt "ThemeManager|"
 msgid "Confirmation"
 msgstr "Потврда"
 
 #: lib/preferences/thememanager.cpp:101
-#, fuzzy, qt-format
-#| msgctxt "QupZillaSchemeReply|"
-#| msgid "Are you sure you want to remove this speed dial?"
+#, qt-format
 msgctxt "ThemeManager|"
 msgid "Are you sure you want to remove '%1'?"
-msgstr "Желите ли заиста да уклоните ово брзо бирање?"
+msgstr "Желите ли заиста да уклоните „%1“?"
 
 #: lib/preferences/thememanager.ui:51
 msgctxt "ThemeManager|"
@@ -5886,9 +5401,6 @@ msgid "License"
 msgstr "Лиценца"
 
 #: lib/preferences/thememanager.ui:155
-#, fuzzy
-#| msgctxt "CookieManager|"
-#| msgid "Remove"
 msgctxt "ThemeManager|"
 msgid "Remove"
 msgstr "Уклони"
@@ -5898,6 +5410,7 @@ msgctxt "ThemeManager|"
 msgid ""
 "<a href=\"https://store.kde.org/browse/cat/572/\">Get more themes...</a>"
 msgstr ""
+"<a href=\"https://store.kde.org/browse/cat/572/\">Добави још тема...</a>"
 
 #: lib/preferences/useragentdialog.cpp:99
 msgctxt "UserAgentDialog|"
@@ -5962,180 +5475,180 @@ msgstr "Уреди"
 #: lib/session/sessionmanager.cpp:127
 msgctxt "SessionManager|"
 msgid "_cloned"
-msgstr ""
+msgstr "_клон"
 
 #: lib/session/sessionmanager.cpp:127
 msgctxt "SessionManager|"
 msgid "_renamed"
-msgstr ""
+msgstr "_преименовано"
 
 #: lib/session/sessionmanager.cpp:128
 msgctxt "SessionManager|"
 msgid "Clone Session"
-msgstr ""
+msgstr "Клонирање сесије"
 
 #: lib/session/sessionmanager.cpp:128
 msgctxt "SessionManager|"
 msgid "Rename Session"
-msgstr ""
+msgstr "Преименовање сесије"
 
 #: lib/session/sessionmanager.cpp:129
 msgctxt "SessionManager|"
 msgid "Please enter a new name:"
-msgstr ""
+msgstr "Унесите ново име:"
 
 #: lib/session/sessionmanager.cpp:137 lib/session/sessionmanager.cpp:144
 #: lib/session/sessionmanager.cpp:149 lib/session/sessionmanager.cpp:171
 #: lib/session/sessionmanager.cpp:219
 msgctxt "SessionManager|"
 msgid "Error!"
-msgstr ""
+msgstr "Грешка!"
 
 #: lib/session/sessionmanager.cpp:137 lib/session/sessionmanager.cpp:171
 #: lib/session/sessionmanager.cpp:219
 #, qt-format
 msgctxt "SessionManager|"
 msgid "The session file \"%1\" exists. Please enter another name."
-msgstr ""
+msgstr "Фајл сесије „%1“ већ постоји. Унесите друго име."
 
 #: lib/session/sessionmanager.cpp:144
 msgctxt "SessionManager|"
 msgid "An error occurred when cloning session file."
-msgstr ""
+msgstr "Дошло је до грешке при клонирању фајла сесије."
 
 #: lib/session/sessionmanager.cpp:149
 msgctxt "SessionManager|"
 msgid "An error occurred when renaming session file."
-msgstr ""
+msgstr "Дошло је до грешке при преименовању фајла сесије."
 
 #: lib/session/sessionmanager.cpp:162
 msgctxt "SessionManager|"
 msgid "Save Session"
-msgstr ""
+msgstr "Уписивање сесије"
 
 #: lib/session/sessionmanager.cpp:163
 msgctxt "SessionManager|"
 msgid "Please enter a name to save session:"
-msgstr ""
+msgstr "Унесите име под којим ће сесија бити сачувана:"
 
 #: lib/session/sessionmanager.cpp:164
 #, qt-format
 msgctxt "SessionManager|"
 msgid "Saved Session (%1)"
-msgstr ""
+msgstr "Сачувана сесија (%1)"
 
 #: lib/session/sessionmanager.cpp:181
 msgctxt "SessionManager|"
 msgid "Restore Backup"
-msgstr ""
+msgstr "Враћање резерве"
 
 #: lib/session/sessionmanager.cpp:181
 msgctxt "SessionManager|"
 msgid "Are you sure you want to replace current session?"
-msgstr ""
+msgstr "Желите ли заиста да замените текућу сесију?"
 
 #: lib/session/sessionmanager.cpp:200
 msgctxt "SessionManager|"
 msgid "Delete Session"
-msgstr ""
+msgstr "Брисање сесије"
 
 #: lib/session/sessionmanager.cpp:200
 #, qt-format
 msgctxt "SessionManager|"
 msgid "Are you sure you want to delete session '%1'?"
-msgstr ""
+msgstr "Желите ли заиста да обришете сесију „%1“?"
 
 #: lib/session/sessionmanager.cpp:210
 msgctxt "SessionManager|"
 msgid "New Session"
-msgstr ""
+msgstr "Нова сесија"
 
 #: lib/session/sessionmanager.cpp:211
 msgctxt "SessionManager|"
 msgid "Please enter a name to create new session:"
-msgstr ""
+msgstr "Унесите име за нову сесију:"
 
 #: lib/session/sessionmanager.cpp:212
 #, qt-format
 msgctxt "SessionManager|"
 msgid "New Session (%1)"
-msgstr ""
+msgstr "Нова сесија (%1)"
 
 #: lib/session/sessionmanager.cpp:244
 msgctxt "SessionManager|"
 msgid "Backup 1"
-msgstr ""
+msgstr "Резерва 1"
 
 #: lib/session/sessionmanager.cpp:251
 msgctxt "SessionManager|"
 msgid "Backup 2"
-msgstr ""
+msgstr "Резерва 2"
 
 #: lib/session/sessionmanager.cpp:291
 msgctxt "SessionManager|"
 msgid "Default Session"
-msgstr ""
+msgstr "Подразумевана сесија"
 
 #: lib/session/sessionmanager.cpp:394
 msgctxt "SessionManager|"
 msgid "Please select the startup session:"
-msgstr ""
+msgstr "Изаберите сесију за покретање:"
 
 #: lib/session/sessionmanager.cpp:413
 #, qt-format
 msgctxt "SessionManager|"
 msgid "%1 (last session)"
-msgstr ""
+msgstr "%1 (последња сесија)"
 
 #: lib/session/sessionmanagerdialog.cpp:140
 msgctxt "SessionManagerDialog|"
 msgid "Restore"
-msgstr ""
+msgstr "Врати"
 
 #: lib/session/sessionmanagerdialog.cpp:140
 msgctxt "SessionManagerDialog|"
 msgid "Switch To"
-msgstr ""
+msgstr "Пребаци на"
 
 #: lib/session/sessionmanagerdialog.ui:14
 msgctxt "SessionManagerDialog|"
 msgid "Session Manager"
-msgstr ""
+msgstr "Менаџер сесија"
 
 #: lib/session/sessionmanagerdialog.ui:24
 msgctxt "SessionManagerDialog|"
 msgid "Session"
-msgstr ""
+msgstr "сесија"
 
 #: lib/session/sessionmanagerdialog.ui:29
 msgctxt "SessionManagerDialog|"
 msgid "Last Modified"
-msgstr ""
+msgstr "последња измена"
 
 #: lib/session/sessionmanagerdialog.ui:39
 msgctxt "SessionManagerDialog|"
 msgid "New"
-msgstr ""
+msgstr "Нова"
 
 #: lib/session/sessionmanagerdialog.ui:46
 msgctxt "SessionManagerDialog|"
 msgid "Rename"
-msgstr ""
+msgstr "Преименуј"
 
 #: lib/session/sessionmanagerdialog.ui:53
 msgctxt "SessionManagerDialog|"
 msgid "Clone"
-msgstr ""
+msgstr "Клонирај"
 
 #: lib/session/sessionmanagerdialog.ui:60
 msgctxt "SessionManagerDialog|"
 msgid "Delete"
-msgstr ""
+msgstr "Обриши"
 
 #: lib/session/sessionmanagerdialog.ui:67
 msgctxt "SessionManagerDialog|"
 msgid "Switch to"
-msgstr ""
+msgstr "Пребаци на"
 
 #: lib/sidebar/bookmarkssidebar.cpp:113
 msgctxt "BookmarksSidebar|"
@@ -6205,141 +5718,138 @@ msgstr "Затвори језичак"
 #: lib/tabwidget/tabcontextmenu.cpp:63
 msgctxt "TabBar|"
 msgid "Don't ask again"
-msgstr ""
+msgstr "Не питај више"
 
 #: lib/tabwidget/tabcontextmenu.cpp:80 lib/tabwidget/tabcontextmenu.cpp:91
 #: lib/tabwidget/tabcontextmenu.cpp:102
 msgctxt "TabContextMenu|"
 msgid "Close Tabs"
-msgstr ""
+msgstr "Затварање језичака"
 
 #: lib/tabwidget/tabcontextmenu.cpp:80
 msgctxt "TabContextMenu|"
 msgid "Do you really want to close other tabs?"
-msgstr ""
+msgstr "Желите ли заиста да затворите друге језичке?"
 
 #: lib/tabwidget/tabcontextmenu.cpp:88
 msgctxt "TabContextMenu|"
 msgid "Do you really want to close all tabs to the right?"
-msgstr ""
+msgstr "Желите ли заиста да затворите све језичке десно?"
 
 #: lib/tabwidget/tabcontextmenu.cpp:89
 msgctxt "TabContextMenu|"
 msgid "Do you really want to close all tabs to the bottom?"
-msgstr ""
+msgstr "Желите ли заиста да затворите све језичке испод?"
 
 #: lib/tabwidget/tabcontextmenu.cpp:99
 msgctxt "TabContextMenu|"
 msgid "Do you really want to close all tabs to the left?"
-msgstr ""
+msgstr "Желите ли заиста да затворите све језичке лево?"
 
 #: lib/tabwidget/tabcontextmenu.cpp:100
 msgctxt "TabContextMenu|"
 msgid "Do you really want to close all tabs to the top?"
-msgstr ""
+msgstr "Желите ли заиста да затворите све језичке изнад?"
 
 #: lib/tabwidget/tabcontextmenu.cpp:117
 msgctxt "TabContextMenu|"
 msgid "&Stop Tab"
-msgstr ""
+msgstr "&Заустави језичак"
 
 #: lib/tabwidget/tabcontextmenu.cpp:120
 msgctxt "TabContextMenu|"
 msgid "&Reload Tab"
-msgstr ""
+msgstr "&Учитај поново језичак"
 
 #: lib/tabwidget/tabcontextmenu.cpp:123
 msgctxt "TabContextMenu|"
 msgid "&Duplicate Tab"
-msgstr ""
+msgstr "&Дуплирај језичак"
 
 #: lib/tabwidget/tabcontextmenu.cpp:126
 msgctxt "TabContextMenu|"
 msgid "D&etach Tab"
-msgstr ""
+msgstr "Отка&чи језичак"
 
 #: lib/tabwidget/tabcontextmenu.cpp:129
 msgctxt "TabContextMenu|"
 msgid "Un&pin Tab"
-msgstr ""
+msgstr "Осло&боди језичак"
 
 #: lib/tabwidget/tabcontextmenu.cpp:129
 msgctxt "TabContextMenu|"
 msgid "&Pin Tab"
-msgstr ""
+msgstr "&Прикачи језичак"
 
 #: lib/tabwidget/tabcontextmenu.cpp:130
 msgctxt "TabContextMenu|"
 msgid "Un&mute Tab"
-msgstr ""
+msgstr "Укључи з&вук језичка"
 
 #: lib/tabwidget/tabcontextmenu.cpp:130
 msgctxt "TabContextMenu|"
 msgid "&Mute Tab"
-msgstr ""
+msgstr "Искључи з&вук језичка"
 
 #: lib/tabwidget/tabcontextmenu.cpp:133
-#, fuzzy
-#| msgctxt "HistoryMenu|"
-#| msgid "Closed Tabs"
 msgctxt "TabContextMenu|"
 msgid "Load Tab"
-msgstr "Затворени језичци"
+msgstr "Учитај језичак"
 
 #: lib/tabwidget/tabcontextmenu.cpp:135
 msgctxt "TabContextMenu|"
 msgid "Unload Tab"
-msgstr ""
+msgstr "Избаци језичак из меморије"
 
 #: lib/tabwidget/tabcontextmenu.cpp:139
 msgctxt "TabContextMenu|"
 msgid "Re&load All Tabs"
-msgstr ""
+msgstr "Учитај поново све &језичке"
 
 #: lib/tabwidget/tabcontextmenu.cpp:140 lib/tabwidget/tabcontextmenu.cpp:156
 msgctxt "TabContextMenu|"
 msgid "Bookmark &All Tabs"
-msgstr ""
+msgstr "Обележи &све језичке"
 
 #: lib/tabwidget/tabcontextmenu.cpp:144
 msgctxt "TabContextMenu|"
 msgid "Close Ot&her Tabs"
-msgstr ""
+msgstr "Затвори д&руге језичке"
 
 #: lib/tabwidget/tabcontextmenu.cpp:145
 msgctxt "TabContextMenu|"
 msgid "Close Tabs To The Right"
-msgstr ""
+msgstr "Затвори језичке десно"
 
 #: lib/tabwidget/tabcontextmenu.cpp:145
 msgctxt "TabContextMenu|"
 msgid "Close Tabs To The Bottom"
-msgstr ""
+msgstr "Затвори језичке испод"
 
 #: lib/tabwidget/tabcontextmenu.cpp:146
 msgctxt "TabContextMenu|"
 msgid "Close Tabs To The Left"
-msgstr ""
+msgstr "Затвори језичке лево"
 
 #: lib/tabwidget/tabcontextmenu.cpp:146
 msgctxt "TabContextMenu|"
 msgid "Close Tabs To The Top"
-msgstr ""
+msgstr "Затвори језичке изнад"
 
 #: lib/tabwidget/tabcontextmenu.cpp:151
 msgctxt "TabContextMenu|"
 msgid "Cl&ose Tab"
-msgstr ""
+msgstr "За&твори језичак"
 
 #: lib/tabwidget/tabcontextmenu.cpp:153
 msgctxt "TabContextMenu|"
 msgid "&New tab"
-msgstr ""
+msgstr "&Нови језичак"
 
 #: lib/tabwidget/tabcontextmenu.cpp:155
 msgctxt "TabContextMenu|"
 msgid "Reloa&d All Tabs"
-msgstr ""
+msgstr "Учитај поново све &језичке"
 
 #: lib/tabwidget/tabicon.cpp:169
 msgctxt "TabIcon|"
@@ -6392,18 +5902,13 @@ msgid "Warning!"
 msgstr "Упозорење!"
 
 #: lib/tools/aesinterface.cpp:156
-#, fuzzy
-#| msgctxt "AesInterface|"
-#| msgid ""
-#| "Data has been encrypted with a newer version of QupZilla.\n"
-#| "Please install latest version of QupZilla."
 msgctxt "AesInterface|"
 msgid ""
 "Data has been encrypted with a newer version of Falkon.\n"
 "Please install latest version of Falkon."
 msgstr ""
-"Подаци су шифровани новијим издањем Капзиле.\n"
-"Инсталирајте најновије издање."
+"Подаци су шифровани новијим издањем програма Falkon.\n"
+"Инсталирајте најновије издање програма Falkon."
 
 #: lib/tools/certificateinfowidget.cpp:300
 msgctxt "QObject|"
@@ -6418,7 +5923,7 @@ msgstr "<b>Издат за</b>"
 #: lib/tools/certificateinfowidget.ui:24 lib/tools/certificateinfowidget.ui:99
 msgctxt "CertificateInfoWidget|"
 msgid "Common Name (CN):"
-msgstr "Заједничко име (CN):"
+msgstr "Уобичајено име (CN):"
 
 #: lib/tools/certificateinfowidget.ui:41 lib/tools/certificateinfowidget.ui:116
 msgctxt "CertificateInfoWidget|"
@@ -6456,12 +5961,9 @@ msgid "Expires On:"
 msgstr "Датум истека:"
 
 #: lib/tools/docktitlebarwidget.cpp:58
-#, fuzzy
-#| msgctxt "MainMenu|"
-#| msgid "Close Window"
 msgctxt "DockTitleBarWidget|"
 msgid "&Close SideBar"
-msgstr "Затвори прозор"
+msgstr "&Затвори бочну траку"
 
 #: lib/tools/html5permissions/html5permissionsnotification.cpp:42
 msgctxt "HTML5PermissionsNotification|"
@@ -6505,20 +6007,16 @@ msgid "Allow %1 to hide your pointer?"
 msgstr "Дозволи да %1 сакрије показивач вашег миша?"
 
 #: lib/tools/html5permissions/html5permissionsnotification.cpp:70
-#, fuzzy, qt-format
-#| msgctxt "HTML5PermissionsNotification|"
-#| msgid "Allow %1 to locate your position?"
+#, qt-format
 msgctxt "HTML5PermissionsNotification|"
 msgid "Allow %1 to capture your screen?"
-msgstr "Дозволи да %1 пронађе ваш положај?"
+msgstr "Дозволи да %1 снима ваш екран?"
 
 #: lib/tools/html5permissions/html5permissionsnotification.cpp:74
-#, fuzzy, qt-format
-#| msgctxt "HTML5PermissionsNotification|"
-#| msgid "Allow %1 to use your microphone and camera?"
+#, qt-format
 msgctxt "HTML5PermissionsNotification|"
 msgid "Allow %1 to capture your screen and audio?"
-msgstr "Дозволи да %1 користи ваш микрофон и камеру?"
+msgstr "Дозволи да %1 снима ваш екран и звук?"
 
 #: lib/tools/html5permissions/html5permissionsnotification.ui:43
 msgctxt "HTML5PermissionsNotification|"
@@ -6536,12 +6034,9 @@ msgid "Deny"
 msgstr "Одбиј"
 
 #: lib/tools/mactoolbutton.cpp:94
-#, fuzzy
-#| msgctxt "Preferences|"
-#| msgid "Select Color"
 msgctxt "MacToolButton|"
 msgid "Select Color"
-msgstr "Одабир боје"
+msgstr "Избор боје"
 
 #: lib/tools/qztools.cpp:379
 msgctxt "QObject|"
@@ -6552,19 +6047,19 @@ msgstr "Величина није позната"
 #, qt-format
 msgctxt "QObject|"
 msgid "%1 kB"
-msgstr ""
+msgstr "%1 kB"
 
 #: lib/tools/qztools.cpp:391
 #, qt-format
 msgctxt "QObject|"
 msgid "%1 MB"
-msgstr ""
+msgstr "%1 MB"
 
 #: lib/tools/qztools.cpp:395
 #, qt-format
 msgctxt "QObject|"
 msgid "%1 GB"
-msgstr ""
+msgstr "%1 GB"
 
 #: lib/tools/qztools.cpp:857
 msgctxt "QObject|"
@@ -6593,20 +6088,14 @@ msgid "Prevent this page from creating additional dialogs"
 msgstr "Не дозволи овој страници да прави још дијалога"
 
 #: lib/webengine/webpage.cpp:335
-#, fuzzy, qt-format
-#| msgctxt "WebPage|"
-#| msgid ""
-#| "QupZilla cannot handle <b>%1:</b> links. The requested link is <ul><li>"
-#| "%2</li></ul>Do you want QupZilla to try open this link in system "
-#| "application?"
+#, qt-format
 msgctxt "WebPage|"
 msgid ""
 "Falkon cannot handle <b>%1:</b> links. The requested link is <ul><li>%2</"
 "li></ul>Do you want Falkon to try open this link in system application?"
 msgstr ""
-"Капзила не може да рукује <b>%1:</b> везама. Захтевана веза је <ul><li>%2</"
-"li></ul>Желите ли да Капзила покуша да отвори ову везу помоћу системског "
-"програма?"
+"Falkon не може да рукује везама <b>%1:</b>. Захтевана веза је <ul><li>%2</"
+"li></ul>Желите ли да Falkon покуша да отвори ову везу системским програмом?"
 
 #: lib/webengine/webpage.cpp:340
 msgctxt "WebPage|"
@@ -6667,12 +6156,10 @@ msgid "Empty Page"
 msgstr "Празна страница"
 
 #: lib/webengine/webview.cpp:391
-#, fuzzy, qt-format
-#| msgctxt "DownloadItem|"
-#| msgid "Done - %1 (%2)"
+#, qt-format
 msgctxt "WebView|"
 msgid "Falkon %1 (%2)"
-msgstr "Готово - %1 (%2)"
+msgstr "Falkon %1 (%2)"
 
 #: lib/webengine/webview.cpp:705
 msgctxt "WebView|"
@@ -6712,7 +6199,7 @@ msgstr "&Обележи страницу"
 #: lib/webengine/webview.cpp:790
 msgctxt "WebView|"
 msgid "&Save page as..."
-msgstr "Сачувај с&лику као..."
+msgstr "&Сачувај страницу као..."
 
 #: lib/webengine/webview.cpp:791
 msgctxt "WebView|"
@@ -6904,38 +6391,32 @@ msgstr "Заус&тави"
 #, qt-format
 msgctxt "SearchToolBar|"
 msgid "%1 of %2"
-msgstr ""
+msgstr "%1 од %2"
 
 #: lib/webtab/searchtoolbar.ui:48
-#, fuzzy
-#| msgctxt "PopupWindow|"
-#| msgid "Find"
 msgctxt "SearchToolbar|"
 msgid "Find..."
-msgstr "Нађи"
+msgstr "Нађи..."
 
 #: lib/webtab/searchtoolbar.ui:58
 msgctxt "SearchToolbar|"
 msgid "Find the next match for the current search phrase"
-msgstr ""
+msgstr "Нађи следеће поклапање са задатим изразом"
 
 #: lib/webtab/searchtoolbar.ui:61
-#, fuzzy
-#| msgctxt "BookmarksImportDialog|"
-#| msgid "Next >"
 msgctxt "SearchToolbar|"
 msgid "&Next"
-msgstr "Следеће >"
+msgstr "&Следеће"
 
 #: lib/webtab/searchtoolbar.ui:74
 msgctxt "SearchToolbar|"
 msgid "Find the previous match for the current search phrase"
-msgstr ""
+msgstr "Нађи претходно поклапање са задатим изразом"
 
 #: lib/webtab/searchtoolbar.ui:77
 msgctxt "SearchToolbar|"
 msgid "&Previous"
-msgstr ""
+msgstr "Пре&тходно"
 
 #: lib/webtab/searchtoolbar.ui:90
 msgctxt "SearchToolbar|"
@@ -6951,68 +6432,4 @@ msgstr "Провери елемент"
 #, qt-format
 msgctxt "WebTab|"
 msgid "%1 - Falkon"
-msgstr ""
-
-#~ msgctxt "EditSearchEngine|"
-#~ msgid "Url:"
-#~ msgstr "Урл:"
-
-#~ msgctxt "Preferences|"
-#~ msgid "Activate last tab when closing active tab"
-#~ msgstr "Активирај претходно коришћен језичак при затварању текућег"
-
-#~ msgctxt "BookmarksManager|"
-#~ msgid "Delete"
-#~ msgstr "Обриши"
-
-#~ msgctxt "AdBlockTreeWidget|"
-#~ msgid "%1 (recently updated)"
-#~ msgstr "%1 (недавно ажурирано)"
-
-#~ msgctxt "AdBlockTreeWidget|"
-#~ msgid "%1 (Error: %2)"
-#~ msgstr "%1 (Грешка: %2)"
-
-#~ msgctxt "Preferences|"
-#~ msgid "Enable XSS Auditing"
-#~ msgstr "Укључи ИксСС проверавање"
-
-#~ msgctxt "Preferences|"
-#~ msgid "Manage HTML5 permissions"
-#~ msgstr "Управљај ХТМЛ5 одобрењима"
-
-#~ msgctxt "Preferences|"
-#~ msgid "<b>HTML5 Permissions</b>"
-#~ msgstr "<b>ХТМЛ5 дозволе</b>"
-
-#~ msgctxt "HTML5PermissionsDialog|"
-#~ msgid "HTML5 Permissions"
-#~ msgstr "ХТМЛ5 дозволе"
-
-#~ msgctxt "HTML5PermissionsDialog|"
-#~ msgid "Remove"
-#~ msgstr "Уклони"
-
-#~ msgctxt "HTML5PermissionsDialog|"
-#~ msgid "Site"
-#~ msgstr "сајт"
-
-#~ msgctxt "HTML5PermissionsDialog|"
-#~ msgid "Permission for:"
-#~ msgstr "Дозвола за:"
-
-#~ msgctxt "HTML5PermissionsDialog|"
-#~ msgid "Notifications"
-#~ msgstr "Обавештења"
-
-#~ msgctxt "QObject|"
-#~ msgid "KB"
-#~ msgstr "KB"
-
-#~ msgctxt "QObject|"
-#~ msgid "MB"
-#~ msgstr "MB"
-
-#~ msgctxt "QObject|"
-#~ msgid "GB"
-#~ msgstr "GB"
+msgstr "%1 - Falkon"
