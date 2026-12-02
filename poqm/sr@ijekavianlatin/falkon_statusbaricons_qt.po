@@ -1,16 +1,26 @@
+# Translation of falkon_statusbaricons_qt.po into Serbian.
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the falkon package.
 # Mladen Pejaković <pejakm@autistici.org>, 2017
+# Mladen Pejaković <pejakm@autistici.org>, 2017
+# Mladen Pejaković <pejakm@autistici.org>, 2017
+# Mladen Pejaković <pejakm@autistici.org>, 2017
+# Chusslove Illich <caslav.ilic@gmx.net>, 2018.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
+"Project-Id-Version: falkon_statusbaricons_qt\n"
+"PO-Revision-Date: 2026-12-01 11:28+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavianlatin\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
 "%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Language: sr@ijekavianlatin\n"
+"X-Language: sr\n"
 "X-Qt-Contexts: true\n"
 "X-Accelerator-Marker: &\n"
 "X-Text-Markup: qtrich\n"
@@ -107,41 +117,29 @@ msgstr ""
 "><br/><b>Proksi:</b><br/>%2"
 
 #: sbi_networkicon.cpp:107
-#, fuzzy
-#| msgctxt "SBI_NetworkIcon|"
-#| msgid "Connected"
 msgctxt "SBI_NetworkIcon|"
 msgid "Connected - Online"
-msgstr "Povezan"
+msgstr "Povezano - na vezi"
 
 #: sbi_networkicon.cpp:110
-#, fuzzy
-#| msgctxt "SBI_NetworkIcon|"
-#| msgid "Connected"
 msgctxt "SBI_NetworkIcon|"
 msgid "Connected - Site"
-msgstr "Povezan"
+msgstr "Povezano - intranet"
 
 #: sbi_networkicon.cpp:113
-#, fuzzy
-#| msgctxt "SBI_NetworkIcon|"
-#| msgid "Connected"
 msgctxt "SBI_NetworkIcon|"
 msgid "Connected - Local"
-msgstr "Povezan"
+msgstr "Povezano - lokalna mreža"
 
 #: sbi_networkicon.cpp:116
-#, fuzzy
-#| msgctxt "SBI_NetworkIcon|"
-#| msgid "Connected"
 msgctxt "SBI_NetworkIcon|"
 msgid "Disconnected"
-msgstr "Povezan"
+msgstr "Nepovezano"
 
 #: sbi_networkicon.cpp:120
 msgctxt "SBI_NetworkIcon|"
 msgid "Unknown"
-msgstr ""
+msgstr "Nepoznato"
 
 #: sbi_networkicon.cpp:126
 msgctxt "SBI_NetworkIcon|"
@@ -246,17 +244,17 @@ msgstr "&Ručne postavke"
 #: sbi_settingsdialog.ui:14
 msgctxt "SBI_SettingsDialog|"
 msgid "StatusBar Icons"
-msgstr "Ikone trake stanja"
+msgstr "Ikonice trake stanja"
 
 #: sbi_settingsdialog.ui:48
 msgctxt "SBI_SettingsDialog|"
 msgid "<h3>StatusBar Icons</h3>"
-msgstr "<h3>Ikone trake stanja</h3>"
+msgstr "<h3>Ikonice trake stanja</h3>"
 
 #: sbi_settingsdialog.ui:70
 msgctxt "SBI_SettingsDialog|"
 msgid "These icons will be displayed in statusbar:"
-msgstr "Ikone prikazane u traci stanja:"
+msgstr "Ikonice prikazane u traci stanja:"
 
 #: sbi_settingsdialog.ui:97
 msgctxt "SBI_SettingsDialog|"
@@ -283,7 +281,3 @@ msgstr "Vidžet uveličanja"
 msgctxt "SBI_ZoomWidget|"
 msgid "Zoom: %1%"
 msgstr "Uveličanje: %1%"
-
-#~ msgctxt "SBI_NetworkIcon|"
-#~ msgid "Offline"
-#~ msgstr "Nepovezan"

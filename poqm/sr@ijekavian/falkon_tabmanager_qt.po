@@ -1,17 +1,26 @@
+# Translation of falkon_tabmanager_qt.po into Serbian.
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the falkon package.
 # Mladen Pejaković <pejakm@autistici.org>, 2017
 # Mladen Pejaković <pejakm@autistici.org>, 2017
+# Mladen Pejaković <pejakm@autistici.org>, 2017
+# Mladen Pejaković <pejakm@autistici.org>, 2017
+# Chusslove Illich <caslav.ilic@gmx.net>, 2018.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
+"Project-Id-Version: falkon_tabmanager_qt\n"
+"PO-Revision-Date: 2026-12-01 11:28+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavian\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
 "%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Language: sr@Ijekavian\n"
+"X-Language: sr\n"
 "X-Qt-Contexts: true\n"
 "X-Accelerator-Marker: &\n"
 "X-Text-Markup: qtrich\n"
@@ -66,7 +75,7 @@ msgstr "Локални фајл систем:"
 #: tabmanagerwidget.cpp:114
 msgctxt "TabManagerWidget|"
 msgid "Falkon:"
-msgstr ""
+msgstr "Falkon:"
 
 #: tabmanagerwidget.cpp:117
 msgctxt "TabManagerWidget|"
@@ -116,7 +125,7 @@ msgstr "&Затвори означене језичке"
 #: tabmanagerwidget.cpp:334
 msgctxt "TabManagerWidget|"
 msgid "&Unload checked tabs"
-msgstr ""
+msgstr "&Избаци означене језичке из меморије"
 
 #: tabmanagerwidget.cpp:587
 msgctxt "TabManagerWidget|"
@@ -147,7 +156,7 @@ msgstr "Менаџер језичака"
 #: tabmanagerwidgetcontroller.cpp:50
 msgctxt "TabManagerButton|"
 msgid "Tab Manager button"
-msgstr ""
+msgstr "Дугме менаџера језичака"
 
 #: tabmanagerwidgetcontroller.cpp:67 tabmanagerwidgetcontroller.cpp:72
 #: tabmanagerwidgetcontroller.cpp:98
@@ -163,7 +172,7 @@ msgstr "Прикажи менаџера језичака"
 #: tldextractor/tldextractor.cpp:261 tldextractor/tldextractor.cpp:364
 msgctxt "TLDExtractor|"
 msgid "File not found!"
-msgstr ""
+msgstr "Фајл није нађен!"
 
 #: tldextractor/tldextractor.cpp:262
 #, qt-format
@@ -174,6 +183,10 @@ msgid ""
 "following paths:\n"
 "%2"
 msgstr ""
+"Фајл „effective_tld_names.dat“ није нађен!\n"
+"Можете га преузети <a href=\"%1\"><b>одавдје</b></a> у једну од сљедећих "
+"путања:\n"
+"%2"
 
 #: tldextractor/tldextractor.cpp:365
 #, qt-format
@@ -184,3 +197,7 @@ msgid ""
 "following paths:\n"
 "%2"
 msgstr ""
+"Фајл „test_psl.txt“ није нађен!\n"
+"Можете га преузети <a href=\"%1\"><b>одавдје</b></a> у једну од сљедећих "
+"путања:\n"
+"%2"

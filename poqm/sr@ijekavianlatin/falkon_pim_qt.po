@@ -1,16 +1,26 @@
+# Translation of falkon_pim_qt.po into Serbian.
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the falkon package.
 # Mladen Pejaković <pejakm@autistici.org>, 2017
+# Mladen Pejaković <pejakm@autistici.org>, 2017
+# Mladen Pejaković <pejakm@autistici.org>, 2017
+# Mladen Pejaković <pejakm@autistici.org>, 2017
+# Chusslove Illich <caslav.ilic@gmx.net>, 2018.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
+"Project-Id-Version: falkon_pim_qt\n"
+"PO-Revision-Date: 2026-12-01 11:28+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavianlatin\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
 "%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Language: sr@ijekavianlatin\n"
+"X-Language: sr\n"
 "X-Qt-Contexts: true\n"
 "X-Accelerator-Marker: &\n"
 "X-Text-Markup: qtrich\n"
@@ -29,7 +39,7 @@ msgstr "Ime"
 #: PIM_handler.cpp:61
 msgctxt "PIM_Handler|"
 msgid "E-mail"
-msgstr "E-adresu"
+msgstr "E‑adresu"
 
 #: PIM_handler.cpp:62
 msgctxt "PIM_Handler|"
@@ -124,7 +134,7 @@ msgstr "Prezime:"
 #: PIM_settings.ui:102
 msgctxt "PIM_Settings|"
 msgid "E-mail:"
-msgstr "E-adresa:"
+msgstr "E‑adresa:"
 
 #: PIM_settings.ui:115
 msgctxt "PIM_Settings|"
@@ -182,15 +192,10 @@ msgid "Custom 3:"
 msgstr "Posebno 3:"
 
 #: PIM_settings.ui:260
-#, fuzzy
-#| msgctxt "PIM_Settings|"
-#| msgid ""
-#| "<b>Note:</b> Press Ctrl+ENTER to autofill form fields for which QupZilla "
-#| "finds personal entries."
 msgctxt "PIM_Settings|"
 msgid ""
 "<b>Note:</b> Press Ctrl+ENTER to autofill form fields for which Falkon finds "
 "personal entries."
 msgstr ""
-"<b>Napomena:</b> Pritisnite Ctrl+ENTER da biste automatski popunili polja za "
-"koja Kapzila pronađe lične podatke."
+"<b>Napomena:</b> Pritisnite Ctrl+Enter da biste automatski popunili polja "
+"formulara za koja Falkon nađe lične podatke."
