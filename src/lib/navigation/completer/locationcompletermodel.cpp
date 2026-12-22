@@ -148,6 +148,10 @@ void LocationCompleterModel::setTabPosition(QStandardItem* item) const
     }
 
     const QUrl url = item->data(UrlRole).toUrl();
+    if (!url.isValid()) {
+        return;
+    }
+
     const QList<BrowserWindow*> windows = mApp->windows();
 
     for (BrowserWindow* window : windows) {
