@@ -57,7 +57,12 @@ void OpenSearchEngineTest::parseSuggestionsNoUrlsTest()
 
 void OpenSearchEngineTest::parseSuggestionsInvalidTest()
 {
-    QByteArray responses[] = {"invalid", R"json({"a":["x"]})json"};
+    QByteArray responses[] = {
+        "invalid",
+        R"json({"a":["x"]})json",
+        R"json(["Example"])json",
+        R"json(["Example", "Not an array"])json"
+    };
 
     for (const auto &response : responses) {
         const auto suggestions = OpenSearchEngine::parseSuggestions(response);

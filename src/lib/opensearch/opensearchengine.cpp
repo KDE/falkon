@@ -45,8 +45,10 @@
 #include <qregularexpression.h>
 #include <qstringlist.h>
 
-#include <QUrlQuery>
+#include <QJsonArray>
 #include <QJsonDocument>
+#include <QJsonValue>
+#include <QUrlQuery>
 
 
 /*!
@@ -648,34 +650,33 @@ OpenSearchEngine::Suggestions OpenSearchEngine::parseSuggestions(const QByteArra
     OpenSearchEngine::Suggestions suggestions;
 
     QJsonParseError err;
-    QJsonDocument json = QJsonDocument::fromJson(response, &err);
-    const QVariant res = json.toVariant();
+    const QJsonDocument json = QJsonDocument::fromJson(response, &err);
 
-    if (err.error != QJsonParseError::NoError || res.typeId() != QMetaType::QVariantList)
+    if (err.error != QJsonParseError::NoError || !json.isArray())
         return suggestions;
 
-    const QVariantList list = res.toList();
+    const QJsonArray array = json.array();
 
-    if (list.size() < 2)
+    if (array.size() < 2 || !array.at(1).isArray())
         return suggestions;
 
-    const QVariantList completionsVariants = list.at(1).toList();
-    for (int i = 0; i < completionsVariants.size(); i++) {
-        const QString completion = completionsVariants.at(i).toString();
+    const QJsonArray completions = array.at(1).toArray();
+    for (const QJsonValue &value : completions) {
+        const QString completion = value.toString();
         suggestions.completions.append(completion);
     }
 
-    if (list.size() < 4)
+    if (array.size() < 4 || !array.at(3).isArray())
         return suggestions;
 
-    const QVariantList urlVariants = list.at(3).toList();
+    const QJsonArray urls = array.at(3).toArray();
 
-    if (completionsVariants.size() != urlVariants.size())
+    if (completions.size() != urls.size())
         return suggestions;
 
-    for (int i = 0; i < urlVariants.size(); i++) {
-        QUrl url = urlVariants.at(i).toUrl();
-        if (!url.isValid() || url.scheme().isEmpty()) {
+    for (const QJsonValue &value : urls) {
+        QUrl url(value.toString());
+        if (!url.isValid() || url.isEmpty() || url.scheme().isEmpty()) {
             url = QUrl();
         }
         suggestions.urls.append(url);
