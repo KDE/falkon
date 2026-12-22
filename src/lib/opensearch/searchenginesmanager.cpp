@@ -183,7 +183,7 @@ void SearchEnginesManager::restoreDefaults()
     google.icon = QIcon(QSL(":icons/sites/google.png"));
     google.url = QSL("https://www.google.com/search?client=falkon&q=%s");
     google.shortcut = QSL("g");
-    google.suggestionsUrl = QSL("https://suggestqueries.google.com/complete/search?output=firefox&q=%s");
+    google.suggestionsUrl = QSL("https://suggestqueries.google.com/complete/search?client=firefox&q=%s");
 
     addEngine(duck);
     addEngine(sp);
