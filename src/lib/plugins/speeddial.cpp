@@ -220,7 +220,8 @@ QString SpeedDial::initialScript()
         QString imgSource = m_thumbnailsDir + QString::fromLatin1(QCryptographicHash::hash(page.url.toUtf8(), QCryptographicHash::Md4).toHex()) + QSL(".png");
 
         if (!QFile(imgSource).exists()) {
-            imgSource = QSL("qrc:html/loading.gif");
+            const QString imgData = QString::fromLatin1(QzTools::readAllFileByteContents(QSL(":html/loading.gif")).toBase64());
+            imgSource = imgData.isEmpty() ? QUrl().toString() : QUrl(QSL("data:image/gif;base64,") + imgData).toString();
 
             if (!page.isValid()) {
                 imgSource.clear();

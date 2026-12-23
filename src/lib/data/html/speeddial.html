@@ -5,12 +5,12 @@
 <style type="text/css" media="screen">
 @media (prefers-color-scheme: light) {
     html {
-        background: url("%IMG_BACKGROUND%") no-repeat center center, url("qrc:html/sd_light_bg.svg");
+        background: url("%IMG_BACKGROUND%") no-repeat center center, url("%IMG_BACKGROUND_LIGHT%");
     }
 }
 @media (prefers-color-scheme: dark) {
     html {
-        background: url("%IMG_BACKGROUND%") no-repeat center center, url("qrc:html/sd_dark_bg.svg");
+        background: url("%IMG_BACKGROUND%") no-repeat center center, url("%IMG_BACKGROUND_DARK%");
     }
 }
 html {
@@ -54,7 +54,7 @@ body * {
 
 .add {
     %RIGHT_STR%: 6px;
-    background: url(qrc:html/plus.svg);
+    background: url("%IMG_PLUS%");
     height: 32px;
     outline: none;
     position: fixed;
@@ -64,7 +64,7 @@ body * {
 
 .sett {
     %RIGHT_STR%: 6px;
-    background: url(qrc:html/configure.svg);
+    background: url("%IMG_SETTINGS%");
     height: 32px;
     outline: none;
     position: fixed;
@@ -155,31 +155,31 @@ span.edit, span.close, span.reload {
 span.edit {
     %LEFT_STR%: 1px;
     bottom: 1px;
-    background: url(qrc:html/edit.svg);
+    background: url("%IMG_EDIT%");
 }
 
 span.close {
     %RIGHT_STR%: 1px;
     bottom: 1px;
-    background: url(qrc:html/close.svg);
+    background: url("%IMG_CLOSE%");
 }
 
 span.reload {
     %RIGHT_STR%: 1px;
     top: 1px;
-    background: url(qrc:html/reload.svg);
+    background: url("%IMG_RELOAD%");
 }
 
 span.edit:hover {
-    background: url(qrc:html/edit_active.svg);
+    background: url("%IMG_EDIT_ACTIVE%");
 }
 
 span.reload:hover {
-    background: url(qrc:html/reload_active.svg);
+    background: url("%IMG_RELOAD_ACTIVE%");
 }
 
 span.close:hover {
-    background: url(qrc:html/close_active.svg)
+    background: url("%IMG_CLOSE_ACTIVE%");
 }
 
 div.entry:hover .edit, div.entry:hover .close, div.entry:hover .reload {
