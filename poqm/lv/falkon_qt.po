@@ -4,11 +4,12 @@
 # SPDX-FileCopyrightText: 2017, 2025-2026 Toms Trasūns <ttomst@gmail.com>
 # Māris Nartišs <maris.kde@gmail.com>, 2024.
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-11-12 14:22+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:23+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -28,7 +29,7 @@ msgstr "A&tsaukt"
 #: lib/3rdparty/lineedit.cpp:107
 msgctxt "LineEdit|"
 msgid "&Redo"
-msgstr "Atatsa&ukt"
+msgstr "Atkā&rtot"
 
 #: lib/3rdparty/lineedit.cpp:112
 msgctxt "LineEdit|"
@@ -189,7 +190,7 @@ msgstr "Izslēgt vietnē „%1“"
 #: lib/adblock/adblockicon.cpp:165
 msgctxt "AdBlockIcon|"
 msgid "Disable only on this page"
-msgstr "Izslēgts tikai šajā lapā"
+msgstr "Izslēgt tikai šajā lapā"
 
 #: lib/adblock/adblockmanager.cpp:186
 #, qt-format
@@ -370,8 +371,8 @@ msgid ""
 "Falkon is not currently your default browser. Would you like to make it your "
 "default browser?"
 msgstr ""
-"„Falkon“ nav jūsu noklusētā pārlūkprogramma. Vai vēlaties, lai tā būtu "
-"noklusētā pārlūkprogramma?"
+"„Falkon“ pašlaik nav jūsu noklusējuma pārlūkprogramma. Vai vēlaties, lai tā "
+"būtu noklusējuma pārlūkprogramma?"
 
 #: lib/app/mainapplication.cpp:1204
 msgctxt "MainApplication|"
@@ -381,7 +382,7 @@ msgstr "Vienmēr veikt šo pārbaudi, ieslēdzot „Falkon“."
 #: lib/app/mainapplication.cpp:1206
 msgctxt "MainApplication|"
 msgid "Default Browser"
-msgstr "Noklusētā pārlūkprogramma"
+msgstr "Noklusējuma pārlūkprogramma"
 
 #: lib/app/mainapplication.cpp:1341
 msgctxt "MainApplication|"
@@ -390,9 +391,9 @@ msgid ""
 "version 3 or (at your option) any later version. It is based on QtWebEngine "
 "and Qt Framework."
 msgstr ""
-"„Falkot“ ir jauna un ļoti ātra „Qt“ interneta pārlūkprogramma. Falkon“ ir "
-"licencēta ar GPL 3. versiju vai (pēc jūsu vēlēšanās) jebkuru vēlāku versiju. "
-"Tās pamatā ir „QtWebEngine“ un „Qt“ satvars."
+"„Falkon“ ir jauna un ļoti ātra „Qt“ tīmekļa pārlūkprogramma. „Falkon“ ir "
+"licencēta ar GPL 3. versiju vai (pēc jūsu izvēles) jebkuru vēlāku versiju. "
+"Tās pamatā ir „QtWebEngine“ un Qt ietvars."
 
 #: lib/app/mainmenu.cpp:84 lib/app/mainmenu.cpp:502
 msgctxt "MainMenu|"
@@ -452,7 +453,7 @@ msgstr "Aizvērt logu"
 #: lib/app/mainmenu.cpp:505
 msgctxt "MainMenu|"
 msgid "Session Manager"
-msgstr "Sesijas pārvaldnieks"
+msgstr "Sesiju pārvaldnieks"
 
 #: lib/app/mainmenu.cpp:512
 msgctxt "MainMenu|"
@@ -482,7 +483,7 @@ msgstr "A&tsaukt"
 #: lib/app/mainmenu.cpp:524
 msgctxt "MainMenu|"
 msgid "&Redo"
-msgstr "Atatsa&ukt"
+msgstr "Atkā&rtot"
 
 #: lib/app/mainmenu.cpp:527
 msgctxt "MainMenu|"
@@ -502,7 +503,7 @@ msgstr "Ie&līmēt"
 #: lib/app/mainmenu.cpp:534
 msgctxt "MainMenu|"
 msgid "Select &All"
-msgstr "Iezīmēt vis&u"
+msgstr "Atlasīt vis&u"
 
 #: lib/app/mainmenu.cpp:536
 msgctxt "MainMenu|"
@@ -582,7 +583,7 @@ msgstr "&Meklēšana internetā"
 #: lib/app/mainmenu.cpp:577
 msgctxt "MainMenu|"
 msgid "Site &Info"
-msgstr "Vietnes informācija"
+msgstr "Viet&nes informācija"
 
 #: lib/app/mainmenu.cpp:580
 msgctxt "MainMenu|"
@@ -607,7 +608,7 @@ msgstr "Notīrīt neseno &vēsturi"
 #: lib/app/mainmenu.cpp:588
 msgctxt "MainMenu|"
 msgid "&Extensions"
-msgstr "Paplašinājumi"
+msgstr "Paplaši&nājumi"
 
 #: lib/app/mainmenu.cpp:594
 msgctxt "MainMenu|"
@@ -654,7 +655,7 @@ msgstr "lapā %1"
 #, qt-format
 msgctxt "AutoFillNotification|"
 msgid "for <b>%1</b>"
-msgstr "priekš <b>%1</b>"
+msgstr "lietotājam <b>%1</b>"
 
 #: lib/autofill/autofillnotification.cpp:47
 #, qt-format
@@ -704,7 +705,7 @@ msgstr "Datubāze (šifrēta)"
 #: lib/autofill/passwordbackends/databaseencryptedpasswordbackend.cpp:644
 msgctxt "MasterPasswordDialog|"
 msgid "Warning!"
-msgstr "Uzmanību!"
+msgstr "Brīdinājums!"
 
 #: lib/autofill/passwordbackends/databaseencryptedpasswordbackend.cpp:547
 msgctxt "MasterPasswordDialog|"
@@ -719,7 +720,7 @@ msgstr "Jaunā parole nesakrīt ar apstiprinājuma paroli!"
 #: lib/autofill/passwordbackends/databaseencryptedpasswordbackend.cpp:579
 msgctxt "AutoFill|"
 msgid "Warning!"
-msgstr "Uzmanību!"
+msgstr "Brīdinājums!"
 
 #: lib/autofill/passwordbackends/databaseencryptedpasswordbackend.cpp:580
 msgctxt "AutoFill|"
@@ -727,8 +728,8 @@ msgid ""
 "This backend needs a master password to be set! Falkon just switches to its "
 "default backend"
 msgstr ""
-"Šai aizmugursistēmai nepieciešama galvenā parole! „Falkon“ pārslēdzas uz tās "
-"noklusēto aizmugursistēmu"
+"Šai aizmugursistēmai jāiestata galvenā parole! „Falkon“ pārslēdzas uz savu "
+"noklusējuma aizmugursistēmu"
 
 #: lib/autofill/passwordbackends/databaseencryptedpasswordbackend.cpp:601
 msgctxt "MasterPasswordDialog|"
@@ -786,8 +787,8 @@ msgid ""
 "This option clears the master password and moves all encrypted data to the "
 "\"DataBase (Plain Text)\" backend, and switches to it."
 msgstr ""
-"Šī iespēja dzēš galveno paroli un visus šifrētos datus pārvieto uz „Datu "
-"bāze (vienkāršs teksts)“ aizmugursistēmu, kā arī pārslēdzas uz to."
+"Šī iespēja dzēš galveno paroli un visus šifrētos datus pārvieto uz „Datubāze "
+"(atklāts teksts)“ aizmugursistēmu, kā arī pārslēdzas uz to."
 
 #: lib/autofill/passwordbackends/masterpassworddialog.ui:64
 msgctxt "MasterPasswordDialog|"
@@ -795,8 +796,8 @@ msgid ""
 "The Master Password is used to protect site passwords and form data. If you "
 "set a Master Password you will be asked to enter it once per session."
 msgstr ""
-"Galvenā parole tiek izmantota, lai aizsargātu vietņu paroles un formu datus. "
-"Ja iestatāt galveno paroli, tā būs jāievada vienu reizi katrā sesijā."
+"Galvenā parole tiek izmantota, lai aizsargātu vietņu paroles un veidlapu "
+"datus. Ja iestatāt galveno paroli, tā būs jāievada vienu reizi katrā sesijā."
 
 #: lib/autofill/passwordbackends/masterpassworddialog.ui:76
 msgctxt "MasterPasswordDialog|"
@@ -818,7 +819,7 @@ msgctxt "MasterPasswordDialog|"
 msgid ""
 "<b>Note:</b> The Master Password is not resettable. Do not forget it, please."
 msgstr ""
-"<b>Ievērībai:</b> galvenā parole nav atgūstama no jauna. Neaizmirstiet to."
+"<b>Ievērībai:</b> galveno paroli nevar atiestatīt. Lūdzu, neaizmirstiet to."
 
 #: lib/bookmarks/bookmarks.cpp:208
 msgctxt "Bookmarks|"
@@ -903,7 +904,7 @@ msgstr "Izvēlieties datni..."
 #: lib/bookmarks/bookmarksexport/htmlexporter.cpp:47
 msgctxt "BookmarksExporter|"
 msgid "Cannot open file for writing!"
-msgstr "Nevar atvērt datni lasīšanai!"
+msgstr "Nevar atvērt datni rakstīšanai!"
 
 #: lib/bookmarks/bookmarksicon.cpp:37 lib/bookmarks/bookmarksicon.cpp:108
 msgctxt "BookmarksIcon|"
@@ -1020,7 +1021,7 @@ msgstr ""
 #: lib/bookmarks/bookmarksimport/firefoximporter.cpp:70
 msgctxt "BookmarksImportDialog|"
 msgid "File does not exist."
-msgstr "Datne neeksistē."
+msgstr "Datne nepastāv."
 
 #: lib/bookmarks/bookmarksimport/firefoximporter.cpp:77
 msgctxt "BookmarksImportDialog|"
@@ -1053,7 +1054,7 @@ msgstr ""
 #: lib/bookmarks/bookmarksimport/ieimporter.cpp:52
 msgctxt "BookmarksImporter|"
 msgid "Directory does not exist."
-msgstr "Mape neeksistē."
+msgstr "Mape nepastāv."
 
 #: lib/bookmarks/bookmarksimport/operaimporter.cpp:33
 msgctxt "BookmarksImporter|"
@@ -1159,7 +1160,7 @@ msgstr "&Grāmatzīmes"
 #: lib/bookmarks/bookmarksmenu.cpp:174
 msgctxt "BookmarksMenu|"
 msgid "Bookmark &This Page"
-msgstr "&Pievienot grāmatzīmēm šobrīd atvērto lapu"
+msgstr "Pievienot grāmatzīmēm &šo lapu"
 
 #: lib/bookmarks/bookmarksmenu.cpp:175
 msgctxt "BookmarksMenu|"
@@ -1301,12 +1302,12 @@ msgstr "Atjaunināt grāmatzīmi"
 #: lib/bookmarks/bookmarkswidget.cpp:112 lib/bookmarks/bookmarkswidget.ui:33
 msgctxt "BookmarksWidget|"
 msgid "Add to Speed Dial"
-msgstr "Pievienot ātrajam zvanam"
+msgstr "Pievienot ātrās piekļuves lapai"
 
 #: lib/bookmarks/bookmarkswidget.cpp:116
 msgctxt "BookmarksWidget|"
 msgid "Remove from Speed Dial"
-msgstr "Izņemt no ātrā zvana"
+msgstr "Izņemt no ātrās piekļuves lapas"
 
 #: lib/bookmarks/bookmarkswidget.cpp:121
 msgctxt "BookmarksWidget|"
@@ -1331,7 +1332,7 @@ msgstr "Apstiprinājums"
 #: lib/cookies/cookiemanager.cpp:134
 msgctxt "CookieManager|"
 msgid "Are you sure you want to delete all cookies on your computer?"
-msgstr "Vai vēlaties dzēst visas datorā esošās sīkdatnes?"
+msgstr "Vai tiešām vēlaties dzēst visas datorā esošās sīkdatnes?"
 
 #: lib/cookies/cookiemanager.cpp:179 lib/cookies/cookiemanager.cpp:180
 #: lib/cookies/cookiemanager.cpp:181 lib/cookies/cookiemanager.cpp:182
@@ -1341,7 +1342,7 @@ msgstr "Vai vēlaties dzēst visas datorā esošās sīkdatnes?"
 #: lib/cookies/cookiemanager.ui:194 lib/cookies/cookiemanager.ui:204
 msgctxt "CookieManager|"
 msgid "<cookie not selected>"
-msgstr "<sīkdatne nav izvēlēta>"
+msgstr "<sīkdatne nav atlasīta>"
 
 #: lib/cookies/cookiemanager.cpp:186 lib/cookies/cookiemanager.cpp:196
 #: lib/cookies/cookiemanager.ui:245
@@ -1396,7 +1397,8 @@ msgstr "Jau ir melnajā sarakstā!"
 #, qt-format
 msgctxt "CookieManager|"
 msgid "The server \"%1\" is already in blacklist, please remove it first."
-msgstr "Serveris „%1“ jau atrodas melnajā sarakstā. Vispirms izņemiet no tā."
+msgstr ""
+"Serveris „%1“ jau atrodas melnajā sarakstā. Vispirms izņemiet to no tā."
 
 #: lib/cookies/cookiemanager.cpp:245
 msgctxt "CookieManager|"
@@ -1412,7 +1414,8 @@ msgstr "Jau atrodas baltajā sarakstā!"
 #, qt-format
 msgctxt "CookieManager|"
 msgid "The server \"%1\" is already in whitelist, please remove it first."
-msgstr "Serveris „%1“ jau atrodas baltajā sarakstā. Vispirms izņemies no tā!"
+msgstr ""
+"Serveris „%1“ jau atrodas baltajā sarakstā. Vispirms izņemiet to no tā."
 
 #: lib/cookies/cookiemanager.ui:14
 msgctxt "CookieManager|"
@@ -1477,7 +1480,7 @@ msgstr "Dzēst visas sīkdatnes"
 #: lib/cookies/cookiemanager.ui:269
 msgctxt "CookieManager|"
 msgid "Cookie Filtering"
-msgstr "Sīkdatņu filtrs"
+msgstr "Sīkdatņu filtrēšana"
 
 #: lib/cookies/cookiemanager.ui:275
 msgctxt "CookieManager|"
@@ -1490,8 +1493,8 @@ msgid ""
 "Cookies from these servers will ALWAYS be accepted (even if you have "
 "disabled saving cookies)"
 msgstr ""
-"Sīkdatnes no šiem serveriem tiks pieņemtas VIENMĒR (pat tad, ja Jūs "
-"atspējosiet sīkdatņu saglabāšanu)"
+"Sīkdatnes no šiem serveriem tiks pieņemtas VIENMĒR (pat tad, ja esat "
+"izslēguši sīkdatņu saglabāšanu)"
 
 #: lib/cookies/cookiemanager.ui:307 lib/cookies/cookiemanager.ui:361
 msgctxt "CookieManager|"
@@ -1531,7 +1534,7 @@ msgstr "<b>Sīkdatņu iestatījumi</b>"
 #: lib/cookies/cookiemanager.ui:421
 msgctxt "CookieManager|"
 msgid "Allow storing of cookies"
-msgstr "Ļaut uzglabāt sīkdatnes"
+msgstr "Atļaut saglabāt sīkdatnes"
 
 #: lib/cookies/cookiemanager.ui:428
 msgctxt "CookieManager|"
@@ -1752,7 +1755,7 @@ msgstr "Saglabāt lapu kā..."
 #: lib/downloads/downloadmanager.cpp:382
 msgctxt "DownloadManager|"
 msgid "Falkon: Download Finished"
-msgstr "Falkon: lejupielādē ir pabeigta"
+msgstr "„Falkon“: lejupielāde ir pabeigta"
 
 #: lib/downloads/downloadmanager.cpp:382
 msgctxt "DownloadManager|"
@@ -1762,7 +1765,7 @@ msgstr "Visas datnes ir lejupielādētas."
 #: lib/downloads/downloadmanager.cpp:426
 msgctxt "DownloadManager|"
 msgid "Warning"
-msgstr "Uzmanību"
+msgstr "Brīdinājums"
 
 #: lib/downloads/downloadmanager.cpp:427
 msgctxt "DownloadManager|"
@@ -1774,7 +1777,7 @@ msgstr ""
 #: lib/downloads/downloadmanager.ui:69
 msgctxt "DownloadManager|"
 msgid "Clear"
-msgstr "Attīrīt"
+msgstr "Notīrīt"
 
 #: lib/downloads/downloadoptionsdialog.cpp:49
 #, qt-format
@@ -1785,7 +1788,7 @@ msgstr "Atver %1"
 #: lib/downloads/downloadoptionsdialog.cpp:112
 msgctxt "DownloadOptionsDialog|"
 msgid "Download link copied."
-msgstr "Lejupielādes adrese nokopēta."
+msgstr "Lejupielādes saite ir nokopēta."
 
 #: lib/downloads/downloadoptionsdialog.ui:25
 msgctxt "DownloadOptionsDialog|"
@@ -1820,7 +1823,7 @@ msgstr "no:"
 #: lib/downloads/downloadoptionsdialog.ui:241
 msgctxt "DownloadOptionsDialog|"
 msgid "Copy download link"
-msgstr "Kopēt lejupielādes adresi"
+msgstr "Kopēt lejupielādes saiti"
 
 #: lib/downloads/downloadoptionsdialog.ui:256
 msgctxt "DownloadOptionsDialog|"
@@ -1966,7 +1969,7 @@ msgstr "Atjaunot visas aizvērtās cilnes"
 #: lib/history/historymenu.cpp:173 lib/history/historymenu.cpp:201
 msgctxt "HistoryMenu|"
 msgid "Clear list"
-msgstr "Attīrīt sarakstu"
+msgstr "Notīrīt sarakstu"
 
 #: lib/history/historymenu.cpp:200
 msgctxt "HistoryMenu|"
@@ -1986,12 +1989,12 @@ msgstr "&Atpakaļ"
 #: lib/history/historymenu.cpp:257
 msgctxt "HistoryMenu|"
 msgid "&Forward"
-msgstr "&Tālāk"
+msgstr "Uz &priekšu"
 
 #: lib/history/historymenu.cpp:260
 msgctxt "HistoryMenu|"
 msgid "&Home"
-msgstr "s&Mājas"
+msgstr "&Mājas"
 
 #: lib/history/historymenu.cpp:263
 msgctxt "HistoryMenu|"
@@ -2068,12 +2071,12 @@ msgstr "Pārslēgties uz cilni"
 #: lib/navigation/completer/locationcompleterview.cpp:73
 msgctxt "LocationCompleterView|"
 msgid "Manage Search Engines"
-msgstr "Pārvaldīt meklēšanas dziņus"
+msgstr "Pārvaldīt meklētājus"
 
 #: lib/navigation/completer/locationcompleterview.cpp:78
 msgctxt "LocationCompleterView|"
 msgid "Search with:"
-msgstr "Meklēta ar:"
+msgstr "Meklēt ar:"
 
 #: lib/navigation/locationbar.cpp:96
 msgctxt "LocationBar|"
@@ -2104,7 +2107,7 @@ msgstr "Atpakaļ"
 #: lib/navigation/navigationbar.cpp:88
 msgctxt "NavigationBar|"
 msgid "Forward"
-msgstr "Tālāk"
+msgstr "Uz priekšu"
 
 #: lib/navigation/navigationbar.cpp:108
 msgctxt "NavigationBar|"
@@ -2134,7 +2137,7 @@ msgstr "Iziet no pilnekrāna"
 #: lib/navigation/navigationbar.cpp:192
 msgctxt "NavigationBar|"
 msgid "Back and Forward buttons"
-msgstr "„Atpakaļ“ un „Tālāk“ poga"
+msgstr "„Atpakaļ“ un „Uz priekšu“ pogas"
 
 #: lib/navigation/navigationbar.cpp:193
 msgctxt "NavigationBar|"
@@ -2149,7 +2152,7 @@ msgstr "Mājas poga"
 #: lib/navigation/navigationbar.cpp:195
 msgctxt "NavigationBar|"
 msgid "Add tab button"
-msgstr "Pievienot cilnes pogu"
+msgstr "Cilnes pievienošanas poga"
 
 #: lib/navigation/navigationbar.cpp:196
 msgctxt "NavigationBar|"
@@ -2349,7 +2352,7 @@ msgstr "Sertifikāts satur kļūdas."
 msgctxt "NetworkManager|"
 msgid ""
 "The certificate has no mechanism for determining if it has been revoked."
-msgstr "Sertifikātam nav mehānismu, lai noteiktu, vai tas nav atsaukts."
+msgstr "Sertifikātam nav mehānisma, lai noteiktu, vai tas ir atsaukts."
 
 #: lib/network/networkmanager.cpp:357
 msgctxt "NetworkManager|"
@@ -2374,7 +2377,7 @@ msgstr "Sertifikāts ir parakstīts, izmantojot vāju paraksta algoritmu."
 #: lib/network/networkmanager.cpp:365
 msgctxt "NetworkManager|"
 msgid "The host name specified in the certificate is not unique."
-msgstr "Sertifikātā norādītais resursdators nav unikāls."
+msgstr "Sertifikātā norādītais resursdatora nosaukums nav unikāls."
 
 #: lib/network/networkmanager.cpp:367
 msgctxt "NetworkManager|"
@@ -2409,7 +2412,7 @@ msgid ""
 "The certificate is known to be used for interception by an entity other the "
 "device owner."
 msgstr ""
-"Ir zināms, ka šo sertifikātu pārtveršanai izmanto puse, kas nav ierīces "
+"Ir zināms, ka šo sertifikātu pārtveršanai izmanto kāda puse, kas nav ierīces "
 "īpašnieks."
 
 #: lib/network/networkmanager.cpp:377
@@ -2479,7 +2482,7 @@ msgstr "Galvenais izstrādātājs"
 #: lib/network/schemehandlers/falkonschemehandler.cpp:224
 msgctxt "FalkonSchemeReply|"
 msgid "Speed Dial"
-msgstr "Ātrais zvans"
+msgstr "Ātrās piekļuves lapa"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:225
 msgctxt "FalkonSchemeReply|"
@@ -2504,12 +2507,12 @@ msgstr "Pārlādēt"
 #: lib/network/schemehandlers/falkonschemehandler.cpp:229
 msgctxt "FalkonSchemeReply|"
 msgid "Are you sure you want to remove this speed dial?"
-msgstr "Vai tiešām vēlaties noņemt ātro zvanu?"
+msgstr "Vai tiešām vēlaties noņemt šo ātrās piekļuves lapas ierakstu?"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:230
 msgctxt "FalkonSchemeReply|"
 msgid "Are you sure you want to reload all speed dials?"
-msgstr "Vai tiešām vēlaties pārlādēt visus ātros zvanus?"
+msgstr "Vai tiešām vēlaties pārlādēt visus ātrās piekļuves lapas ierakstus?"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:231
 msgctxt "FalkonSchemeReply|"
@@ -2519,7 +2522,7 @@ msgstr "Ielādēt nosaukumu no lapas"
 #: lib/network/schemehandlers/falkonschemehandler.cpp:232
 msgctxt "FalkonSchemeReply|"
 msgid "SpeedDial requires enabled JavaScript."
-msgstr "Ātrā zvana darbībai ir jāieslēdz „JavaScript“."
+msgstr "Ātrās piekļuves lapas darbībai jāieslēdz „JavaScript“."
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:233
 msgctxt "FalkonSchemeReply|"
@@ -2534,7 +2537,7 @@ msgstr "Nosaukums"
 #: lib/network/schemehandlers/falkonschemehandler.cpp:235
 msgctxt "FalkonSchemeReply|"
 msgid "Apply"
-msgstr "Pielietot"
+msgstr "Lietot"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:236
 msgctxt "FalkonSchemeReply|"
@@ -2549,7 +2552,7 @@ msgstr "Jauna lapa"
 #: lib/network/schemehandlers/falkonschemehandler.cpp:238
 msgctxt "FalkonSchemeReply|"
 msgid "Speed Dial settings"
-msgstr "Ātrā zvana iestatījumi"
+msgstr "Ātrās piekļuves lapas iestatījumi"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:239
 msgctxt "FalkonSchemeReply|"
@@ -2584,7 +2587,7 @@ msgstr "Aizpildīt augstumu"
 #: lib/network/schemehandlers/falkonschemehandler.cpp:245
 msgctxt "FalkonSchemeReply|"
 msgid "Use custom wallpaper"
-msgstr "Izmantot pielāgotu ekrāntapeti"
+msgstr "Izmantot pielāgotu fona attēlu"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:246
 msgctxt "FalkonSchemeReply|"
@@ -2604,12 +2607,12 @@ msgstr "Mainīt lapu izmēru:"
 #: lib/network/schemehandlers/falkonschemehandler.cpp:249
 msgctxt "FalkonSchemeReply|"
 msgid "Center speed dials"
-msgstr "Centrēt ātros zvanus"
+msgstr "Centrēt ātrās piekļuves lapas ierakstus"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:250
 msgctxt "FalkonSchemeReply|"
 msgid "Lock the position of SpeedDial entries."
-msgstr "Slēgt ātrā zvana ierakstu novietojumu"
+msgstr "Fiksēt ātrās piekļuves lapas ierakstu novietojumu."
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:276
 msgctxt "FalkonSchemeReply|"
@@ -2632,13 +2635,12 @@ msgstr ""
 msgctxt "FalkonSchemeReply|"
 msgid "Try removing one or more tabs that you think cause troubles"
 msgstr ""
-"Mēģiniet izslēgt vienu vai vairākas cilnes, kas varētu būt radījušas "
-"problēmas"
+"Mēģiniet noņemt vienu vai vairākas cilnes, kas, jūsuprāt, rada problēmas"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:280
 msgctxt "FalkonSchemeReply|"
 msgid "Or you can start completely new session"
-msgstr "Vai arī sākat pilnīgi jaunu sesiju"
+msgstr "Vai arī sāciet pilnīgi jaunu sesiju"
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:281
 msgctxt "FalkonSchemeReply|"
@@ -2663,7 +2665,7 @@ msgstr "Atjaunot"
 #: lib/network/schemehandlers/falkonschemehandler.cpp:285
 msgctxt "FalkonSchemeReply|"
 msgid "Requires enabled JavaScript."
-msgstr "Nepieciešamas „JavaScript“."
+msgstr "Nepieciešams ieslēgts „JavaScript“."
 
 #: lib/network/schemehandlers/falkonschemehandler.cpp:301
 #: lib/network/schemehandlers/falkonschemehandler.cpp:302
@@ -2855,7 +2857,7 @@ msgstr "POST dati:"
 #: lib/opensearch/editsearchengine.ui:54
 msgctxt "EditSearchEngine|"
 msgid "Suggestions URL:"
-msgstr "Ieteiktie URL:"
+msgstr "Ieteikumu URL:"
 
 #: lib/opensearch/editsearchengine.ui:64
 msgctxt "EditSearchEngine|"
@@ -2875,14 +2877,12 @@ msgstr "Mainīt..."
 #: lib/opensearch/editsearchengine.ui:126
 msgctxt "EditSearchEngine|"
 msgid "<b>Note: </b>%s in URLs and post data represent searched string"
-msgstr ""
-"<b>Ievērībai: </b> „%s“ URL adresē vai POST datos norāda uz meklēto simbolu "
-"virkni"
+msgstr "<b>Ievērībai:</b> „%s“ URL adresēs un POST datos apzīmē meklēto virkni"
 
 #: lib/opensearch/opensearchreader.cpp:105
 msgctxt "QObject|"
 msgid "The file is not an OpenSearch 1.1 file."
-msgstr "Šī datne nav „OpenSearch 1.1“  datne."
+msgstr "Šī datne nav „OpenSearch 1.1“ datne."
 
 #: lib/opensearch/searchenginesdialog.cpp:52
 #: lib/opensearch/searchenginesmanager.cpp:314
@@ -2902,8 +2902,8 @@ msgid ""
 "You can't remove the default search engine.<br>Set a different engine as "
 "default before removing %1."
 msgstr ""
-"Nevar noņemt noklusēto meklētāju.<br>Iestatiet citu servisu kā noklusēto, "
-"pirms noņemat „%1“."
+"Nevar noņemt noklusējuma meklētāju.<br>Pirms „%1“ noņemšanas iestatiet citu "
+"meklētāju kā noklusējuma."
 
 #: lib/opensearch/searchenginesdialog.cpp:108
 msgctxt "SearchEnginesDialog|"
@@ -3077,7 +3077,7 @@ msgstr "Rediģēt sīkdatnes"
 #: lib/other/clearprivatedata.ui:38
 msgctxt "ClearPrivateData|"
 msgid "Earlier Today"
-msgstr "Šodiena"
+msgstr "Šodien agrāk"
 
 #: lib/other/clearprivatedata.ui:43
 msgctxt "ClearPrivateData|"
@@ -3097,7 +3097,7 @@ msgstr "Visa"
 #: lib/other/clearprivatedata.ui:61
 msgctxt "ClearPrivateData|"
 msgid "Visited pages history from:"
-msgstr "Apmeklētās lapas vēsture no:"
+msgstr "Apmeklēto lapu vēsture no:"
 
 #: lib/other/clearprivatedata.ui:71
 msgctxt "ClearPrivateData|"
@@ -3202,7 +3202,7 @@ msgstr "Noņemt"
 #: lib/other/registerqappassociation.cpp:111
 msgctxt "RegisterQAppAssociation|"
 msgid "Warning!"
-msgstr "Uzmanību!"
+msgstr "Brīdinājums!"
 
 #: lib/other/registerqappassociation.cpp:112
 msgctxt "RegisterQAppAssociation|"
@@ -3301,7 +3301,7 @@ msgstr "Vietnes informācija"
 #: lib/other/siteinfo.ui:47
 msgctxt "SiteInfo|"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: lib/other/siteinfo.ui:52
 msgctxt "SiteInfo|"
@@ -3331,7 +3331,7 @@ msgstr "Vietnes meta birkas:"
 #: lib/other/siteinfo.ui:154
 msgctxt "SiteInfo|"
 msgid "Tag"
-msgstr "Birkas"
+msgstr "Birka"
 
 #: lib/other/siteinfo.ui:159
 msgctxt "SiteInfo|"
@@ -3413,12 +3413,12 @@ msgstr "Savienojums ar šo vietni ir <b>nedrošs</b>."
 #, qt-format
 msgctxt "SiteInfoWidget|"
 msgid "This is your <b>%1</b> visit of this site."
-msgstr "Šo vietni apmeklējāt <b>%1</b> reizi(-es)."
+msgstr "Šo vietni apmeklējat <b>%1</b> reizi."
 
 #: lib/other/siteinfowidget.cpp:90
 msgctxt "SiteInfoWidget|"
 msgid "You have <b>never</b> visited this site before."
-msgstr "Jo vietni <b>nekad</b> iepriekš neapmeklējāt."
+msgstr "Šo vietni <b>nekad</b> iepriekš neesat apmeklējis."
 
 #: lib/other/siteinfowidget.cpp:97
 msgctxt "SiteInfoWidget|"
@@ -3500,7 +3500,7 @@ msgstr "Paslēpt peles rādītāju"
 #: lib/other/sitesettingsmanager.cpp:349
 msgctxt "SiteSettingsManager|"
 msgid "Screen capture"
-msgstr "Ieslēgt ekrāna ierakstīšanu"
+msgstr "Ekrāna ierakstīšana"
 
 #: lib/other/sitesettingsmanager.cpp:351
 msgctxt "SiteSettingsManager|"
@@ -3560,7 +3560,7 @@ msgstr "Automātiska video atskaņošana"
 #: lib/other/sitesettingsmanager.cpp:385
 msgctxt "SiteSettingsManager|"
 msgid "Allow reading from canvas"
-msgstr "Ļaut nolasīt no „canvas“ elementiem"
+msgstr "Atļaut nolasīt no „canvas“ elementiem"
 
 #: lib/other/sitesettingsmanager.cpp:389
 msgctxt "SiteSettingsManager|"
@@ -3645,7 +3645,7 @@ msgstr "Meklēt"
 #: lib/popupwindow/popupwindow.cpp:102
 msgctxt "PopupWindow|"
 msgid "View"
-msgstr "Skatīt"
+msgstr "Skats"
 
 #: lib/popupwindow/popupwindow.cpp:103
 msgctxt "PopupWindow|"
@@ -3811,7 +3811,7 @@ msgstr "Veiksmīgi importēta"
 #: lib/preferences/autofillmanager.cpp:336
 msgctxt "AutoFillManager|"
 msgid "Error while importing!"
-msgstr "Kļūda importējot!"
+msgstr "Kļūda, importējot!"
 
 #: lib/preferences/autofillmanager.cpp:347
 msgctxt "AutoFillManager|"
@@ -3903,7 +3903,7 @@ msgstr "Izņēmumi"
 #: lib/preferences/autoopenprotocolsdialog.cpp:78
 msgctxt "AutoOpenProtocolsDialog|"
 msgid "Add allowed scheme"
-msgstr "Pievienot atļaušanas shēmu"
+msgstr "Pievienot atļautu shēmu"
 
 #: lib/preferences/autoopenprotocolsdialog.cpp:78
 #: lib/preferences/autoopenprotocolsdialog.cpp:101
@@ -3914,7 +3914,7 @@ msgstr "Shēma:"
 #: lib/preferences/autoopenprotocolsdialog.cpp:101
 msgctxt "AutoOpenProtocolsDialog|"
 msgid "Add blocked scheme"
-msgstr "Pievienot bloķēšanas shēmu"
+msgstr "Pievienot bloķētu shēmu"
 
 #: lib/preferences/autoopenprotocolsdialog.ui:14
 msgctxt "AutoOpenProtocolsDialog|"
@@ -3990,7 +3990,7 @@ msgstr "Noņemt"
 #: lib/preferences/certificatemanager.ui:69
 msgctxt "CertificateManager|"
 msgid "Removing an entry requires a restart"
-msgstr "Ieraksta noņemšana pieprasa pārstartēšanu"
+msgstr "Ieraksta noņemšanai nepieciešama pārstartēšana"
 
 #: lib/preferences/jsoptions.ui:14
 msgctxt "JsOptions|"
@@ -4150,12 +4150,12 @@ msgstr "Kļūda!"
 #: lib/preferences/preferences.cpp:895
 msgctxt "Preferences|"
 msgid "This profile already exists!"
-msgstr "Šis profils jau eksistē!"
+msgstr "Šis profils jau pastāv!"
 
 #: lib/preferences/preferences.cpp:900
 msgctxt "Preferences|"
 msgid "Cannot create profile directory!"
-msgstr "Neizdodas izveidot mapi profilam!"
+msgstr "Neizdodas izveidot profila mapi!"
 
 #: lib/preferences/preferences.cpp:911
 msgctxt "Preferences|"
@@ -4185,7 +4185,7 @@ msgstr "Iestatījumi"
 #: lib/preferences/preferences.ui:67 lib/preferences/preferences.ui:2241
 msgctxt "Preferences|"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: lib/preferences/preferences.ui:72
 msgctxt "Preferences|"
@@ -4285,7 +4285,7 @@ msgstr "Atvērt mājaslapu"
 #: lib/preferences/preferences.ui:331 lib/preferences/preferences.ui:392
 msgctxt "Preferences|"
 msgid "Open speed dial"
-msgstr "Atvērt ātro zvanu"
+msgstr "Atvērt ātrās piekļuves lapu"
 
 #: lib/preferences/preferences.ui:336
 msgctxt "Preferences|"
@@ -4340,12 +4340,12 @@ msgstr "Aktīvais profils:"
 #: lib/preferences/preferences.ui:440
 msgctxt "Preferences|"
 msgid "Don't load tabs until selected"
-msgstr "Neielādēt cilnes pirms tās nav atlasītas"
+msgstr "Neielādēt cilnes, kamēr tās nav atlasītas"
 
 #: lib/preferences/preferences.ui:462
 msgctxt "Preferences|"
 msgid "Check to see if Falkon is the default browser on startup"
-msgstr "Ieslēdzot „Falkon“, pārbaudīt, vai tā ir noklusētā pārlūkprogramma"
+msgstr "Ieslēdzot „Falkon“, pārbaudīt, vai tā ir noklusējuma pārlūkprogramma"
 
 #: lib/preferences/preferences.ui:472
 msgctxt "Preferences|"
@@ -4360,7 +4360,7 @@ msgstr "Motīvi"
 #: lib/preferences/preferences.ui:524
 msgctxt "Preferences|"
 msgid "Advanced options"
-msgstr "Paplašināti iestatījumi"
+msgstr "Papildu opcijas"
 
 #: lib/preferences/preferences.ui:532
 msgctxt "Preferences|"
@@ -4428,7 +4428,7 @@ msgstr "Fona krāsa ielādētai lapai:"
 #: lib/preferences/preferences.ui:646
 msgctxt "Preferences|"
 msgid "Background color while loading:"
-msgstr "Fona krāsas ielādes laikā:"
+msgstr "Fona krāsa ielādes laikā:"
 
 #: lib/preferences/preferences.ui:653
 msgctxt "Preferences|miliseconds"
@@ -4461,7 +4461,7 @@ msgstr "Paslēpt cilnes, kad ir atvērta tikai viena cilne"
 #: lib/preferences/preferences.ui:738
 msgctxt "Preferences|"
 msgid "When closing the active tab, activate:"
-msgstr "Aizverot aktīvo cilni, atvērt:"
+msgstr "Aizverot aktīvo cilni, aktivēt:"
 
 #: lib/preferences/preferences.ui:746
 msgctxt "Preferences|"
@@ -4516,7 +4516,7 @@ msgstr "Automātiski pārslēgties uz tikko atvērtu cilni"
 #: lib/preferences/preferences.ui:831
 msgctxt "Preferences|"
 msgid "Don't close window upon closing last tab"
-msgstr "Neiziet no programmas, aizverot pēdējo cilni"
+msgstr "Neaizvērt logu, aizverot pēdējo cilni"
 
 #: lib/preferences/preferences.ui:838
 msgctxt "Preferences|"
@@ -4588,8 +4588,8 @@ msgctxt "Preferences|"
 msgid ""
 "Press \"Shift\" to not switch the tab but load the url in the current tab"
 msgstr ""
-"Nospiest „Shift“ taustiņu, lai nepārslēgtos starp cilnēm un lapu ielādētu "
-"atvērtajā cilnē"
+"Nospiediet „Shift“, lai nepārslēgtos uz cilni, bet ielādētu URL pašreizējā "
+"cilnē"
 
 #: lib/preferences/preferences.ui:985
 msgctxt "Preferences|"
@@ -4604,7 +4604,7 @@ msgstr "Vienmēr rādīt „iet“ ikonu"
 #: lib/preferences/preferences.ui:999
 msgctxt "Preferences|"
 msgid "Show zoom label"
-msgstr "Rādīt tālummaiņās etiķeti"
+msgstr "Rādīt tālummaiņas etiķeti"
 
 #: lib/preferences/preferences.ui:1006
 msgctxt "Preferences|"
@@ -4614,7 +4614,7 @@ msgstr "Atlasīt visu tekstu ar dubultklikšķi adreses joslā"
 #: lib/preferences/preferences.ui:1013
 msgctxt "Preferences|"
 msgid "Select all text by clicking in address bar"
-msgstr "Atlasītu visu tekstu, noklikšķinot adreses joslā"
+msgstr "Atlasīt visu tekstu, noklikšķinot adreses joslā"
 
 #: lib/preferences/preferences.ui:1020
 msgctxt "Preferences|"
@@ -4624,7 +4624,7 @@ msgstr "Ieslēgt automātisko meklēšanu adreses joslā"
 #: lib/preferences/preferences.ui:1027
 msgctxt "Preferences|"
 msgid "Search with Default Engine"
-msgstr "Meklēt ar noklusēto meklētāju"
+msgstr "Meklēt ar noklusējuma meklētāju"
 
 #: lib/preferences/preferences.ui:1034
 msgctxt "Preferences|"
@@ -4634,7 +4634,7 @@ msgstr "Rādīt meklēšanas ieteikumus"
 #: lib/preferences/preferences.ui:1041
 msgctxt "Preferences|"
 msgid "Expand suggestion popup to window width"
-msgstr "Izvērst ieteikumu uzlecošo logu līdz loga platumam"
+msgstr "Izvērst ieteikumu uznirstošo logu līdz loga platumam"
 
 #: lib/preferences/preferences.ui:1064
 msgctxt "Preferences|"
@@ -4669,7 +4669,7 @@ msgstr "Atlasiet krāsu"
 #: lib/preferences/preferences.ui:1192
 msgctxt "Preferences|"
 msgid "Web Configuration"
-msgstr "Tīkla konfigurācija"
+msgstr "Tīmekļa konfigurācija"
 
 #: lib/preferences/preferences.ui:1200
 msgctxt "Preferences|"
@@ -4679,7 +4679,7 @@ msgstr "Ieslēgt „Pepper“ spraudņa API (PPAPI)"
 #: lib/preferences/preferences.ui:1207
 msgctxt "Preferences|"
 msgid "Use built-in PDF viewer (requires PPAPI)"
-msgstr "Izmantot iebūvēto PDF skatītāju (nepieciešamas PPAPI)"
+msgstr "Izmantot iebūvēto PDF skatītāju (nepieciešams PPAPI)"
 
 #: lib/preferences/preferences.ui:1214
 msgctxt "Preferences|"
@@ -4740,7 +4740,7 @@ msgstr "Izmantot aparatūras paātrinājumu (nepieciešams pārstartēt)"
 #: lib/preferences/preferences.ui:1291
 msgctxt "Preferences|"
 msgid "Allow reading from canvas"
-msgstr "Ļaut nolasīt no „canvas“ elementiem"
+msgstr "Atļaut nolasīt no „canvas“ elementiem"
 
 #: lib/preferences/preferences.ui:1298
 msgctxt "Preferences|"
@@ -4755,7 +4755,7 @@ msgstr "Atļaut attēlu animācijas"
 #: lib/preferences/preferences.ui:1314
 msgctxt "Preferences|"
 msgid "Preferred color scheme:"
-msgstr "Primārā krāsu shēma:"
+msgstr "Vēlamā krāsu shēma:"
 
 #: lib/preferences/preferences.ui:1349
 msgctxt "Preferences|"
@@ -4770,7 +4770,7 @@ msgstr "rindas lapā"
 #: lib/preferences/preferences.ui:1380
 msgctxt "Preferences|"
 msgid "Default zoom on pages: "
-msgstr "Noklusētā lapas tālummaiņa:"
+msgstr "Noklusējuma lapu tālummaiņa: "
 
 #: lib/preferences/preferences.ui:1419
 msgctxt "Preferences|"
@@ -4780,7 +4780,7 @@ msgstr "Lokālā krātuve"
 #: lib/preferences/preferences.ui:1427
 msgctxt "Preferences|"
 msgid "Allow storing network cache on disk"
-msgstr "Ļaut diskā saglabāt tīkla kešatmiņu"
+msgstr "Atļaut diskā saglabāt tīkla kešatmiņu"
 
 #: lib/preferences/preferences.ui:1450
 msgctxt "Preferences|"
@@ -4790,7 +4790,7 @@ msgstr "Aizverot dzēst kešatmiņu"
 #: lib/preferences/preferences.ui:1457
 msgctxt "Preferences|"
 msgid "Maximum:"
-msgstr "Maksimālā:"
+msgstr "Maksimums:"
 
 #: lib/preferences/preferences.ui:1464
 msgctxt "Preferences|"
@@ -4805,7 +4805,7 @@ msgstr "Kešatmiņu saglabāt:"
 #: lib/preferences/preferences.ui:1508
 msgctxt "Preferences|"
 msgid "Allow saving history"
-msgstr "Ļaut saglabāt vēsturi"
+msgstr "Atļaut saglabāt vēsturi"
 
 #: lib/preferences/preferences.ui:1515
 msgctxt "Preferences|"
@@ -4815,7 +4815,7 @@ msgstr "Aizverot programmu, iztīrīt vēsturi"
 #: lib/preferences/preferences.ui:1538
 msgctxt "Preferences|"
 msgid "Allow local storage of HTML5 web content"
-msgstr "Ļaut lokālajā krātuvē saglabāt HTML5 tīkla saturu"
+msgstr "Atļaut lokālajā krātuvē saglabāt HTML5 tīmekļa saturu"
 
 #: lib/preferences/preferences.ui:1545
 msgctxt "Preferences|"
@@ -4885,7 +4885,7 @@ msgstr "Standarta"
 #: lib/preferences/preferences.ui:1777
 msgctxt "Preferences|"
 msgid "Fixed"
-msgstr "Fiksētais"
+msgstr "Fiksēta platuma"
 
 #: lib/preferences/preferences.ui:1787
 msgctxt "Preferences|"
@@ -4900,7 +4900,7 @@ msgstr "Sans Serif"
 #: lib/preferences/preferences.ui:1807
 msgctxt "Preferences|"
 msgid "Cursive"
-msgstr "Kursīvs"
+msgstr "Rokraksta"
 
 #: lib/preferences/preferences.ui:1859
 msgctxt "Preferences|"
@@ -4920,7 +4920,7 @@ msgstr "Fiksētais izmērs"
 #: lib/preferences/preferences.ui:1882
 msgctxt "Preferences|"
 msgid "Default Font Size"
-msgstr "Noklusētais izmērs"
+msgstr "Noklusējuma izmērs"
 
 #: lib/preferences/preferences.ui:1909
 msgctxt "Preferences|"
@@ -4940,12 +4940,12 @@ msgstr "<b>Saīsnes</b>"
 #: lib/preferences/preferences.ui:1956
 msgctxt "Preferences|"
 msgid "Switch to tabs with Alt + number of tab"
-msgstr "Pārslēgties starp cilnēm ar „ALT + cilnes numurs“"
+msgstr "Pārslēgties starp cilnēm ar „Alt + cilnes numurs“"
 
 #: lib/preferences/preferences.ui:1963
 msgctxt "Preferences|"
 msgid "Load speed dials with Ctrl + number of speed dial"
-msgstr "Ielādēt ātros zvanus ar „Ctrl + ātrā zvana numurs“"
+msgstr "Ielādēt ātrās piekļuves lapas ierakstus ar „Ctrl + ieraksta numurs“"
 
 #: lib/preferences/preferences.ui:1970
 msgctxt "Preferences|"
@@ -4953,7 +4953,7 @@ msgid ""
 "Existing shortcuts:<br/><b>1</b> - previous tab<br/><b>2</b> - next tab<br/"
 "><b>/</b> - search on page"
 msgstr ""
-"Pašreizējās saīsnes:<br/><b>1</b> — iepriekšējā cilne<br/><b>2</b> — jauna "
+"Pašreizējās saīsnes:<br/><b>1</b> — iepriekšējā cilne<br/><b>2</b> — nākamā "
 "cilne<br/><b>/</b> — meklēt lapā"
 
 #: lib/preferences/preferences.ui:1973
@@ -5013,7 +5013,7 @@ msgstr "Izmantot ārēju lejupielāžu pārvaldnieku"
 #: lib/preferences/preferences.ui:2104
 msgctxt "Preferences|"
 msgid "Executable:"
-msgstr "Izpildāmā datne:"
+msgstr "Izpilddatne:"
 
 #: lib/preferences/preferences.ui:2111
 msgctxt "Preferences|"
@@ -5068,7 +5068,7 @@ msgstr "„JavaScript“ opcijas"
 #: lib/preferences/preferences.ui:2303
 msgctxt "Preferences|"
 msgid "Send Do Not Track header to servers"
-msgstr "Lūgt serveriem, lai neuzskaita un neizseko"
+msgstr "Sūtīt serveriem galveni „Do Not Track“"
 
 #: lib/preferences/preferences.ui:2310
 msgctxt "Preferences|"
@@ -5195,7 +5195,7 @@ msgstr "<b>Mainīt pārlūkprogrammas identifikāciju</b>"
 #: lib/preferences/preferences.ui:2763
 msgctxt "Preferences|"
 msgid "<b>Manage search engines</b>"
-msgstr "<b>Pārvaldīt meklētājprogrammas</b>"
+msgstr "<b>Pārvaldīt meklētājus</b>"
 
 #: lib/preferences/preferences.ui:2770
 msgctxt "Preferences|"
@@ -5205,7 +5205,7 @@ msgstr "<b>Vēlamā tīmekļa vietņu valoda</b>"
 #: lib/preferences/preferences.ui:2777
 msgctxt "Preferences|"
 msgid "<b>User Style Sheet</b>"
-msgstr "<b>Izmantot stila lapu</b>"
+msgstr "<b>Lietotāja stila lapa</b>"
 
 #: lib/preferences/preferences.ui:2784
 msgctxt "Preferences|"
@@ -5235,7 +5235,7 @@ msgstr "Pielāgotu shēmu pārvaldnieks"
 #: lib/preferences/preferences.ui:2979
 msgctxt "Preferences|"
 msgid "Search Engines Manager"
-msgstr "Meklētājprogrammu pārvaldnieks"
+msgstr "Meklētāju pārvaldnieks"
 
 #: lib/preferences/preferences.ui:3019
 msgctxt "Preferences|"
@@ -5255,7 +5255,7 @@ msgstr "Automātiski atveramie protokoli"
 #: lib/preferences/schememanager.cpp:84
 msgctxt "SchemeManager|"
 msgid "Add allowed scheme"
-msgstr "Pievienot atļaušanas shēmu"
+msgstr "Pievienot atļautu shēmu"
 
 #: lib/preferences/schememanager.cpp:84 lib/preferences/schememanager.cpp:119
 msgctxt "SchemeManager|"
@@ -5265,7 +5265,7 @@ msgstr "Shēma:"
 #: lib/preferences/schememanager.cpp:119
 msgctxt "SchemeManager|"
 msgid "Add blocked scheme"
-msgstr "Pievienot bloķēšanas shēmu"
+msgstr "Pievienot bloķētu shēmu"
 
 #: lib/preferences/schememanager.ui:14
 msgctxt "SchemeManager|"
@@ -5616,7 +5616,7 @@ msgstr "Pārslēgties uz"
 #: lib/session/sessionmanagerdialog.ui:14
 msgctxt "SessionManagerDialog|"
 msgid "Session Manager"
-msgstr "Sesijas pārvaldnieks"
+msgstr "Sesiju pārvaldnieks"
 
 #: lib/session/sessionmanagerdialog.ui:24
 msgctxt "SessionManagerDialog|"
@@ -5626,7 +5626,7 @@ msgstr "Sesija"
 #: lib/session/sessionmanagerdialog.ui:29
 msgctxt "SessionManagerDialog|"
 msgid "Last Modified"
-msgstr "Pēdējā izmainītā"
+msgstr "Pēdējās izmaiņas"
 
 #: lib/session/sessionmanagerdialog.ui:39
 msgctxt "SessionManagerDialog|"
@@ -5732,7 +5732,7 @@ msgstr "Aizvērt cilnes"
 #: lib/tabwidget/tabcontextmenu.cpp:80
 msgctxt "TabContextMenu|"
 msgid "Do you really want to close other tabs?"
-msgstr "Vai tiešām vēlaties aizvērt citas cilnes?"
+msgstr "Vai tiešām vēlaties aizvērt pārējās cilnes?"
 
 #: lib/tabwidget/tabcontextmenu.cpp:88
 msgctxt "TabContextMenu|"
@@ -5902,7 +5902,7 @@ msgstr "Jauna cilne"
 #: lib/tools/aesinterface.cpp:156
 msgctxt "AesInterface|"
 msgid "Warning!"
-msgstr "Uzmanību!"
+msgstr "Brīdinājums!"
 
 #: lib/tools/aesinterface.cpp:156
 msgctxt "AesInterface|"
@@ -5911,7 +5911,7 @@ msgid ""
 "Please install latest version of Falkon."
 msgstr ""
 "Dati ir šifrēti ar jaunāku „Falkon“ versiju.\n"
-"Ieinstalējiet jaunāko „Falkon“ versiju."
+"Instalējiet jaunāko „Falkon“ versiju."
 
 #: lib/tools/certificateinfowidget.cpp:300
 msgctxt "QObject|"
@@ -6067,7 +6067,7 @@ msgstr "%1 GB"
 #: lib/tools/qztools.cpp:857
 msgctxt "QObject|"
 msgid "Executable: "
-msgstr "Izpildāmā datne: "
+msgstr "Izpilddatne: "
 
 #: lib/tools/qztools.cpp:858
 msgctxt "QObject|"
@@ -6088,7 +6088,7 @@ msgstr "Neizdodas palaist ārējo programmu! %1"
 #: lib/webengine/jsalert.ui:125
 msgctxt "jsAlert|"
 msgid "Prevent this page from creating additional dialogs"
-msgstr "Neļaut šai lapai veidot papildu lodziņus"
+msgstr "Neļaut šai lapai veidot papildu dialoglodziņus"
 
 #: lib/webengine/webpage.cpp:335
 #, qt-format
@@ -6146,12 +6146,12 @@ msgstr "Izvēlēties datnes..."
 #: lib/webengine/webpage.cpp:738
 msgctxt "WebPage|"
 msgid "JavaScript alert"
-msgstr "„JavaScript“ trauksme"
+msgstr "„JavaScript“ brīdinājums"
 
 #: lib/webengine/webpage.cpp:747
 msgctxt "WebPage|"
 msgid "Prevent this page from creating additional dialogs"
-msgstr "Neļaut šai lapai veidot papildu lodziņus"
+msgstr "Neļaut šai lapai veidot papildu dialoglodziņus"
 
 #: lib/webengine/webview.cpp:127
 msgctxt "WebView|"
@@ -6177,7 +6177,7 @@ msgstr "A&tpakaļ"
 #: lib/webengine/webview.cpp:760
 msgctxt "WebView|"
 msgid "&Forward"
-msgstr "&Tālāk"
+msgstr "&Uz priekšu"
 
 #: lib/webengine/webview.cpp:767
 msgctxt "WebView|"
@@ -6187,12 +6187,12 @@ msgstr "Pievienot &jaunu lapu"
 #: lib/webengine/webview.cpp:768
 msgctxt "WebView|"
 msgid "&Configure Speed Dial"
-msgstr "&Konfigurēt ātro zvanu"
+msgstr "&Konfigurēt ātrās piekļuves lapu"
 
 #: lib/webengine/webview.cpp:770
 msgctxt "WebView|"
 msgid "Reload All Dials"
-msgstr "Pārlādēt visus zvanus"
+msgstr "Pārlādēt visus ātrās piekļuves lapas ierakstus"
 
 #: lib/webengine/webview.cpp:789
 msgctxt "WebView|"
@@ -6217,7 +6217,7 @@ msgstr "Sūtīt lapas adresi..."
 #: lib/webengine/webview.cpp:794
 msgctxt "WebView|"
 msgid "Select &all"
-msgstr "Iezīmēt &visu"
+msgstr "Atlasīt &visu"
 
 #: lib/webengine/webview.cpp:800
 msgctxt "WebView|"
@@ -6227,7 +6227,7 @@ msgstr "Parādīt pir&mkodu"
 #: lib/webengine/webview.cpp:804
 msgctxt "WebView|"
 msgid "Show info ab&out site"
-msgstr "Pa&rādīt informāciju par lapu"
+msgstr "Pa&rādīt informāciju par vietni"
 
 #: lib/webengine/webview.cpp:810
 msgctxt "WebView|"
@@ -6242,17 +6242,17 @@ msgstr "Atvērt saiti jaunā &logā"
 #: lib/webengine/webview.cpp:816
 msgctxt "WebView|"
 msgid "Open link in &private window"
-msgstr "Atvērt &privātajā logā"
+msgstr "Atvērt saiti &privātajā logā"
 
 #: lib/webengine/webview.cpp:821
 msgctxt "WebView|"
 msgid "B&ookmark link"
-msgstr "Pievienot adresi grāmatzīmēm"
+msgstr "Pievienot saiti &grāmatzīmēm"
 
 #: lib/webengine/webview.cpp:823
 msgctxt "WebView|"
 msgid "&Save link as..."
-msgstr "&Saglabāt adresi kā..."
+msgstr "&Saglabāt saiti kā..."
 
 #: lib/webengine/webview.cpp:824
 msgctxt "WebView|"
@@ -6358,7 +6358,7 @@ msgstr "A&tsaukt"
 #: lib/webengine/webview.cpp:992
 msgctxt "WebView|"
 msgid "&Redo"
-msgstr "Atatsa&ukt"
+msgstr "Atkārt&ot"
 
 #: lib/webengine/webview.cpp:998
 msgctxt "WebView|"
@@ -6378,7 +6378,7 @@ msgstr "Ie&līmēt"
 #: lib/webengine/webview.cpp:1016
 msgctxt "WebView|"
 msgid "Select All"
-msgstr "Iezīmēt visu"
+msgstr "Atlasīt visu"
 
 #: lib/webengine/webview.cpp:1022
 msgctxt "WebView|"

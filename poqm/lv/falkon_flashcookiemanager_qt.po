@@ -3,11 +3,12 @@
 # Toms Trasūns <ttomst@gmail.com>, 2017
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2024-04-23 14:55+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:23+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -32,14 +33,14 @@ msgstr "Apstiprinājums"
 #: fcm_dialog.cpp:94
 msgctxt "FCM_Dialog|"
 msgid "Are you sure you want to delete all flash cookies on your computer?"
-msgstr "Vai tiešām vēlaties dzēst visas datorā esošās sīkdatnes?"
+msgstr "Vai tiešām vēlaties dzēst visas datorā esošās „Flash“ sīkdatnes?"
 
 #: fcm_dialog.cpp:151 fcm_dialog.cpp:152 fcm_dialog.cpp:153 fcm_dialog.cpp:154
 #: fcm_dialog.ui:73 fcm_dialog.ui:120 fcm_dialog.ui:130 fcm_dialog.ui:140
 #: fcm_dialog.ui:256
 msgctxt "FCM_Dialog|"
 msgid "<flash cookie not selected>"
-msgstr "<sīkdatne nav atlasīta>"
+msgstr "<„Flash“ sīkdatne nav atlasīta>"
 
 #: fcm_dialog.cpp:156 fcm_dialog.ui:283
 msgctxt "FCM_Dialog|"
@@ -85,7 +86,8 @@ msgstr "Jau atrodas baltajā sarakstā!"
 #, qt-format
 msgctxt "FCM_Dialog|"
 msgid "The server \"%1\" is already in blacklist, please remove it first."
-msgstr "Serveris „%1“ jau atrodas melnajā sarakstā, vispirms no tā izņemiet."
+msgstr ""
+"Serveris „%1“ jau atrodas melnajā sarakstā. Vispirms izņemiet to no tā."
 
 #: fcm_dialog.cpp:305 fcm_dialog.cpp:374
 msgctxt "FCM_Dialog|"
@@ -96,8 +98,7 @@ msgstr "Pievienot melnajam sarakstam"
 #, qt-format
 msgctxt "FCM_Dialog|"
 msgid "The origin \"%1\" is already in whitelist, please remove it first."
-msgstr ""
-"Izcelsme „%1“ jau ir pievienota baltajam sarakstam. Vispirms no tā izņemiet."
+msgstr "Izcelsme „%1“ jau ir baltajā sarakstā. Vispirms izņemiet to no tā."
 
 #: fcm_dialog.ui:14
 msgctxt "FCM_Dialog|"
@@ -132,7 +133,7 @@ msgstr "Izmērs:"
 #: fcm_dialog.ui:152
 msgctxt "FCM_Dialog|"
 msgid "Extracted latin1 strings:"
-msgstr "Izvilktās „latin1“ virknes"
+msgstr "Izvilktās „latin1“ virknes:"
 
 #: fcm_dialog.ui:182
 msgctxt "FCM_Dialog|"
@@ -157,7 +158,7 @@ msgstr "Ceļš:"
 #: fcm_dialog.ui:253
 msgctxt "FCM_Dialog|"
 msgid "Click to open containing folder"
-msgstr "Klikšķiniet, lai atvērtu vienuma vietu"
+msgstr "Klikšķiniet, lai atvērtu mapi, kurā tā atrodas"
 
 #: fcm_dialog.ui:276
 msgctxt "FCM_Dialog|"
@@ -194,8 +195,8 @@ msgid ""
 "Flash cookies from these origins will not be deleted automatically. (Also "
 "detection of them will not be notified to user.)"
 msgstr ""
-"„Flash“ sīkdatnes no šīs izcelsmes vietas netiks automātiski dzēstas. (Tāpat "
-"par to konstatēšanu lietotājs nesaņems brīdinājumu.)"
+"„Flash“ sīkdatnes no šīm izcelsmēm netiks automātiski dzēstas. (Tāpat par to "
+"konstatēšanu lietotājs nesaņems brīdinājumu.)"
 
 #: fcm_dialog.ui:374
 msgctxt "FCM_Dialog|"
@@ -210,9 +211,7 @@ msgstr ""
 msgctxt "FCM_Dialog|"
 msgid ""
 "Flash cookies from these origins will be deleted without any notification."
-msgstr ""
-"„Flash“ sīkdatnes no šī izcelsmes vietas tiks dzēstas bez iepriekšēja "
-"brīdinājuma."
+msgstr "„Flash“ sīkdatnes no šīm izcelsmēm tiks dzēstas bez paziņojuma."
 
 #: fcm_dialog.ui:442
 msgctxt "FCM_Dialog|"
@@ -234,7 +233,7 @@ msgid ""
 "Auto mode: The flash data directory will be checked regularly. and flash "
 "cookies in blacklist will be deleted automatically."
 msgstr ""
-"Automātiskais režīms: „Flash“ datu mape tiks regulāri pārbaudīta, melnajā "
+"Automātiskais režīms: „Flash“ datu mape tiks regulāri pārbaudīta, un melnajā "
 "sarakstā esošās sīkdatnes tiks automātiski dzēstas."
 
 #: fcm_dialog.ui:510
@@ -255,7 +254,7 @@ msgid ""
 "Notification: User will be notified for every new flash cookie that is not "
 "in blacklist and whitelist."
 msgstr ""
-"Ievērībai: lietotāji saņems brīdinājumu par katru jauno „Flash“ sīkdatni, "
+"Paziņojums: lietotājs saņems paziņojumu par katru jauno „Flash“ sīkdatni, "
 "kas neatrodas ne baltajā, ne melnajā sarakstā."
 
 #: fcm_dialog.ui:565
@@ -279,7 +278,7 @@ msgstr "Ir konstatētas %1 jaunas „Flash“ sīkdatnes"
 #: fcm_notification.ui:45
 msgctxt "FCM_Notification|"
 msgid "New flash cookie was detected!"
-msgstr "Ir konstatēta jauna „Flash“ datne!"
+msgstr "Ir konstatēta jauna „Flash“ sīkdatne!"
 
 #: fcm_notification.ui:52
 msgctxt "FCM_Notification|"

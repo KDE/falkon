@@ -4,11 +4,12 @@
 # SPDX-FileCopyrightText: 2017, 2026 Toms Trasūns <ttomst@gmail.com>
 # Māris Nartišs <maris.kde@gmail.com>, 2024.
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-11-12 14:08+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:23+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -35,13 +36,13 @@ msgstr "<p>netiek izpildīts:<br/><i>%1</i></p>"
 #: gm_addscriptdialog.cpp:84
 msgctxt "GM_AddScriptDialog|"
 msgid "Cannot install script"
-msgstr "Neizdodas uzstādīt skriptu"
+msgstr "Neizdodas instalēt skriptu"
 
 #: gm_addscriptdialog.cpp:87
 #, qt-format
 msgctxt "GM_AddScriptDialog|"
 msgid "'%1' installed successfully"
-msgstr "„%1“ ir veiksmīgi ieinstalēts"
+msgstr "„%1“ ir veiksmīgi instalēts"
 
 #: gm_addscriptdialog.ui:14
 msgctxt "GM_AddScriptDialog|"
@@ -56,7 +57,7 @@ msgstr "<h3>„GreaseMonkey“ instalācija</h3>"
 #: gm_addscriptdialog.ui:67
 msgctxt "GM_AddScriptDialog|"
 msgid "You are about to install this userscript into GreaseMonkey:"
-msgstr "Grasāties ieinstalēt šo lietotāja skriptu „GreaseMonkey“ spraudnim:"
+msgstr "Grasāties instalēt šo lietotāja skriptu „GreaseMonkey“ spraudnī:"
 
 #: gm_addscriptdialog.ui:80
 msgctxt "GM_AddScriptDialog|"
@@ -66,7 +67,7 @@ msgstr "<b>Skriptus instalējiet tikai no uzticamiem avotiem!</b>"
 #: gm_addscriptdialog.ui:90
 msgctxt "GM_AddScriptDialog|"
 msgid "Are you sure you want to install it?"
-msgstr "Vai tiešam vēlaties to instalēt?"
+msgstr "Vai tiešām vēlaties to instalēt?"
 
 #: gm_addscriptdialog.ui:108
 msgctxt "GM_AddScriptDialog|"
@@ -91,7 +92,7 @@ msgstr "&Ieslēgt „GreaseMonkey“"
 #: gm_icon.cpp:63
 msgctxt "GM_Icon|"
 msgid "Show GreaseMonkey &Settings"
-msgstr "&Parādīt „GreaseMonkey“ iestatījumus"
+msgstr "&Rādīt „GreaseMonkey“ iestatījumus"
 
 #: gm_icon.cpp:78
 msgctxt "GM_Icon|"
@@ -117,18 +118,18 @@ msgstr "GreaseMonkey"
 #: gm_notification.cpp:51
 msgctxt "GM_Notification|"
 msgid "Cannot install script"
-msgstr "Nevar ieinstalēt skriptu"
+msgstr "Nevar instalēt skriptu"
 
 #: gm_notification.cpp:59
 #, qt-format
 msgctxt "GM_Notification|"
 msgid "'%1' installed successfully"
-msgstr "„%1“ ir ieinstalēts"
+msgstr "„%1“ ir veiksmīgi instalēts"
 
 #: gm_notification.ui:39
 msgctxt "GM_Notification|"
 msgid "This script can be installed with the GreaseMonkey plugin."
-msgstr "Šo skriptu varat ieinstalēt ar „GreaseMonkey“ spraudni."
+msgstr "Šo skriptu varat instalēt ar „GreaseMonkey“ spraudni."
 
 #: gm_notification.ui:59
 msgctxt "GM_Notification|"
@@ -169,7 +170,7 @@ msgstr "„GreaseMonkey“ skripti"
 #: settings/gm_settings.ui:48
 msgctxt "GM_Settings|"
 msgid "<h3>GreaseMonkey Scripts</h3>"
-msgstr "<h3>„GreaseMonkey“ skripti </h3>"
+msgstr "<h3>„GreaseMonkey“ skripti</h3>"
 
 #: settings/gm_settings.ui:70
 msgctxt "GM_Settings|"
@@ -179,7 +180,7 @@ msgstr "Ieslēgt „GreaseMonkey“"
 #: settings/gm_settings.ui:77
 msgctxt "GM_Settings|"
 msgid "Double clicking script will show additional information"
-msgstr "Dubultklikšķis uz skripta sniegs papildus informāciju"
+msgstr "Dubultklikšķis uz skripta parādīs papildu informāciju"
 
 #: settings/gm_settings.ui:157
 msgctxt "GM_Settings|"
@@ -205,7 +206,7 @@ msgstr "„%1“ skripta informācija"
 #: settings/gm_settingsscriptinfo.ui:19
 msgctxt "GM_SettingsScriptInfo|"
 msgid "Runs at:"
-msgstr "Palaists:"
+msgstr "Izpildes vieta:"
 
 #: settings/gm_settingsscriptinfo.ui:45
 msgctxt "GM_SettingsScriptInfo|"
@@ -235,7 +236,7 @@ msgstr "URL:"
 #: settings/gm_settingsscriptinfo.ui:128
 msgctxt "GM_SettingsScriptInfo|"
 msgid "Does not run at:"
-msgstr "Nedarbojas:"
+msgstr "Netiek izpildīts:"
 
 #: settings/gm_settingsscriptinfo.ui:138
 msgctxt "GM_SettingsScriptInfo|"
