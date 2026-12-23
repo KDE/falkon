@@ -36,6 +36,8 @@ public:
     static QByteArray pixmapToByteArray(const QPixmap &pix);
     static QPixmap pixmapFromByteArray(const QByteArray &data);
     static QUrl pixmapToDataUrl(const QPixmap &pix);
+    static QUrl SvgToDataUrl(const QString &svg);
+    static QUrl SvgFilepathToDataUrl(const QString &filepath);
     static QPixmap dpiAwarePixmap(const QString &path);
 
     static QString readAllFileContents(const QString &filename);

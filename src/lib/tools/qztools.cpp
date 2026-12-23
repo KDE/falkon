@@ -86,6 +86,17 @@ QUrl QzTools::pixmapToDataUrl(const QPixmap &pix)
     return data.isEmpty() ? QUrl() : QUrl(QSL("data:image/png;base64,") + data);
 }
 
+QUrl QzTools::SvgToDataUrl(const QString &svg)
+{
+    const QString data(QString::fromLatin1(svg.toLatin1().toBase64()));
+    return data.isEmpty() ? QUrl() : QUrl(QSL("data:image/svg+xml;base64,") + data);
+}
+
+QUrl QzTools::SvgFilepathToDataUrl(const QString &filepath)
+{
+    return SvgToDataUrl(readAllFileContents(filepath));
+}
+
 QPixmap QzTools::dpiAwarePixmap(const QString &path)
 {
     const QIcon icon(path);

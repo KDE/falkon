@@ -157,8 +157,8 @@ QString FalkonSchemeReply::startPage()
     }
 
     sPage.append(QzTools::readAllFileContents(QSL(":html/start.html")));
-    sPage.replace(QLatin1String("%ABOUT-IMG%"), QSL("qrc:icons/other/startpage.svg"));
-    sPage.replace(QLatin1String("%ABOUT-IMG-DARK%"), QSL("qrc:icons/other/startpage-dark.svg"));
+    sPage.replace(QLatin1String("%ABOUT-IMG%"), QzTools::SvgFilepathToDataUrl(QL1S(":icons/other/startpage.svg")).toString());
+    sPage.replace(QLatin1String("%ABOUT-IMG-DARK%"), QzTools::SvgFilepathToDataUrl(QL1S(":icons/other/startpage-dark.svg")).toString());
 
     sPage.replace(QLatin1String("%TITLE%"), tr("Start Page"));
     sPage.replace(QLatin1String("%BUTTON-LABEL%"), tr("Search on Web"));
@@ -177,8 +177,8 @@ QString FalkonSchemeReply::aboutPage()
 
     if (aPage.isEmpty()) {
         aPage.append(QzTools::readAllFileContents(QSL(":html/about.html")));
-        aPage.replace(QLatin1String("%ABOUT-IMG%"), QSL("qrc:icons/other/about.svg"));
-        aPage.replace(QLatin1String("%ABOUT-IMG-DARK%"), QSL("qrc:icons/other/about-dark.svg"));
+        aPage.replace(QLatin1String("%ABOUT-IMG%"), QzTools::SvgFilepathToDataUrl(QL1S(":icons/other/about.svg")).toString());
+        aPage.replace(QLatin1String("%ABOUT-IMG-DARK%"), QzTools::SvgFilepathToDataUrl(QL1S(":icons/other/about-dark.svg")).toString());
         aPage.replace(QLatin1String("%COPYRIGHT-INCLUDE%"), QzTools::readAllFileContents(QSL(":html/copyright")).toHtmlEscaped());
 
         aPage.replace(QLatin1String("%TITLE%"), tr("About Falkon"));
@@ -214,12 +214,20 @@ QString FalkonSchemeReply::speeddialPage()
 
     if (dPage.isEmpty()) {
         dPage.append(QzTools::readAllFileContents(QSL(":html/speeddial.html")));
-        dPage.replace(QLatin1String("%IMG_PLUS%"), QLatin1String("qrc:html/plus.svg"));
-        dPage.replace(QLatin1String("%IMG_CLOSE%"), QLatin1String("qrc:html/close.svg"));
-        dPage.replace(QLatin1String("%IMG_EDIT%"), QLatin1String("qrc:html/edit.svg"));
-        dPage.replace(QLatin1String("%IMG_RELOAD%"), QLatin1String("qrc:html/reload.svg"));
-        dPage.replace(QLatin1String("%LOADING-IMG%"), QLatin1String("qrc:html/loading.gif"));
-        dPage.replace(QLatin1String("%IMG_SETTINGS%"), QLatin1String("qrc:html/configure.svg"));
+        dPage.replace(QLatin1String("%IMG_PLUS%"), QzTools::SvgFilepathToDataUrl(QL1S(":html/plus.svg")).toString());
+        dPage.replace(QLatin1String("%IMG_CLOSE%"), QzTools::SvgFilepathToDataUrl(QL1S(":html/close.svg")).toString());
+        dPage.replace(QLatin1String("%IMG_CLOSE_ACTIVE%"), QzTools::SvgFilepathToDataUrl(QL1S(":html/close_active.svg")).toString());
+        dPage.replace(QLatin1String("%IMG_EDIT%"), QzTools::SvgFilepathToDataUrl(QL1S(":html/edit.svg")).toString());
+        dPage.replace(QLatin1String("%IMG_EDIT_ACTIVE%"), QzTools::SvgFilepathToDataUrl(QL1S(":html/edit_active.svg")).toString());
+        dPage.replace(QLatin1String("%IMG_RELOAD%"), QzTools::SvgFilepathToDataUrl(QL1S(":html/reload.svg")).toString());
+        dPage.replace(QLatin1String("%IMG_RELOAD_ACTIVE%"), QzTools::SvgFilepathToDataUrl(QL1S(":html/reload_active.svg")).toString());
+        dPage.replace(QLatin1String("%IMG_SETTINGS%"), QzTools::SvgFilepathToDataUrl(QL1S(":html/configure.svg")).toString());
+        dPage.replace(QLatin1String("%IMG_BACKGROUND_LIGHT%"), QzTools::SvgFilepathToDataUrl(QL1S(":html/sd_light_bg.svg")).toString());
+        dPage.replace(QLatin1String("%IMG_BACKGROUND_DARK%"), QzTools::SvgFilepathToDataUrl(QL1S(":html/sd_dark_bg.svg")).toString());
+
+        const QString imgLoadingData = QString::fromLatin1(QzTools::readAllFileByteContents(QSL(":html/loading.gif")).toBase64());
+        const QUrl imgLoadingSource = imgLoadingData.isEmpty() ? QUrl() : QUrl(QSL("data:image/gif;base64,") + imgLoadingData);
+        dPage.replace(QLatin1String("%LOADING-IMG%"), imgLoadingSource.toString());
 
         dPage.replace(QLatin1String("%SITE-TITLE%"), tr("Speed Dial"));
         dPage.replace(QLatin1String("%ADD-TITLE%"), tr("Add New Page"));
@@ -295,8 +303,8 @@ QString FalkonSchemeReply::configPage()
 
     if (cPage.isEmpty()) {
         cPage.append(QzTools::readAllFileContents(QSL(":html/config.html")));
-        cPage.replace(QLatin1String("%ABOUT-IMG%"), QSL("qrc:icons/other/about.svg"));
-        cPage.replace(QLatin1String("%ABOUT-IMG-DARK%"), QSL("qrc:icons/other/about-dark.svg"));
+        cPage.replace(QLatin1String("%ABOUT-IMG%"), QzTools::SvgFilepathToDataUrl(QL1S(":icons/other/about.svg")).toString());
+        cPage.replace(QLatin1String("%ABOUT-IMG-DARK%"), QzTools::SvgFilepathToDataUrl(QL1S(":icons/other/about-dark.svg")).toString());
 
         cPage.replace(QLatin1String("%TITLE%"), tr("Configuration Information"));
         cPage.replace(QLatin1String("%CONFIG%"), tr("Configuration Information"));
